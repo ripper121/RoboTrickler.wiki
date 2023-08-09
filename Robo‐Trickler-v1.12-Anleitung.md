@@ -287,3 +287,10 @@ Es gibt 2 Möglichkeiten ein Firmware Update zu machen.
 2. Ihr macht das Update via Webbrowser -> "FW Update"
 
 Die neuste Firmware findet ihr hier: https://github.com/ripper121/RoboTrickler/releases
+
+# SD Karte
+Falls die SD-Karte mal defekt ist oder ihr beim bearbeiten ein Fehler gemacht habt, hier könnt ihr euch die SD-Karten Daten neu runterladen.
+
+https://github.com/ripper121/RoboTrickler/releases
+
+Die SD-Karte muss mit FAT32 formatiert sein!
