@@ -249,3 +249,8 @@ Wenn da nicht geht, schaut in eurem Router nach welche IP adresse der robo-trick
 !!! die Website vom Trickler funktioniert nur wenn er nicht Läuft, also klickt vorher nochmal auf "Stop" !!!
 
 ![browser](https://github.com/ripper121/RoboTrickler/assets/11836272/ce3d6f52-4a81-46a7-b99b-9a5f939ce3d1)
+
+# File Browser
+Mit dem File Browser könnt ihr die Dateien auf der SD-Karte ganz bequem über den Webbrwoser bearbeiten, ohne jedes mal die SD-Karte raus nehmen zu müssen.
+!!! Jede Änderung an einer Config Datei (Pulverprofil) wird erst nach einem Neustart des Tricklers übernommen !!!
+![fileBrowser](https://github.com/ripper121/RoboTrickler/assets/11836272/a8935c38-c45e-40cb-8a2e-1c938096da73)
