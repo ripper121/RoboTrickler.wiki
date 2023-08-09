@@ -158,3 +158,23 @@ Bitte nicht einfach kopieren, sondern passt eure config.txt bei dem Eintrag powd
 7. falls ihr die calibrate.txt Geschwindigkeit angepasst habt, tragt diese bei "Stepper Speed:" ein
 8. klicke auf "Generate Configuration"
 9. es wird ein neues Pulverprofiel erzeugt
+10. erstelle auf der SD-Karte eine neue Profieldatei "PULVERNAME.txt" z.B. "RS52.txt"
+11. kopiere das neue Pulverprofiel vom configGenerator in die erstellte Profieldatei und speicher diese ab
+12. bearbeite die config.txt und trage bei powder dein neue Profiel ein, !ohne! Dateiendung. Profieldatei "RS52.txt" -> "powder":"RS52"
+
+```
+{
+   "wifi":{
+      "ssid":"",
+      "psk":""
+   },
+   "scale":{
+      "protocol":"SBI",
+      "baud":9600
+   },
+   "mode":"trickler",
+   "log_measurements":10,
+   "powder":"RS52",
+   "beeper":"done"
+}
+```
