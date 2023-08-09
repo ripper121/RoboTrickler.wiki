@@ -216,8 +216,11 @@ Ggf. passe den "log_measurements" Wert an, falls die Messung zu ungenau sind.
 9. Mit Excel (oder anderer Software) kann man sich jetzt die Projektile nach Gewicht sortieren
 
 ![log_csv](https://github.com/ripper121/RoboTrickler/assets/11836272/b8e7d66b-6321-43ba-9bc8-ed71ddbcbb47)
+
 ![log_csv_1](https://github.com/ripper121/RoboTrickler/assets/11836272/4cb057cc-315f-410c-b3a9-7f79ab68563b)
+
 ![log_csv_2](https://github.com/ripper121/RoboTrickler/assets/11836272/c3e38851-7a18-4691-ab9d-6339bb3ceb9e)
+
 
 # WIFI Modus
 Um den Wifi Modus zu Aktivieren trage SSID (Wifi Name) und PSK (Wifi Password) in die "config.txt" ein.
@@ -252,11 +255,13 @@ Wenn da nicht geht, schaut in eurem Router nach welche IP adresse der robo-trick
 
 # File Browser
 Mit dem File Browser könnt ihr die Dateien auf der SD-Karte ganz bequem über den Webbrowser bearbeiten, ohne jedes mal die SD-Karte raus nehmen zu müssen.
-!!! Jede Änderung an einer Config Datei (Pulverprofil) wird erst nach einem Neustart des Tricklers übernommen !!!
+
+!!! Jede Änderung an einer Config Datei (Pulverprofiel) wird erst nach einem Neustart des Tricklers übernommen !!!
 ![fileBrowser](https://github.com/ripper121/RoboTrickler/assets/11836272/a8935c38-c45e-40cb-8a2e-1c938096da73)
 
+
 # Reboot
-Um den Trickler neu zu Starten könnt Ihr auf Reboot Klicken im Webbrowser
+Um den Trickler neu zu Starten könnt Ihr auf "Reboot" Klicken im Webbrowser
 
 # Firmware Update
 Es gibt 2 Möglichkeiten ein Firmware Update zu machen.
