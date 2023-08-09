@@ -5,7 +5,7 @@
 3. Stelle sicher das sich die SD-Karte in der Steuereinheit befindet
 4. Verbinde die Steuereinheit mit dem Netzteil
 
-Jetzt sollte der Robo-Trickler mit einem standard Pulverprofiel starten.
+Jetzt sollte der Robo-Trickler mit einem standard Pulverprofil starten.
 
 ![gui](https://github.com/ripper121/RoboTrickler/assets/11836272/0376c175-e307-4205-9901-a5b5ccf2d0e0)
 
@@ -35,13 +35,13 @@ Jetzt sollte der Robo-Trickler mit einem standard Pulverprofiel starten.
   * baud <- die Geschwindigkeit mit der die Waage Daten per RS-232 überträgt
 * mode <- Es gibt 2 Modie, 1. Trickler Modus ("trickler") und 2. Logger Modus ("logger")
 * log_measurements <- Wie viele Messungen im "Logger Modus" durchgeführt werden müssen, damit der Wert in die CSV Datei geschrieben wird
-* powder <- der Name des Pulverprofiels, wenn der Dateiname "MeinPulver.txt" ist, muss hier "MeinPulver" eingetragen werden
+* powder <- der Name des Pulverprofils, wenn der Dateiname "MeinPulver.txt" ist, muss hier "MeinPulver" eingetragen werden
 * beep <- Es gibt 3 Modies, 1. Wenn der Trickler fertig ist soll es Piepen ("done"), 2. Beim drücken auf den Touchscreen ("button"), 3. Beides ("both")
 * arduino_ota <- nur zum entwickeln, hier wird der Arduino OTA modus an gestellt "true" oder "false" aus
 
-# Pulverprofiel Aufbau
+# Pulverprofil Aufbau
 
-Beispiel N135 Pulverprofiel mit 10 Schritten:
+Beispiel N135 Pulverprofil mit 10 Schritten:
 ```
 {
    "1": {
@@ -112,9 +112,9 @@ Beispiel N135 Pulverprofiel mit 10 Schritten:
 * speed <- Geschwindigkeit mit dem der Trickler sich dreht
 * measurements <- Messungen die durchgeführt werden müssen bis zum nächsten Trickel
 
-# Pulverprofiel erstellen
+# Pulverprofil erstellen
 
-Zum erstellen eines eigenen Pulverprofiels wird das "calibrate" Profiel benutzt, welches sich in der calibrate.txt befindet
+Zum erstellen eines eigenen Pulverprofils wird das "calibrate" Profil benutzt, welches sich in der calibrate.txt befindet
 
 calibrate.txt
 ```
@@ -128,9 +128,9 @@ calibrate.txt
 }
 ```
 
-Das "calibrate" Profiel dreht den Trickler 10x mit der Geschwindigkeit von 200.
+Das "calibrate" Profil dreht den Trickler 10x mit der Geschwindigkeit von 200.
 
-Um das "calibrate" Profiel zu benutzen, tragen wir dieses in die config.txt ein
+Um das "calibrate" Profil zu benutzen, tragen wir dieses in die config.txt ein
 ```
 {
    "wifi":{
@@ -161,10 +161,10 @@ Bitte nicht einfach kopieren, sondern passt eure config.txt bei dem Eintrag powd
 6. tragt auf der configGenerator.html den notierten Wert bei "Weight for 3600 steps (in grams):" ein
 7. falls ihr die calibrate.txt Geschwindigkeit angepasst habt, tragt diese bei "Stepper Speed:" ein
 8. klicke auf "Generate Configuration"
-9. es wird ein neues Pulverprofiel erzeugt
-10. erstelle auf der SD-Karte eine neue Profieldatei "PULVERNAME.txt" z.B. "RS52.txt"
-11. kopiere das neue Pulverprofiel vom configGenerator in die erstellte Profieldatei und speicher diese ab
-12. bearbeite die config.txt und trage bei powder dein neue Profiel ein, !ohne! Dateiendung. Profieldatei "RS52.txt" -> "powder":"RS52"
+9. es wird ein neues Pulverprofil erzeugt
+10. erstelle auf der SD-Karte eine neue Profildatei "PULVERNAME.txt" z.B. "RS52.txt"
+11. kopiere das neue Pulverprofil vom configGenerator in die erstellte Profildatei und speicher diese ab
+12. bearbeite die config.txt und trage bei powder dein neue Profil ein, !ohne! Dateiendung. Profildatei "RS52.txt" -> "powder":"RS52"
 
 ```
 {
@@ -182,6 +182,23 @@ Bitte nicht einfach kopieren, sondern passt eure config.txt bei dem Eintrag powd
    "beeper":"done"
 }
 ```
+
+Ihr könnt natürlich auch das Pulverprofil komplett selbst erstellen. Der Generator erzeugt nur eine Basis auf die man aufbauen kann.
+
+Noch ein paar Dinge auf die man achten sollte.
+
+Wenn man zu wenig "steps" angibt (kommt auf den Motor an der im Trickler verbaut ist) dann kann es sein der Trickler bewegt sich gar nicht.
+
+Der "speed" sollte sich zwischen 10 und 200 befinden, sonst kann es wieder ein das der Trickler sich nicht bewegt.
+
+Niedrigere trickel Geschwindigkeiten bringen meist eine Höhere Pulvermenge getrickelt.
+
+Es kann in einem Profil bei jedem Schritt eine andere Geschwindigkeit benutzt werden.
+z.B. kann man am Anfang eine langsame Geschwindigkeit benutzen um viel Pulver zu fördern und am ende hohe Geschwindigkeit um nur ein Körnchen zu trickeln
+
+Zu viele "measurements" und es kann sehr lange dauern bis ein Schritt bearbeitet ist. 
+Gerade bei den anfangs Schritten kann man mit 2 Messungen gut fahren.
+Gegen ende sollte man aber min. 5 Messungen durchführen lassen.
 
 # Logger Modus
 Um den Logger Modus zu starten bearbeite die config.txt -> "mode":"logger"
@@ -256,7 +273,7 @@ Wenn da nicht geht, schaut in eurem Router nach welche IP adresse der robo-trick
 # File Browser
 Mit dem File Browser könnt ihr die Dateien auf der SD-Karte ganz bequem über den Webbrowser bearbeiten, ohne jedes mal die SD-Karte raus nehmen zu müssen.
 
-!!! Jede Änderung an einer Config Datei (Pulverprofiel) wird erst nach einem Neustart des Tricklers übernommen !!!
+!!! Jede Änderung an einer Config Datei (Pulverprofil) wird erst nach einem Neustart des Tricklers übernommen !!!
 ![fileBrowser](https://github.com/ripper121/RoboTrickler/assets/11836272/a8935c38-c45e-40cb-8a2e-1c938096da73)
 
 
