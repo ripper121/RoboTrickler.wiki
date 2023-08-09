@@ -294,3 +294,8 @@ Falls die SD-Karte mal defekt ist oder ihr beim bearbeiten ein Fehler gemacht ha
 https://github.com/ripper121/RoboTrickler/releases
 
 Die SD-Karte muss mit FAT32 formatiert sein!
+
+# Deserialization failed
+Prüfe die config.txt und das damit verwendete Pulverprofil mit dieser Seite: https://jsonformatter.curiousconcept.com
+
+Die Seite zeigt Formatierungsfehler in den Dateien an und korrigiert sie ggf.
