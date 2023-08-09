@@ -1,1 +1,1 @@
-Welcome to the RoboTrickler wiki!
+Welcome to the Robo-Trickler wiki!
