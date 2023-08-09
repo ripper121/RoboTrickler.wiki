@@ -20,8 +20,6 @@ Jetzt sollte der Robo-Trickler mit einem standard Pulverprofiel starten.
       "protocol":"GUG",
       "baud":9600
    },
-![configGenerator](https://github.com/ripper121/RoboTrickler/assets/11836272/ac55b1f8-fdbc-4e57-9825-8d24f9ac4fe4)
-
    "mode":"trickler",
    "log_measurements":10,
    "powder":"calibrate",
@@ -220,4 +218,6 @@ Ggf. passe den "log_measurements" Wert an, falls die Messung zu ungenau sind.
 ![log_csv](https://github.com/ripper121/RoboTrickler/assets/11836272/b8e7d66b-6321-43ba-9bc8-ed71ddbcbb47)
 ![log_csv_1](https://github.com/ripper121/RoboTrickler/assets/11836272/4cb057cc-315f-410c-b3a9-7f79ab68563b)
 ![log_csv_2](https://github.com/ripper121/RoboTrickler/assets/11836272/c3e38851-7a18-4691-ab9d-6339bb3ceb9e)
+
+# WIFI Modus
 
