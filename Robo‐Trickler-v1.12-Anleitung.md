@@ -18,6 +18,8 @@ Jetzt sollte der Robo-Trickler mit einem standard Pulverprofiel starten.
       "protocol":"GUG",
       "baud":9600
    },
+![configGenerator](https://github.com/ripper121/RoboTrickler/assets/11836272/ac55b1f8-fdbc-4e57-9825-8d24f9ac4fe4)
+
    "mode":"trickler",
    "log_measurements":10,
    "powder":"calibrate",
@@ -154,6 +156,9 @@ Bitte nicht einfach kopieren, sondern passt eure config.txt bei dem Eintrag powd
 3. wenn ihr den Trickler Tank erst frisch mit Pulver aufgefüllt habt, lasst den Trickler mindestens 5x laufen, damit das Trickler rohr richtig gefüllt ist
 4. notiert euch wie viel der Trickler bei einem Durchgang (10 Umdrehungen) getrickelt hat
 5. öffnet die configGenerator.html von der SD Karte (oder im Webbrowser wenn der Trickler mit Wifi verbunden ist)
+
+
+
 6. tragt auf der configGenerator.html den notierten Wert bei "Weight for 3600 steps (in grams):" ein
 7. falls ihr die calibrate.txt Geschwindigkeit angepasst habt, tragt diese bei "Stepper Speed:" ein
 8. klicke auf "Generate Configuration"
