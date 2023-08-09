@@ -220,4 +220,32 @@ Ggf. passe den "log_measurements" Wert an, falls die Messung zu ungenau sind.
 ![log_csv_2](https://github.com/ripper121/RoboTrickler/assets/11836272/c3e38851-7a18-4691-ab9d-6339bb3ceb9e)
 
 # WIFI Modus
+Um den Wifi Modus zu Aktivieren trage SSID (Wifi Name) und PSK (Wifi Password) in die "config.txt" ein.
+!!! nur 2.4GHz Wifi wird unterstützt !!!
 
+```
+{
+   "wifi":{
+      "ssid":"Mein Wifi Name",
+      "psk":"Mein Wifi Password"
+   },
+   "scale":{
+      "protocol":"GUG",
+      "baud":9600
+   },
+   "mode":"trickler",
+   "log_measurements":10,
+   "powder":"calibrate",
+   "beeper":"done",
+   "arduino_ota":false
+}
+```
+Der Trickler sollte sich dann beim Starten mit dem WIFI verbinden und dies im Display anzeigen "Connecting WIFI...".
+Bei Erfolgreicher Verbindung steht das auch im Info Feld "WIFI".
+
+Je nachdem welchen Router Ihr habt, solltet ihr den Trickler jetzt über http://robo-trickler.local oder http://robo-trickler erreichen.
+Wenn da nicht geht, schaut in eurem Router nach welche IP adresse der robo-trickler bekommen hat und gebt diese IP dann im Browser ein, z.B. http://192.168.178.22
+
+!!! die Website vom Trickler funktioniert nur wenn er nicht Läuft, also klickt vorher nochmal auf "Stop" !!!
+
+![browser](https://github.com/ripper121/RoboTrickler/assets/11836272/ce3d6f52-4a81-46a7-b99b-9a5f939ce3d1)
