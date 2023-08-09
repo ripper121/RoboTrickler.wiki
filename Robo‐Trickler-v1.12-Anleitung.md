@@ -7,6 +7,8 @@
 
 Jetzt sollte der Robo-Trickler mit einem standard Pulverprofiel starten.
 
+![gui](https://github.com/ripper121/RoboTrickler/assets/11836272/0376c175-e307-4205-9901-a5b5ccf2d0e0)
+
 # Die Config Datei
 ```
 {
@@ -144,8 +146,7 @@ Um das "calibrate" Profiel zu benutzen, tragen wir dieses in die config.txt ein
    "mode":"trickler",
    "log_measurements":10,
    "powder":"calibrate",
-   "beeper":"done",
-   "arduino-ota":true
+   "beeper":"done"
 }
 ```
 
@@ -157,7 +158,7 @@ Bitte nicht einfach kopieren, sondern passt eure config.txt bei dem Eintrag powd
 4. notiert euch wie viel der Trickler bei einem Durchgang (10 Umdrehungen) getrickelt hat
 5. öffnet die configGenerator.html von der SD Karte (oder im Webbrowser wenn der Trickler mit Wifi verbunden ist)
 
-
+![configGenerator](https://github.com/ripper121/RoboTrickler/assets/11836272/a5200b8a-9fb2-455b-a0d2-65c438e395cf)
 
 6. tragt auf der configGenerator.html den notierten Wert bei "Weight for 3600 steps (in grams):" ein
 7. falls ihr die calibrate.txt Geschwindigkeit angepasst habt, tragt diese bei "Stepper Speed:" ein
@@ -183,3 +184,40 @@ Bitte nicht einfach kopieren, sondern passt eure config.txt bei dem Eintrag powd
    "beeper":"done"
 }
 ```
+
+# Logger Modus
+Um den Logger Modus zu starten bearbeite die config.txt -> "mode":"logger"
+Ggf. passe den "log_measurements" Wert an, falls die Messung zu ungenau sind.
+
+```
+{
+   "wifi":{
+      "ssid":"",
+      "psk":""
+   },
+   "scale":{
+      "protocol":"SBI",
+      "baud":9600
+   },
+   "mode":"logger",
+   "log_measurements":10,
+   "powder":"N135",
+   "beeper":"done"
+}
+```
+![logger](https://github.com/ripper121/RoboTrickler/assets/11836272/8f29d2a1-4764-428a-acac-aab4dfad293f)
+
+1. Klicke auf Start und platziere dein erste Objekt z.B. ein Projektil
+2. Warte bis "Count: N Saved" auf dem Display steht
+3. nehme das Projektil von der Waage und platziere es auf Position 1 in einem Brett
+4. warte bis "Place next..." auf dem Display steht
+5. platziere das nächste Projektil auf der Waage usw...
+6. wenn du alle Projektile gewogen hast klicke auf Stop
+7. öffne die Logdatei auf der SD-Karte, sie befindet sich in dem Ordner "log"
+8. die Logdatei ist im CSV format abgespeichert, dies kann man mit jedem Tabellenkalkulationsprogramm öffnen z.B. Excel
+9. Mit Excel (oder anderer Software) kann man sich jetzt die Projektile nach Gewicht sortieren
+
+![log_csv](https://github.com/ripper121/RoboTrickler/assets/11836272/b8e7d66b-6321-43ba-9bc8-ed71ddbcbb47)
+![log_csv_1](https://github.com/ripper121/RoboTrickler/assets/11836272/4cb057cc-315f-410c-b3a9-7f79ab68563b)
+![log_csv_2](https://github.com/ripper121/RoboTrickler/assets/11836272/c3e38851-7a18-4691-ab9d-6339bb3ceb9e)
+
