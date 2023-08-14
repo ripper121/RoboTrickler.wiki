@@ -18,7 +18,7 @@ https://github.com/ripper121/RoboTrickler/releases
 
 Die SD-Karte muss mit FAT32 formatiert sein!
 
-## Config
+## Konfiguration
 ```
 {
    "wifi":{
