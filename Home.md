@@ -303,6 +303,10 @@ Mit dem File Browser könnt ihr die Dateien auf der SD-Karte ganz bequem über d
 ## Reboot
 Um den Trickler neu zu Starten könnt Ihr auf "Reboot" Klicken im Webbrowser
 
+## Zielgewicht
+Um das Zielgewicht zu setzen kann man http://robo-trickler.local/setValue?targetWeight=WERT aufrufen.
+Also für 2.353g -> http://robo-trickler.local/setValue?targetWeight=2.353
+
 ## Firmware Update
 Es gibt 2 Möglichkeiten ein Firmware Update zu machen.
 
