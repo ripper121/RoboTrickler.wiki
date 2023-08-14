@@ -11,6 +11,10 @@ Jetzt sollte der Robo-Trickler mit einem standard Pulverprofil starten.
 
 ![gui](https://github.com/ripper121/RoboTrickler/assets/11836272/0376c175-e307-4205-9901-a5b5ccf2d0e0)
 
+Video:
+
+[![youtube video](https://img.youtube.com/vi/XJgkiJFMUQI/0.jpg)](https://www.youtube.com/watch?v=XJgkiJFMUQI)
+
 # SD Karte
 Falls die SD-Karte mal defekt ist oder ihr beim bearbeiten ein Fehler gemacht habt, hier könnt ihr euch die SD-Karten Daten neu runterladen.
 
