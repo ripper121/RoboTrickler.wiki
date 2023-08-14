@@ -306,7 +306,7 @@ Es gibt 2 Möglichkeiten ein Firmware Update zu machen.
 
 Die neuste Firmware findet ihr hier: https://github.com/ripper121/RoboTrickler/releases
 
-# Deserialization failed
+## Deserialization failed
 Prüfe die config.txt und das damit verwendete Pulverprofil mit dieser Seite: https://jsonformatter.curiousconcept.com
 
 Die Seite zeigt Formatierungsfehler in den Dateien an und korrigiert sie ggf.
