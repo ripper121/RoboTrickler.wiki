@@ -1,4 +1,5 @@
 # Erste Schritte
+## für Version 1.13
 
 1. Verbinde die Steuereinheit mit der Waage via RS-232 Stecker
 2. Verbinde die Steuereinheit mit dem Trickler
