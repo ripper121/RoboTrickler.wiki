@@ -242,7 +242,7 @@ Ggf. passe den "log_measurements" Wert an, falls die Messung zu ungenau sind.
 ![log_csv_2](https://github.com/ripper121/RoboTrickler/assets/11836272/c3e38851-7a18-4691-ab9d-6339bb3ceb9e)
 
 
-# WIFI Modus
+# Wifi (Wlan)
 Um den Wifi Modus zu Aktivieren trage SSID (Wifi Name) und PSK (Wifi Password) in die "config.txt" ein.
 !!! nur 2.4GHz Wifi wird unterstützt !!!
 
@@ -273,17 +273,17 @@ Wenn da nicht geht, schaut in eurem Router nach welche IP adresse der robo-trick
 
 ![browser](https://github.com/ripper121/RoboTrickler/assets/11836272/ce3d6f52-4a81-46a7-b99b-9a5f939ce3d1)
 
-# File Browser
+## File Browser
 Mit dem File Browser könnt ihr die Dateien auf der SD-Karte ganz bequem über den Webbrowser bearbeiten, ohne jedes mal die SD-Karte raus nehmen zu müssen.
 
 !!! Jede Änderung an einer Config Datei (Pulverprofil) wird erst nach einem Neustart des Tricklers übernommen !!!
 ![fileBrowser](https://github.com/ripper121/RoboTrickler/assets/11836272/a8935c38-c45e-40cb-8a2e-1c938096da73)
 
 
-# Reboot
+## Reboot
 Um den Trickler neu zu Starten könnt Ihr auf "Reboot" Klicken im Webbrowser
 
-# Firmware Update
+## Firmware Update
 Es gibt 2 Möglichkeiten ein Firmware Update zu machen.
 
 1. Ihr kopiert eine update.bin in auf die SD-Karte
@@ -297,6 +297,14 @@ Falls die SD-Karte mal defekt ist oder ihr beim bearbeiten ein Fehler gemacht ha
 https://github.com/ripper121/RoboTrickler/releases
 
 Die SD-Karte muss mit FAT32 formatiert sein!
+
+## Firmware Update
+Es gibt 2 Möglichkeiten ein Firmware Update zu machen.
+
+1. Ihr kopiert eine update.bin in auf die SD-Karte
+2. Ihr macht das Update via Webbrowser -> "FW Update"
+
+Die neuste Firmware findet ihr hier: https://github.com/ripper121/RoboTrickler/releases
 
 # Deserialization failed
 Prüfe die config.txt und das damit verwendete Pulverprofil mit dieser Seite: https://jsonformatter.curiousconcept.com
