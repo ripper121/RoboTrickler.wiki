@@ -62,7 +62,7 @@ Prüfe die config.txt und das damit verwendete Pulverprofil mit dieser Seite: ht
 Die Seite zeigt Formatierungsfehler in den Dateien an und korrigiert sie ggf.
 
 # Pulverprofil
-## Pulverprofil Aufbau
+## Aufbau
 
 Beispiel N135 Pulverprofil mit 10 Schritten:
 ```
@@ -135,7 +135,7 @@ Beispiel N135 Pulverprofil mit 10 Schritten:
 * speed <- Geschwindigkeit mit dem der Trickler sich dreht
 * measurements <- Messungen die durchgeführt werden müssen bis zum nächsten Trickel
 
-## Pulverprofil Erstellen
+## Erstellen
 
 Zum erstellen eines eigenen Pulverprofils wird das "calibrate" Profil benutzt, welches sich in der calibrate.txt befindet
 
