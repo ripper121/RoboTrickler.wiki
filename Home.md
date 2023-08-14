@@ -41,7 +41,8 @@ Jetzt sollte der Robo-Trickler mit einem standard Pulverprofil starten.
 * beep <- Es gibt 3 Modies, 1. Wenn der Trickler fertig ist soll es Piepen ("done"), 2. Beim drücken auf den Touchscreen ("button"), 3. Beides ("both")
 * arduino_ota <- nur zum entwickeln, hier wird der Arduino OTA modus an gestellt "true" oder "false" aus
 
-# Pulverprofil Aufbau
+# Pulverprofil
+## Pulverprofil Aufbau
 
 Beispiel N135 Pulverprofil mit 10 Schritten:
 ```
@@ -114,7 +115,7 @@ Beispiel N135 Pulverprofil mit 10 Schritten:
 * speed <- Geschwindigkeit mit dem der Trickler sich dreht
 * measurements <- Messungen die durchgeführt werden müssen bis zum nächsten Trickel
 
-# Pulverprofil erstellen
+## Pulverprofil erstellen
 
 Zum erstellen eines eigenen Pulverprofils wird das "calibrate" Profil benutzt, welches sich in der calibrate.txt befindet
 
