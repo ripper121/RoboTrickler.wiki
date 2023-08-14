@@ -11,7 +11,14 @@ Jetzt sollte der Robo-Trickler mit einem standard Pulverprofil starten.
 
 ![gui](https://github.com/ripper121/RoboTrickler/assets/11836272/0376c175-e307-4205-9901-a5b5ccf2d0e0)
 
-# Die Config Datei
+# SD Karte
+Falls die SD-Karte mal defekt ist oder ihr beim bearbeiten ein Fehler gemacht habt, hier könnt ihr euch die SD-Karten Daten neu runterladen.
+
+https://github.com/ripper121/RoboTrickler/releases
+
+Die SD-Karte muss mit FAT32 formatiert sein!
+
+## Config Datei
 ```
 {
    "wifi":{
@@ -40,6 +47,19 @@ Jetzt sollte der Robo-Trickler mit einem standard Pulverprofil starten.
 * powder <- der Name des Pulverprofils, wenn der Dateiname "MeinPulver.txt" ist, muss hier "MeinPulver" eingetragen werden
 * beep <- Es gibt 3 Modies, 1. Wenn der Trickler fertig ist soll es Piepen ("done"), 2. Beim drücken auf den Touchscreen ("button"), 3. Beides ("both")
 * arduino_ota <- nur zum entwickeln, hier wird der Arduino OTA modus an gestellt "true" oder "false" aus
+
+## Firmware Update
+Es gibt 2 Möglichkeiten ein Firmware Update zu machen.
+
+1. Ihr kopiert eine update.bin in auf die SD-Karte
+2. Ihr macht das Update via Webbrowser -> "FW Update"
+
+Die neuste Firmware findet ihr hier: https://github.com/ripper121/RoboTrickler/releases
+
+## Deserialization failed
+Prüfe die config.txt und das damit verwendete Pulverprofil mit dieser Seite: https://jsonformatter.curiousconcept.com
+
+Die Seite zeigt Formatierungsfehler in den Dateien an und korrigiert sie ggf.
 
 # Pulverprofil
 ## Pulverprofil Aufbau
@@ -290,23 +310,3 @@ Es gibt 2 Möglichkeiten ein Firmware Update zu machen.
 2. Ihr macht das Update via Webbrowser -> "FW Update"
 
 Die neuste Firmware findet ihr hier: https://github.com/ripper121/RoboTrickler/releases
-
-# SD Karte
-Falls die SD-Karte mal defekt ist oder ihr beim bearbeiten ein Fehler gemacht habt, hier könnt ihr euch die SD-Karten Daten neu runterladen.
-
-https://github.com/ripper121/RoboTrickler/releases
-
-Die SD-Karte muss mit FAT32 formatiert sein!
-
-## Firmware Update
-Es gibt 2 Möglichkeiten ein Firmware Update zu machen.
-
-1. Ihr kopiert eine update.bin in auf die SD-Karte
-2. Ihr macht das Update via Webbrowser -> "FW Update"
-
-Die neuste Firmware findet ihr hier: https://github.com/ripper121/RoboTrickler/releases
-
-## Deserialization failed
-Prüfe die config.txt und das damit verwendete Pulverprofil mit dieser Seite: https://jsonformatter.curiousconcept.com
-
-Die Seite zeigt Formatierungsfehler in den Dateien an und korrigiert sie ggf.
