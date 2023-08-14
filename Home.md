@@ -302,12 +302,12 @@ Mit dem File Browser könnt ihr die Dateien auf der SD-Karte ganz bequem über d
 ## Pulverprofil Generator
 ![configGenerator](https://github.com/ripper121/RoboTrickler/assets/11836272/a5200b8a-9fb2-455b-a0d2-65c438e395cf)
 
-## Reboot
-Um den Trickler neu zu Starten könnt Ihr auf "Reboot" Klicken im Webbrowser
-
 ## Zielgewicht
 Um das Zielgewicht zu setzen kann man http://robo-trickler.local/setValue?targetWeight=WERT aufrufen.
 Also für 2.353g -> http://robo-trickler.local/setValue?targetWeight=2.353
+
+## Reboot
+Um den Trickler neu zu Starten könnt Ihr auf "Reboot" Klicken im Webbrowser
 
 ## Firmware Update
 Es gibt 2 Möglichkeiten ein Firmware Update zu machen.
