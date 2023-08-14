@@ -261,6 +261,7 @@ Ggf. passe den "log_measurements" Wert an, falls die Messung zu ungenau sind.
 
 ![log_csv_2](https://github.com/ripper121/RoboTrickler/assets/11836272/c3e38851-7a18-4691-ab9d-6339bb3ceb9e)
 
+[![youtube video](https://img.youtube.com/vi/BuMvTgufnPM/0.jpg)](https://www.youtube.com/watch?v=BuMvTgufnPM)
 
 # Wifi (Wlan)
 Um den Wifi Modus zu Aktivieren trage SSID (Wifi Name) und PSK (Wifi Password) in die "config.txt" ein.
