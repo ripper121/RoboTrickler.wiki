@@ -18,7 +18,7 @@ https://github.com/ripper121/RoboTrickler/releases
 
 Die SD-Karte muss mit FAT32 formatiert sein!
 
-## Config Datei
+## Config
 ```
 {
    "wifi":{
@@ -135,7 +135,7 @@ Beispiel N135 Pulverprofil mit 10 Schritten:
 * speed <- Geschwindigkeit mit dem der Trickler sich dreht
 * measurements <- Messungen die durchgeführt werden müssen bis zum nächsten Trickel
 
-## Pulverprofil erstellen
+## Pulverprofil Erstellen
 
 Zum erstellen eines eigenen Pulverprofils wird das "calibrate" Profil benutzt, welches sich in der calibrate.txt befindet
 
