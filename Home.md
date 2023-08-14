@@ -203,7 +203,7 @@ Zu viele "measurements" und es kann sehr lange dauern bis ein Schritt bearbeitet
 Gerade bei den anfangs Schritten kann man mit 2 Messungen gut fahren.
 Gegen ende sollte man aber min. 5 Messungen durchführen lassen.
 
-# Logger Modus
+## Logger
 Um den Logger Modus zu starten bearbeite die config.txt -> "mode":"logger"
 Ggf. passe den "log_measurements" Wert an, falls die Messung zu ungenau sind.
 
