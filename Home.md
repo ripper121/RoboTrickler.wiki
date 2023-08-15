@@ -323,3 +323,43 @@ Es gibt 2 Möglichkeiten ein Firmware Update zu machen.
 2. Ihr macht das Update via Webbrowser -> "FW Update"
 
 Die neuste Firmware findet ihr hier: https://github.com/ripper121/RoboTrickler/releases
+
+
+# Waagen
+
+## G&G
+Es sollten alle G&G Waagen mit RS232 kompatibel sein.
+
+### Gender Changer Adapter
+Es wird ein RS232 Gender Changer Adapter benötigt
+* https://www.amazon.de/ASSMANN-AK-610502-000-I-Changer-Stecker-Kupplung/dp/B008HD3BXK
+
+### PLC Serie
+Empfehlung die G&G PLC100BC, max. 100g und 0,001g Messbereich reichen aus.
+Diese habe ich selbst im Einsatz.
+
+* https://waage-shop.com/PLC-Feinwaagen-Tischwaage-Praezisionswaagen_10
+* https://www.amazon.de/PLC-Baureihe-Pr%C3%A4zisionswaage-Industriewaage-Tischwaage-Batteriebetrieb/dp/B00ZCRLPY6
+
+### JJ-B Serie
+
+Empfehlung die G&G JJ100B, max. 100g und 0,001g Messbereich reichen aus.
+
+* https://waage-shop.com/JJ-B-Praezisionwaage-Laborwaage
+* https://www.amazon.de/JJ100B-Pr%C3%A4zisionswaage-Laborwaage-Industriewaage-Tischwaage/dp/B004S5V09I
+
+### JJ-BC
+Wer es ganz genau haben will kann diese Serie bentuzen.
+
+0,1 mg Messbereich.
+
+* https://waage-shop.com/JJ-BC-Industrie-Analysenwaage-mit-externer-Justierung-120g-01mg-JJ124BC
+* https://www.amazon.de/Industrie-Analysenwaage-Pr%C3%A4zisionwaage-Feinwaage-Laborwaage/dp/B00AQZEPZK
+
+## Sartorius
+
+Es sollten alle Sartorius Waagen mit RS232 kompatibel sein.
+
+Ich habe das Übertragungsprotokoll Sartorius Balance Interface (SBI) implementiert
+
+* SI-603A habe ich persönlich (sehr altes model, wurde noch von Denver vertrieben)
