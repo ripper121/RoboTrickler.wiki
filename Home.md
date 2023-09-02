@@ -330,6 +330,22 @@ Die neuste Firmware findet ihr hier: https://github.com/ripper121/RoboTrickler/r
 ## G&G
 Es sollten alle G&G Waagen mit RS232 kompatibel sein.
 
+### Waagen Einstellungen
+
+Man sollte alle Filter aus machen und die Sensibilität auf Maximal stellen.
+
+Anleitung für G&G Waagen: https://gandg.de/index.php/downloads
+
+Beispiel Einstellung für die PLC100:
+
+C1 - 0
+C2 - 0
+C3 - 6
+C4 - 27
+C5 - 0
+C6 - 0
+C7 - 0
+
 ### Gender Changer Adapter
 Es wird ein RS232 Gender Changer Adapter benötigt
 * https://www.amazon.de/ASSMANN-AK-610502-000-I-Changer-Stecker-Kupplung/dp/B008HD3BXK
