@@ -1,4 +1,4 @@
-Version 1.13
+Version 1.14
 
 # Erste Schritte
 
@@ -113,7 +113,7 @@ Beispiel N135 Pulverprofil mit 10 Schritten:
       "measurements": 15
    },
    "10": {
-      "weight": 0.001,
+      "weight": 0.000,
       "steps": 2,
       "speed": 200,
       "measurements": 20
