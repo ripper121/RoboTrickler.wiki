@@ -337,7 +337,7 @@ Man sollte alle Filter aus machen und die Sensibilität auf Maximal stellen.
 Anleitung für G&G Waagen: https://gandg.de/index.php/downloads
 
 Beispiel Einstellung für die PLC100:
-
+```
 C1 - 0
 C2 - 0
 C3 - 6
@@ -345,6 +345,7 @@ C4 - 27
 C5 - 0
 C6 - 0
 C7 - 0
+```
 
 ### Gender Changer Adapter
 Es wird ein RS232 Gender Changer Adapter benötigt
