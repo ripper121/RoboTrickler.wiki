@@ -338,13 +338,13 @@ Anleitung für G&G Waagen: https://gandg.de/index.php/downloads
 
 Beispiel Einstellung für die PLC100:
 ```
-C1 - 0
-C2 - 0
-C3 - 6
-C4 - 27
-C5 - 0
-C6 - 0
-C7 - 0
+C1 - 0 Sensibilität
+C2 - 0 Schwingungsfilter
+C3 - 6 Baudrate (9600)
+C4 - 27 Gerätenummer
+C5 - 0 Autom. Abschaltung
+C6 - 0 Belegung der Print-Taste
+C7 - 0 Hinteres Display abschalten
 ```
 
 ### Gender Changer Adapter
