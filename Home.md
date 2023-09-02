@@ -344,6 +344,7 @@ Diese habe ich selbst im Einsatz.
 ### JJ-B Serie
 
 Empfehlung die G&G JJ100B, max. 100g und 0,001g Messbereich reichen aus.
+Die G&G JJ200B wurde auch schon getestet.
 
 * https://waage-shop.com/JJ-B-Praezisionwaage-Laborwaage
 * https://www.amazon.de/JJ100B-Pr%C3%A4zisionswaage-Laborwaage-Industriewaage-Tischwaage/dp/B004S5V09I
