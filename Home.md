@@ -30,7 +30,7 @@ Die SD-Karte muss mit FAT32 formatiert sein!
       "psk":""
    },
    "scale":{
-      "protocol":"GG",
+      "protocol":"GUG",
       "baud":9600
    },
    "mode":"trickler",
@@ -44,7 +44,7 @@ Die SD-Karte muss mit FAT32 formatiert sein!
   * ssid <- Trage hier dein Wifi Name ein, nur 2.4GHz wird unterstützt!
   * psk  <- Trage hier dein Wifi Password ein
 * scale
-  * potocol <- zur Zeit werden G&G Waage "GG", Satorius (Denver) Waagen "SBI", Kern "KERN", Steingerg "STE" und A&D "AD" unterstützt
+  * potocol <- zur Zeit werden G&G Waage "GUG" ab Version 1.15 "GG" , Satorius (Denver) Waagen "SBI", Kern "KERN", Steingerg "STE" und A&D "AD" unterstützt.
   * baud <- die Geschwindigkeit mit der die Waage Daten per RS-232 überträgt
 * mode <- Es gibt 2 Modie, 1. Trickler Modus ("trickler") und 2. Logger Modus ("logger")
 * log_measurements <- Wie viele Messungen im "Logger Modus" durchgeführt werden müssen, damit der Wert in die CSV Datei geschrieben wird
