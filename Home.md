@@ -216,11 +216,17 @@ Gegen ende sollte man aber min. 5 Messungen durchführen lassen.
 
 ### Gram / Grain
 
-Wenn ihr eure Waage auf Grain gestellt habt, muss auch das Pulverprofil angepasst werden.
+Wenn ihr die Einheit eurer Waage umstellt, muss auch das Pulverprofil angepasst werden.
 
-Hierzu müsst ihr bei jedem Schritt im Profil die "weight" auf Grain umrechnen / umstellen.
+Hierzu müsst ihr bei jedem Schritt im Profil die "weight" auf Grain oder Gram umrechnen / umstellen.
 
 Wenn ihr bereits ein Profil in Gramm hab, dann einfach die Gramm mit 15,432 multiplizieren.
+
+Ihr könnt auch für jedes Pulver jeweils für Gram und Grain ein eigenes [Profil](https://github.com/ripper121/RoboTrickler/wiki#pulverprofil) anlegen.
+
+Z.B. RS14Gram.txt und RS14Grain.txt
+
+diese könnt ihr dann einfach in der [config.txt](https://github.com/ripper121/RoboTrickler/wiki#konfiguration) bei "powder" umstellen.
 
 Gram Profil:
 ```
