@@ -214,6 +214,37 @@ Zu viele "measurements" und es kann sehr lange dauern bis ein Schritt bearbeitet
 Gerade bei den anfangs Schritten kann man mit 2 Messungen gut fahren.
 Gegen ende sollte man aber min. 5 Messungen durchführen lassen.
 
+### Gram / Grain
+
+Wenn ihr eure Waage auf Grain gestellt habt, muss auch das Pulverprofil angepasst werden.
+
+Hierzu müsst ihr bei jedem Schritt im Profil die "weight" auf Grain umrechnen / umstellen.
+
+Wenn ihr bereits ein Profil in Gramm hab, dann einfach die Gramm mit 15,432 multiplizieren.
+
+Gram Profil:
+```
+{
+   "1":{
+      "weight":0.001,
+      "steps":3600,
+      "speed":200,
+      "measurements":20
+   }
+}
+```
+Umgebaut auf Grain:
+```
+{
+   "1":{
+      "weight":0.015,
+      "steps":3600,
+      "speed":200,
+      "measurements":20
+   }
+}
+```
+
 ## Firmware Update
 Es gibt 2 Möglichkeiten ein Firmware Update zu machen.
 
