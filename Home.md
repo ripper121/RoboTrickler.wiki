@@ -451,3 +451,19 @@ Speichern nicht vergessen und danach die flash.bat ausführen.
 Video Anleitung:
 
 [![youtube video](https://img.youtube.com/vi/YgwGswSUJdI/0.jpg)](https://www.youtube.com/watch?v=YgwGswSUJdI)
+
+# Hardware Aufbau
+
+Anschluss an die Waage:
+
+![image](https://github.com/ripper121/RoboTrickler/assets/11836272/402d324c-5ebe-4109-9119-ce106cf7c60f)
+
+TTL (RS232) Kabel an der Steuerung:
+
+![image](https://github.com/ripper121/RoboTrickler/assets/11836272/3f49355b-6205-420c-b77b-78484a10c055)
+
+TTL Kabel am RS232-TTL Konverter:
+
+![image](https://github.com/ripper121/RoboTrickler/assets/11836272/a707c305-6be2-4301-aab5-92149167e254)
+
+
