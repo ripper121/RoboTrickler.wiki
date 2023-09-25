@@ -1,4 +1,4 @@
-Version 1.15
+Version 1.16
 
 # Erste Schritte
 
@@ -51,6 +51,7 @@ Die SD-Karte muss mit FAT32 formatiert sein!
 * powder <- der Name des Pulverprofils, wenn der Dateiname "MeinPulver.txt" ist, muss hier "MeinPulver" eingetragen werden
 * beep <- Es gibt 3 Modies, 1. Wenn der Trickler fertig ist soll es Piepen ("done"), 2. Beim drücken auf den Touchscreen ("button"), 3. Beides ("both")
 * arduino_ota <- nur zum entwickeln, hier wird der Arduino OTA modus an gestellt "true" oder "false" aus
+* oscillate <- für Tricklerrohre die innen nicht blank sind auf "false" stellen (rohr dreht sich in eine Richtung), default ist "true" dabei bewegt sich das rohr hin und her (180°)
 
 ## Pulverprofil
 ### Aufbau
