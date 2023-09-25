@@ -37,7 +37,7 @@ Die SD-Karte muss mit FAT32 formatiert sein!
    "log_measurements":10,
    "powder":"calibrate",
    "beeper":"done",
-   "arduino_ota":false
+   "arduino_ota":false,
    "oscillate":true
 }
 ```
