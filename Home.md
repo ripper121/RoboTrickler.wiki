@@ -38,6 +38,7 @@ Die SD-Karte muss mit FAT32 formatiert sein!
    "powder":"calibrate",
    "beeper":"done",
    "arduino_ota":false
+   "oscillate":true
 }
 ```
 * wifi
