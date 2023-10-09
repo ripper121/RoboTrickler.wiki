@@ -123,6 +123,7 @@ Beispiel N135 Pulverprofil mit 10 Schritten:
 }
 ```
 * "ZAHL" <- Nummer des Schrittes, es sind 1 bis 32 Schritte möglich, muss aufsteigend nummeriert sein
+* number <- welcher Trickler verwendet werden soll, 1 oder 2, Default ist 1 wenn man den Parameter weg lässt
 * weight <- das Gewicht bei dem dieser Schritt ausgeführt wird
 * steps <- Schritte die der Trickler ausführen soll (360 = 1 Umdrehung)
 * speed <- Geschwindigkeit mit dem der Trickler sich dreht
@@ -249,6 +250,91 @@ Umgebaut auf Grain:
       "steps":3600,
       "speed":200,
       "measurements":20
+   }
+}
+```
+
+### Mehrere Trickler
+
+Über den Parameter "number" im Pulverprofil legt man fest welcher Trickler benutzt wird.
+
+Wird "number" nicht angegeben benutzt er standardmäßig Trickler 1, um kompatibel mit den alten Profilen zu bleiben.
+
+Statt ein 2. Trickler kann man hier auch ein Pulverfüllgerät​ mit einem Schrittmotor versehen und diesen im Profil genau so benutzen.
+
+Pulverprofil beispiel für 2 Trickler, in den Schritten 1-5 benutzt er Trickler 2 und in den restlichen Trickler 1:​
+
+```
+​{
+   "1": {
+      "number": 2,
+      "weight": 1,
+      "steps": 2000,
+      "speed": 200,
+      "measurements": 2
+   },
+   "2": {
+      "number": 2,
+      "weight": 0.5,
+      "steps": 1000,
+      "speed": 200,
+      "measurements": 2
+   },
+   "3": {
+      "number": 2,
+      "weight": 0.25,
+      "steps": 500,
+      "speed": 200,
+      "measurements": 2
+   },
+   "4": {
+      "number": 2,
+      "weight": 0.125,
+      "steps": 250,
+      "speed": 200,
+      "measurements": 2
+   },
+   "5": {
+      "number": 2,
+      "weight": 0.062,
+      "steps": 124,
+      "speed": 200,
+      "measurements": 2
+   },
+   "6": {
+      "number": 1,
+      "weight": 0.031,
+      "steps": 62,
+      "speed": 200,
+      "measurements": 2
+   },
+   "7": {
+      "number": 1,
+      "weight": 0.015,
+      "steps": 30,
+      "speed": 200,
+      "measurements": 2
+   },
+   "8": {
+      "number": 1,
+      "weight": 0.007,
+      "steps": 14,
+      "speed": 200,
+      "measurements": 5
+   },
+   "9": {
+      "number": 1,
+      "weight": 0.003,
+      "steps": 6,
+      "speed": 200,
+      "measurements": 15
+   },
+   "10": {
+      "number": 1,
+      "weight": 0.001,
+      "steps": 5,
+      "speed": 200,
+      "measurements": 20
    }
 }
 ```
