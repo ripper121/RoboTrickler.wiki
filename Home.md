@@ -515,6 +515,8 @@ Ich habe das Übertragungsprotokoll Sartorius Balance Interface (SBI) implementi
 
 Die Einstellungen sind für die Kern 440-21a sollten aber auf die anderen Modelle auch zutreffen.
 
+Kern 440-21a wurde erfolgreich getestet.
+
 [Betriebsanleitung Kern 440](https://dok.kern-sohn.com/manuals/files/German/440-BA-d-1643.pdf)
 
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/9e3ce085-277e-4ab2-864f-4d12626f8998)
