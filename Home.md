@@ -37,8 +37,7 @@ Die SD-Karte muss mit FAT32 formatiert sein!
    "log_measurements":10,
    "powder":"calibrate",
    "beeper":"done",
-   "arduino_ota":false,
-   "oscillate":true
+   "arduino_ota":false
 }
 ```
 * wifi
@@ -52,10 +51,8 @@ Die SD-Karte muss mit FAT32 formatiert sein!
 * powder <- der Name des Pulverprofils, wenn der Dateiname "MeinPulver.txt" ist, muss hier "MeinPulver" eingetragen werden
 * beep <- Es gibt 3 Modies, 1. Wenn der Trickler fertig ist soll es Piepen ("done"), 2. Beim drücken auf den Touchscreen ("button"), 3. Beides ("both")
 * arduino_ota <- nur zum entwickeln, hier wird der Arduino OTA modus an gestellt "true" oder "false" aus
-* oscillate <- für Tricklerrohre die innen nicht blank sind auf "false" stellen (rohr dreht sich in eine Richtung), default ist "true" dabei bewegt sich das rohr hin und her (180°)
 * debug_log <- true loggt die Daten der Wagge in eine debugLog.txt auf der SD-Karte. Default false
 * microsteps <- Microsteps Einstellung vom Schrittmotor  1/1 = 1, 1/2 = 2, ... , 1/64 = 64
-* reverse <- true = Drehrichtung umkehren, default ist false
 
 ## Pulverprofil
 ### Aufbau
@@ -131,6 +128,8 @@ Beispiel N135 Pulverprofil mit 10 Schritten:
 * steps <- Schritte die der Trickler ausführen soll (360 = 1 Umdrehung)
 * speed <- Geschwindigkeit mit dem der Trickler sich dreht
 * measurements <- Messungen die durchgeführt werden müssen bis zum nächsten Trickel
+* reverse <- true = Drehrichtung umkehren, default ist false
+* oscillate <- für Tricklerrohre die innen nicht blank sind auf "false" stellen (rohr dreht sich in eine Richtung), default ist "true" dabei bewegt sich das rohr hin und her (180°)
 
 ### Erstellen
 
