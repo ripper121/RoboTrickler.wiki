@@ -169,7 +169,7 @@ Um das "calibrate" Profil zu benutzen, tragen wir dieses in die config.txt ein
 
 Bitte nicht einfach kopieren, sondern passt eure config.txt bei dem Eintrag powder an -> "powder":"calibrate".
 
-1. wenn das erfolgt ist stellt beim Gewicht was getrickelt werden soll 3 Gram ein
+1. wenn das erfolgt ist stellt beim Gewicht was getrickelt werden soll 3 Gramm ein
 2. jetzt drückt auf Start
 3. wenn ihr den Trickler Tank erst frisch mit Pulver aufgefüllt habt, lasst den Trickler mindestens 5x laufen, damit das Trickler rohr richtig gefüllt ist
 4. notiert euch wie viel der Trickler bei einem Durchgang (10 Umdrehungen) getrickelt hat
@@ -219,21 +219,21 @@ Zu viele "measurements" und es kann sehr lange dauern bis ein Schritt bearbeitet
 Gerade bei den anfangs Schritten kann man mit 2 Messungen gut fahren.
 Gegen ende sollte man aber min. 5 Messungen durchführen lassen.
 
-### Gram / Grain
+### Gramm / Grain
 
 Wenn ihr die Einheit eurer Waage umstellt, muss auch das Pulverprofil angepasst werden.
 
-Hierzu müsst ihr bei jedem Schritt im Profil die "weight" auf Grain oder Gram umrechnen / umstellen.
+Hierzu müsst ihr bei jedem Schritt im Profil die "weight" auf Grain oder Gramm umrechnen / umstellen.
 
 Wenn ihr bereits ein Profil in Gramm hab, dann einfach die Gramm mit 15,432 multiplizieren.
 
-Ihr könnt auch für jedes Pulver jeweils für Gram und Grain ein eigenes [Profil](https://github.com/ripper121/RoboTrickler/wiki#pulverprofil) anlegen.
+Ihr könnt auch für jedes Pulver jeweils für Gramm und Grain ein eigenes [Profil](https://github.com/ripper121/RoboTrickler/wiki#pulverprofil) anlegen.
 
-Z.B. RS14Gram.txt und RS14Grain.txt
+Z.B. RS14Gramm.txt und RS14Grain.txt
 
 diese könnt ihr dann einfach in der [config.txt](https://github.com/ripper121/RoboTrickler/wiki#konfiguration) bei "powder" umstellen.
 
-Gram Profil:
+Gramm Profil:
 ```
 {
    "1":{
