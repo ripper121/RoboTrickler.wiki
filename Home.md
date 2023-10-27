@@ -55,6 +55,7 @@ Die SD-Karte muss mit FAT32 formatiert sein!
 * oscillate <- für Tricklerrohre die innen nicht blank sind auf "false" stellen (rohr dreht sich in eine Richtung), default ist "true" dabei bewegt sich das rohr hin und her (180°)
 * debug_log <- true loggt die Daten der Wagge in eine debugLog.txt auf der SD-Karte. Default false
 * microsteps <- Microsteps Einstellung vom Schrittmotor  1/1 = 1, 1/2 = 2, ... , 1/64 = 64
+* reverse <- true = Drehrichtung umkehren, default ist false
 
 ## Pulverprofil
 ### Aufbau
