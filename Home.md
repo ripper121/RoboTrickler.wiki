@@ -422,7 +422,7 @@ Um den Wifi Modus zu Aktivieren trage SSID (Wifi Name) und PSK (Wifi Password) i
 }
 ```
 Der Trickler sollte sich dann beim Starten mit dem WIFI verbinden und dies im Display anzeigen "Connecting WIFI...".
-Bei Erfolgreicher Verbindung steht das auch im Info Feld "WIFI".
+Bei Erfolgreicher Verbindung steht auch im Info Feld die IP-Adresse worüber der Trickler erreichbar ist.
 
 Je nachdem welchen Router Ihr habt, solltet ihr den Trickler jetzt über http://robo-trickler.local oder http://robo-trickler erreichen.
 Wenn da nicht geht, schaut in eurem Router nach welche IP adresse der robo-trickler bekommen hat und gebt diese IP dann im Browser ein, z.B. http://192.168.178.22
@@ -432,7 +432,7 @@ Wenn da nicht geht, schaut in eurem Router nach welche IP adresse der robo-trick
 ![browser](https://github.com/ripper121/RoboTrickler/assets/11836272/ce3d6f52-4a81-46a7-b99b-9a5f939ce3d1)
 
 ## File Browser
-Mit dem File Browser könnt ihr die Dateien auf der SD-Karte ganz bequem über den Webbrowser bearbeiten, ohne jedes mal die SD-Karte raus nehmen zu müssen.
+Mit dem File Browser könnt ihr die Dateien auf der SD-Karte ganz bequem über den Webbrowser bearbeiten, ohne jedes mal die SD-Karte raus nehmen zu müssen. Achtung, Änderungen an der Konfiguration / Profilen wird erst nach einem Neustart übernommen. Dafür ist der Reboot Button da.
 
 !!! Jede Änderung an einer Config Datei (Pulverprofil) wird erst nach einem Neustart des Tricklers übernommen !!!
 ![fileBrowser](https://github.com/ripper121/RoboTrickler/assets/11836272/a8935c38-c45e-40cb-8a2e-1c938096da73)
