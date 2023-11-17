@@ -179,7 +179,7 @@ Bitte nicht einfach kopieren, sondern passt eure config.txt bei dem Eintrag powd
 4. notiert euch wie viel der Trickler bei einem Durchgang (10 Umdrehungen) getrickelt hat
 5. öffnet die configGenerator.html von der SD Karte (oder im Webbrowser wenn der Trickler mit Wifi verbunden ist)
 
-![configGenerator](https://github.com/ripper121/RoboTrickler/assets/11836272/a5200b8a-9fb2-455b-a0d2-65c438e395cf)
+![image](https://github.com/ripper121/RoboTrickler/assets/11836272/574d357e-d3e0-47fd-80a1-d5cc05787109)
 
 6. tragt auf der configGenerator.html den notierten Wert bei "Weight for 3600 steps (in grams):" ein
 7. falls ihr die calibrate.txt Geschwindigkeit angepasst habt, tragt diese bei "Stepper Speed:" ein
