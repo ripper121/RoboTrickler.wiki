@@ -146,7 +146,8 @@ calibrate.txt
       "weight":0.001,
       "steps":3600,
       "speed":200,
-      "measurements":20
+      "measurements":20,
+      "oscillate":false
    }
 }
 ```
@@ -161,7 +162,7 @@ Um das "calibrate" Profil zu benutzen, tragen wir dieses in die config.txt ein
       "psk":""
    },
    "scale":{
-      "protocol":"SBI",
+      "protocol":"GG",
       "baud":9600
    },
    "mode":"trickler",
