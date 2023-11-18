@@ -178,17 +178,16 @@ Bitte nicht einfach kopieren, sondern passt eure config.txt bei dem Eintrag powd
 2. jetzt drückt auf Start
 3. wenn ihr den Trickler Tank erst frisch mit Pulver aufgefüllt habt, lasst den Trickler mindestens 5x laufen, damit das Trickler rohr richtig gefüllt ist
 4. notiert euch wie viel der Trickler bei einem Durchgang (10 Umdrehungen) getrickelt hat
-5. öffnet die configGenerator.html von der SD Karte (oder im Webbrowser wenn der Trickler mit Wifi verbunden ist)
+5. öffnet die profileGenerator.html von der SD Karte (oder im Webbrowser wenn der Trickler mit Wifi verbunden ist)
 
-![image](https://github.com/ripper121/RoboTrickler/assets/11836272/574d357e-d3e0-47fd-80a1-d5cc05787109)
+![image](https://github.com/ripper121/RoboTrickler/assets/11836272/ac08fe1f-686e-4745-9b82-90eb621eab54)
 
-6. tragt auf der configGenerator.html den notierten Wert bei "Weight for 3600 steps (in grams):" ein
+6. tragt auf der profileGenerator.html den notierten Wert bei "Weight for 3600 steps:" ein
 7. falls ihr die calibrate.txt Geschwindigkeit angepasst habt, tragt diese bei "Stepper Speed:" ein
-8. klicke auf "Generate Configuration"
+8. klicke auf "Generate Profile"
 9. es wird ein neues Pulverprofil erzeugt
-10. erstelle auf der SD-Karte eine neue Profildatei "PULVERNAME.txt" z.B. "RS52.txt"
-11. kopiere das neue Pulverprofil vom configGenerator in die erstellte Profildatei und speicher diese ab
-12. bearbeite die config.txt und trage bei powder dein neue Profil ein, !ohne! Dateiendung. Profildatei "RS52.txt" -> "powder":"RS52"
+10. Klickt auf Download und bennent die MyPowderName.txt in euer Pulver um
+11. bearbeite die config.txt und trage bei powder dein neues Profil ein, !ohne! Dateiendung. Profildatei "RS52.txt" -> "powder":"RS52"
 
 ```
 {
