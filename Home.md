@@ -436,7 +436,7 @@ Mit dem File Browser könnt ihr die Dateien auf der SD-Karte ganz bequem über d
 
 !!! Jede Änderung an einer Config Datei oder Pulverprofil wird erst nach einem Neustart des Tricklers übernommen !!!
 
-![image](https://github.com/ripper121/RoboTrickler/assets/11836272/b8912a1f-5d4c-4a37-8bd0-f34601e35c18)
+![image](https://github.com/ripper121/RoboTrickler/assets/11836272/dce51179-e5da-4d8e-8f7a-cf94a072341e)
 
 ## Pulverprofil Generator
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/ac08fe1f-686e-4745-9b82-90eb621eab54)
