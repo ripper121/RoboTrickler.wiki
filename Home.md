@@ -196,7 +196,7 @@ Bitte nicht einfach kopieren, sondern passt eure config.txt bei dem Eintrag powd
       "psk":""
    },
    "scale":{
-      "protocol":"SBI",
+      "protocol":"GG",
       "baud":9600
    },
    "mode":"trickler",
@@ -369,7 +369,7 @@ Ggf. passe den "log_measurements" Wert an, falls die Messung zu ungenau sind.
       "psk":""
    },
    "scale":{
-      "protocol":"SBI",
+      "protocol":"GG",
       "baud":9600
    },
    "mode":"logger",
