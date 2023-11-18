@@ -438,7 +438,7 @@ Mit dem File Browser könnt ihr die Dateien auf der SD-Karte ganz bequem über d
 ![fileBrowser](https://github.com/ripper121/RoboTrickler/assets/11836272/a8935c38-c45e-40cb-8a2e-1c938096da73)
 
 ## Pulverprofil Generator
-![configGenerator](https://github.com/ripper121/RoboTrickler/assets/11836272/a5200b8a-9fb2-455b-a0d2-65c438e395cf)
+![image](https://github.com/ripper121/RoboTrickler/assets/11836272/ac08fe1f-686e-4745-9b82-90eb621eab54)
 
 ## Zielgewicht
 Um das Zielgewicht zu setzen kann man http://robo-trickler.local/setValue?targetWeight=WERT aufrufen.
