@@ -34,7 +34,7 @@ Video Anleitung:
       "psk":""
    },
    "scale":{
-      "protocol":"GUG",
+      "protocol":"GG",
       "baud":9600
    },
    "mode":"trickler",
@@ -411,7 +411,7 @@ Um den Wifi Modus zu Aktivieren trage SSID (Wifi Name) und PSK (Wifi Password) i
       "psk":"Mein Wifi Password"
    },
    "scale":{
-      "protocol":"GUG",
+      "protocol":"GG",
       "baud":9600
    },
    "mode":"trickler",
