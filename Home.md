@@ -481,11 +481,10 @@ C7 - 0 Hinteres Display abschalten
 
 ### Gender Changer Adapter
 Es wird ein RS232 Gender Changer Adapter benötigt
-* https://www.amazon.de/ASSMANN-AK-610502-000-I-Changer-Stecker-Kupplung/dp/B008HD3BXK
+![image](https://github.com/ripper121/RoboTrickler/assets/11836272/8a4442a8-ff94-43fd-92a4-91374e3e708c)
 
-Und ein RS232-TTL Converter mit Femal Anschluss:
-![image](https://github.com/ripper121/RoboTrickler/assets/11836272/2c810b9f-1db3-4777-8108-337485d29e9c)
-
+Und ein RS232-TTL Converter mit Female Anschluss:
+![image](https://github.com/ripper121/RoboTrickler/assets/11836272/c6d66575-07e2-4255-bab5-ba949c195bcc)
 
 ### PLC Serie
 Empfehlung die G&G PLC100BC, max. 100g und 0,001g Messbereich reichen aus.
@@ -520,7 +519,7 @@ Ich habe das Übertragungsprotokoll Sartorius Balance Interface (SBI) implementi
 
 Ihr braucht ein RS232-TTL Converter mit Male Anschluss:
 
-![image](https://github.com/ripper121/RoboTrickler/assets/11836272/73699f44-637c-42ce-8375-b07d37bc7207)
+![image](https://github.com/ripper121/RoboTrickler/assets/11836272/fb07bd2f-ba54-41fd-af22-c8f09cd0b43c)
 
 ## Kern
 
@@ -538,7 +537,7 @@ Kern 440-21a wurde erfolgreich getestet.
 
 Ihr braucht ein RS232-TTL Converter mit Male Anschluss:
 
-![image](https://github.com/ripper121/RoboTrickler/assets/11836272/73699f44-637c-42ce-8375-b07d37bc7207)
+![image](https://github.com/ripper121/RoboTrickler/assets/11836272/fb07bd2f-ba54-41fd-af22-c8f09cd0b43c)
 
 ## A&D
 
@@ -554,7 +553,7 @@ SBS-LW-200A
 
 Ihr braucht ein RS232-TTL Converter mit Male Anschluss:
 
-![image](https://github.com/ripper121/RoboTrickler/assets/11836272/73699f44-637c-42ce-8375-b07d37bc7207)
+![image](https://github.com/ripper121/RoboTrickler/assets/11836272/fb07bd2f-ba54-41fd-af22-c8f09cd0b43c)
 
 
 
