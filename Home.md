@@ -538,6 +538,9 @@ SBS-LW-200A
 - 2COM
 - 9600 brt
 
+![image](https://github.com/ripper121/RoboTrickler/assets/11836272/ad7d7a08-e925-4a65-bd4b-26a1941fcecf)
+
+
 # Flash via USB
 
 Lade die ZIP runter : https://github.com/ripper121/RoboTrickler/releases/latest
