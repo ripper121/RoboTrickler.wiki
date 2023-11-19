@@ -482,7 +482,7 @@ C7 - 0 Hinteres Display abschalten
 ### Gender Changer Adapter
 Es wird ein RS232 Gender Changer Adapter benötigt:
 
-![image](https://github.com/ripper121/RoboTrickler/assets/11836272/8a4442a8-ff94-43fd-92a4-91374e3e708c)
+![image](https://github.com/ripper121/RoboTrickler/assets/11836272/f5d0d956-1c9e-4566-bcf6-dd29826dcab6)
 
 Und ein RS232-TTL Converter mit Female Anschluss:
 
