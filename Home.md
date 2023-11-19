@@ -480,10 +480,12 @@ C7 - 0 Hinteres Display abschalten
 ```
 
 ### Gender Changer Adapter
-Es wird ein RS232 Gender Changer Adapter benötigt
+Es wird ein RS232 Gender Changer Adapter benötigt:
+
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/8a4442a8-ff94-43fd-92a4-91374e3e708c)
 
 Und ein RS232-TTL Converter mit Female Anschluss:
+
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/c6d66575-07e2-4255-bab5-ba949c195bcc)
 
 ### PLC Serie
