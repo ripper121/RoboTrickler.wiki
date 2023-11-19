@@ -534,7 +534,9 @@ Sind Implementiert aber noch nicht getestet
 
 ## Steinberg
 
-Sind Implementiert aber noch nicht getestet
+SBS-LW-200A
+- 2COM
+- 9600 brt
 
 # Flash via USB
 
