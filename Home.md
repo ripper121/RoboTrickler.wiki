@@ -483,6 +483,10 @@ C7 - 0 Hinteres Display abschalten
 Es wird ein RS232 Gender Changer Adapter benötigt
 * https://www.amazon.de/ASSMANN-AK-610502-000-I-Changer-Stecker-Kupplung/dp/B008HD3BXK
 
+Und ein RS232-TTL Converter mit Femal Anschluss:
+![image](https://github.com/ripper121/RoboTrickler/assets/11836272/2c810b9f-1db3-4777-8108-337485d29e9c)
+
+
 ### PLC Serie
 Empfehlung die G&G PLC100BC, max. 100g und 0,001g Messbereich reichen aus.
 Diese habe ich selbst im Einsatz.
@@ -514,6 +518,10 @@ Ich habe das Übertragungsprotokoll Sartorius Balance Interface (SBI) implementi
 
 * SI-603A habe ich persönlich (sehr altes model, wurde noch von Denver vertrieben)
 
+Ihr braucht ein RS232-TTL Converter mit Male Anschluss:
+
+![image](https://github.com/ripper121/RoboTrickler/assets/11836272/73699f44-637c-42ce-8375-b07d37bc7207)
+
 ## Kern
 
 ### Einstellungen
@@ -528,6 +536,10 @@ Kern 440-21a wurde erfolgreich getestet.
 
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/bc7c08ad-6d81-4d17-9b1a-cc5b530ea02e)
 
+Ihr braucht ein RS232-TTL Converter mit Male Anschluss:
+
+![image](https://github.com/ripper121/RoboTrickler/assets/11836272/73699f44-637c-42ce-8375-b07d37bc7207)
+
 ## A&D
 
 Sind Implementiert aber noch nicht getestet
@@ -539,6 +551,11 @@ SBS-LW-200A
 - 9600 brt
 
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/ad7d7a08-e925-4a65-bd4b-26a1941fcecf)
+
+Ihr braucht ein RS232-TTL Converter mit Male Anschluss:
+
+![image](https://github.com/ripper121/RoboTrickler/assets/11836272/73699f44-637c-42ce-8375-b07d37bc7207)
+
 
 
 # Flash via USB
