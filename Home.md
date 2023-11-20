@@ -59,6 +59,8 @@ Video Anleitung:
 
 Auf der SD-Karte ist die configGenerator.html welche das erstellen einer Konfiguration erleichtert. Der configGenerator wird auch via Webserver bereitgestellt.
 
+Wenn die Konfiguration fertig ist, kopiert den Text in eure config.txt oder geht auf Download und kopiert die config.txt direkt auf die SD-Karte
+
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/3c5364e3-715d-4c6f-8bf3-bb50c9c94b68)
 
 
@@ -184,7 +186,7 @@ Bitte nicht einfach kopieren, sondern passt eure config.txt bei dem Eintrag powd
 4. notiert euch wie viel der Trickler bei einem Durchgang (10 Umdrehungen) getrickelt hat
 5. öffnet die profileGenerator.html von der SD Karte (oder im Webbrowser wenn der Trickler mit Wifi verbunden ist)
 
-![image](https://github.com/ripper121/RoboTrickler/assets/11836272/ac08fe1f-686e-4745-9b82-90eb621eab54)
+![image](https://github.com/ripper121/RoboTrickler/assets/11836272/9a0d2455-2591-42fe-bd09-f8511f1c4e20)
 
 6. tragt auf der profileGenerator.html den notierten Wert bei "Weight for 3600 steps:" ein
 7. falls ihr die calibrate.txt Geschwindigkeit angepasst habt, tragt diese bei "Stepper Speed:" ein
