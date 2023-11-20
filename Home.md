@@ -437,14 +437,14 @@ Wenn da nicht geht, schaut in eurem Router nach welche IP adresse der robo-trick
 
 !!! die Website vom Trickler funktioniert nur wenn er nicht Läuft, also klickt vorher nochmal auf "Stop" !!!
 
-![image](https://github.com/ripper121/RoboTrickler/assets/11836272/3c5364e3-715d-4c6f-8bf3-bb50c9c94b68)
+![image](https://github.com/ripper121/RoboTrickler/assets/11836272/6d1b3d82-a14a-4d59-b1f0-4ec83f4624f1)
 
 ## File Browser
 Mit dem File Browser könnt ihr die Dateien auf der SD-Karte ganz bequem über den Webbrowser bearbeiten, ohne jedes mal die SD-Karte raus nehmen zu müssen. Achtung, Änderungen an der Konfiguration / Profilen wird erst nach einem Neustart übernommen. Dafür ist der Reboot Button da.
 
 !!! Jede Änderung an einer Config Datei oder Pulverprofil wird erst nach einem Neustart des Tricklers übernommen !!!
 
-![image](https://github.com/ripper121/RoboTrickler/assets/11836272/a6a5a7d3-e9e8-4913-9b6c-bdea3cb3b84e)
+![image](https://github.com/ripper121/RoboTrickler/assets/11836272/e3c420b0-bd87-42ac-ae9b-8e6ad72f0107)
 
 ## Pulverprofil Generator
 
