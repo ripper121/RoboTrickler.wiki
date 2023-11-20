@@ -437,7 +437,7 @@ Wenn da nicht geht, schaut in eurem Router nach welche IP adresse der robo-trick
 
 !!! die Website vom Trickler funktioniert nur wenn er nicht Läuft, also klickt vorher nochmal auf "Stop" !!!
 
-![image](https://github.com/ripper121/RoboTrickler/assets/11836272/cc41fdaa-a56f-4205-96af-d5758cc646d4)
+![image](https://github.com/ripper121/RoboTrickler/assets/11836272/3c5364e3-715d-4c6f-8bf3-bb50c9c94b68)
 
 ## File Browser
 Mit dem File Browser könnt ihr die Dateien auf der SD-Karte ganz bequem über den Webbrowser bearbeiten, ohne jedes mal die SD-Karte raus nehmen zu müssen. Achtung, Änderungen an der Konfiguration / Profilen wird erst nach einem Neustart übernommen. Dafür ist der Reboot Button da.
