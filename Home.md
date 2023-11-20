@@ -433,7 +433,7 @@ Der Trickler sollte sich dann beim Starten mit dem WIFI verbinden und dies im Di
 Bei Erfolgreicher Verbindung steht auch im Info Feld die IP-Adresse worüber der Trickler erreichbar ist.
 
 Je nachdem welchen Router Ihr habt, solltet ihr den Trickler jetzt über http://robo-trickler.local oder http://robo-trickler erreichen.
-Wenn da nicht geht, schaut in eurem Router nach welche IP adresse der robo-trickler bekommen hat und gebt diese IP dann im Browser ein, z.B. http://192.168.178.22
+Wenn das nicht geht, benutzt die IP-Adresse welche auf dem Display der Steuerung erscheint und gebt diese IP dann im Browser ein, z.B. http://192.168.178.22
 
 !!! die Website vom Trickler funktioniert nur wenn er nicht Läuft, also klickt vorher nochmal auf "Stop" !!!
 
