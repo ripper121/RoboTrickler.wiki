@@ -533,19 +533,32 @@ Ihr braucht ein RS232-TTL Converter mit Male Anschluss:
 
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/fb07bd2f-ba54-41fd-af22-c8f09cd0b43c)
 
+### Einstellungen
+
 DAT.PROT. - SBI
+
 BAUD - 9600
+
 PARITY - NONE
+
 HANDSHK. - NONE
+
 DATABIT - 8 BITS
 
+
 KOM. AUSG. - AUTO.OHN
+
 ABBRUCH - AUS
+
 AUTO.ZYK - JEDER
+
 FORMAT - 16 ZEICH.
+
 AUTO.TARA - AUS
 
+
 DEZ.ZEICH. - DEZ.PUNKT
+
 
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/2763ccd4-52f9-4e05-be47-212e6be39fe4)
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/ad07b19b-2c40-4f48-90c5-792e7eefb256)
