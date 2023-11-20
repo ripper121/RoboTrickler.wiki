@@ -40,8 +40,7 @@ Video Anleitung:
    "mode":"trickler",
    "log_measurements":10,
    "powder":"calibrate",
-   "beeper":"done",
-   "arduino_ota":false
+   "beeper":"done"
 }
 ```
 * wifi
@@ -266,7 +265,7 @@ Umgebaut auf Grain:
 
 Wird "number" nicht angegeben benutzt er standardmäßig Trickler 1, um kompatibel mit den alten Profilen zu bleiben.
 
-Statt ein 2. Trickler kann man hier auch ein Pulverfüllgerät​ mit einem Schrittmotor versehen und diesen im Profil genau so benutzen.
+Statt ein 2. Trickler kann man hier auch ein Pulverfüllgerät​ mit einem Schrittmotor versehen und diesen im Profil genau so benutzen (hier kann die option "oscillate" hilfreich sein).
 
 Pulverprofil beispiel für 2 Trickler, in den Schritten 1-5 benutzt er Trickler 2 und in den restlichen Trickler 1:​
 
