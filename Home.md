@@ -22,6 +22,8 @@ https://github.com/ripper121/RoboTrickler/releases
 
 Die SD-Karte muss mit FAT32 formatiert sein!
 
+Unter Windows könnt ihr auch die Create_SD_Card.bat benutzen.
+
 Video Anleitung:
 
 [![youtube video](https://img.youtube.com/vi/xDl3C_Wfq4Y/0.jpg)](https://www.youtube.com/watch?v=xDl3C_Wfq4Y)
