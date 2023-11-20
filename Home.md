@@ -57,6 +57,11 @@ Video Anleitung:
 * debug_log <- true loggt die Daten der Wagge in eine debugLog.txt auf der SD-Karte. Default false
 * microsteps <- Microsteps Einstellung vom Schrittmotor  1/1 = 1, 1/2 = 2, ... , 1/64 = 64
 
+Auf der SD-Karte ist die configGenerator.html welche das erstellen einer Konfiguration erleichtert. Der configGenerator wird auch via Webserver bereitgestellt.
+
+![image](https://github.com/ripper121/RoboTrickler/assets/11836272/3c5364e3-715d-4c6f-8bf3-bb50c9c94b68)
+
+
 ## Pulverprofil
 ### Aufbau
 
