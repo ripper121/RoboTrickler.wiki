@@ -470,6 +470,8 @@ Die neuste Firmware findet ihr hier: https://github.com/ripper121/RoboTrickler/r
 ## G&G
 Es sollten alle G&G Waagen mit RS232 kompatibel sein.
 
+Hier auch eine Empfehlung für Wiederlader direkt von G&G: https://gandg.de/download/anleitungen/Wiederlader%20Infobrosch%C3%BCre.pdf
+
 ### Einstellungen
 
 Man sollte alle Filter aus machen und die Sensibilität auf Maximal stellen.
