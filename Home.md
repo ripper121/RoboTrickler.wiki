@@ -9,7 +9,8 @@ Version 1.20
 
 Jetzt sollte der Robo-Trickler mit einem standard Pulverprofil starten.
 
-![image](https://github.com/ripper121/RoboTrickler/assets/11836272/2c7be803-6940-48ac-a897-e973cdf8971e)
+![image](https://github.com/ripper121/RoboTrickler/assets/11836272/6667a9d1-e572-46f4-9f06-1de8cd2838fb)
+
 
 Video:
 
