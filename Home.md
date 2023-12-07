@@ -9,6 +9,8 @@ Version 2.00
 
 Jetzt sollte der Robo-Trickler mit einem standard Pulverprofil starten.
 
+Es MUSS für jedes Pulver [ein eigenes Profil angelegt](https://github.com/ripper121/RoboTrickler/wiki#erstellen) werden, um ein optimales Trickeln zu gewährleiste!
+
 ![screen](https://github.com/ripper121/RoboTrickler/assets/11836272/988fc66b-6269-4b3c-8205-689d55ea32a8)
 
 # SD Karte
