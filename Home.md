@@ -1,4 +1,4 @@
-Version 1.20
+Version 2.00
 
 # Erste Schritte
 
@@ -32,40 +32,50 @@ Video Anleitung:
 ## Konfiguration
 ```
 {
-   "wifi":{
-      "ssid":"",
-      "psk":""
-   },
-   "scale":{
-      "protocol":"GG",
-      "baud":9600
-   },
-   "mode":"trickler",
-   "log_measurements":10,
-   "powder":"calibrate",
-   "beeper":"done"
+  "wifi": {
+    "ssid": "",
+    "psk": "",
+    "IPStatic": "",
+    "IPGateway": "",
+    "IPSubnet": "",
+    "IPDNS": ""
+  },
+  "scale": {
+    "protocol": "GG",
+    "baud": 9600
+  },
+  "profile": "n135",
+  "log_Measurements": 20,
+  "tolerance": 0.000,
+  "alarm_threshold": 0.001,
+  "microsteps": 1,
+  "beeper": "done",
+  "debug_log": false
 }
 ```
 * wifi
   * ssid <- Trage hier dein Wifi Name ein, nur 2.4GHz wird unterstützt!
   * psk  <- Trage hier dein Wifi Password ein
+  * IPStatic <- Optional Statische IP Adresse
+  * IPGateway <- Wenn Statische IP Adresse verwendet wird muss die Gateway IP ausgefüllt werden.
+  * IPSubnet <- Wenn Statische IP Adresse verwendet wird muss die Subnet IP ausgefüllt werden.
+  * IPDNS <- Optional DNS Server IP
 * scale
-  * potocol <- zur Zeit werden G&G Waage "GUG" ab Version 1.15 "GG" , Satorius (Denver) Waagen "SBI", Kern "KERN", Steingerg "STE" und A&D "AD" unterstützt.
-  * baud <- die Geschwindigkeit mit der die Waage Daten per RS-232 überträgt
-* mode <- Es gibt 2 Modie, 1. Trickler Modus ("trickler") und 2. Logger Modus ("logger")
+  * potocol <- zur Zeit werden G&G Waage "GG" , Satorius (Denver) Waagen "SBI", Kern "KERN", Steingerg "STE" und A&D "AD" unterstützt.
+  * baud <- die Geschwindigkeit mit der die Waage Daten per RS-232 überträgt, meistens mit 9600 baud
+* profile <- der Name des Pulverprofils, wenn der Dateiname "MeinPulver.txt" ist, muss hier "MeinPulver" eingetragen werden
 * log_measurements <- Wie viele Messungen im "Logger Modus" durchgeführt werden müssen, damit der Wert in die CSV Datei geschrieben wird
-* powder <- der Name des Pulverprofils, wenn der Dateiname "MeinPulver.txt" ist, muss hier "MeinPulver" eingetragen werden
+* tolerance <- Ist die Abweichung die erlaubt ist zum Zielgewicht in %
+* alarm_threshold <- Gibt ein alarm aus wenn der Zielwert um % überschritten ist
 * beep <- Es gibt 3 Modies, 1. Wenn der Trickler fertig ist soll es Piepen ("done"), 2. Beim drücken auf den Touchscreen ("button"), 3. Beides ("both")
-* arduino_ota <- nur zum entwickeln, hier wird der Arduino OTA modus an gestellt "true" oder "false" aus
-* debug_log <- true loggt die Daten der Wagge in eine debugLog.txt auf der SD-Karte. Default false
 * microsteps <- Microsteps Einstellung vom Schrittmotor  1/1 = 1, 1/2 = 2, ... , 1/64 = 64
+* debug_log <- true loggt die Daten der Wagge in eine debugLog.txt auf der SD-Karte. Default false
 
 Auf der SD-Karte ist die configGenerator.html welche das erstellen einer Konfiguration erleichtert. Der configGenerator wird auch via Webserver bereitgestellt.
 
 Wenn die Konfiguration fertig ist, kopiert den Text in eure config.txt oder geht auf Download und kopiert die config.txt direkt auf die SD-Karte
 
-![image](https://github.com/ripper121/RoboTrickler/assets/11836272/3c5364e3-715d-4c6f-8bf3-bb50c9c94b68)
-
+![image](https://github.com/ripper121/RoboTrickler/assets/11836272/8517fdfa-cf77-41bc-a916-02b4148f9728)
 
 ## Pulverprofil
 ### Aufbau
@@ -75,63 +85,83 @@ Beispiel N135 Pulverprofil mit 10 Schritten:
 {
    "1": {
       "weight": 1,
-      "steps": 2000,
+      "steps": 4091,
       "speed": 200,
-      "measurements": 2
+      "measurements": 5,
+      "oscillate": false,
+      "reverse": false
    },
    "2": {
       "weight": 0.5,
-      "steps": 1000,
+      "steps": 2045,
       "speed": 200,
-      "measurements": 2
+      "measurements": 5,
+      "oscillate": false,
+      "reverse": false
    },
    "3": {
       "weight": 0.25,
-      "steps": 500,
+      "steps": 1023,
       "speed": 200,
-      "measurements": 2
+      "measurements": 5,
+      "oscillate": false,
+      "reverse": false
    },
    "4": {
       "weight": 0.125,
-      "steps": 250,
+      "steps": 511,
       "speed": 200,
-      "measurements": 2
+      "measurements": 5,
+      "oscillate": false,
+      "reverse": false
    },
    "5": {
-      "weight": 0.062,
-      "steps": 124,
+      "weight": 0.063,
+      "steps": 258,
       "speed": 200,
-      "measurements": 2
+      "measurements": 5,
+      "oscillate": false,
+      "reverse": false
    },
    "6": {
       "weight": 0.031,
-      "steps": 62,
+      "steps": 127,
       "speed": 200,
-      "measurements": 2
+      "measurements": 5,
+      "oscillate": false,
+      "reverse": false
    },
    "7": {
-      "weight": 0.015,
-      "steps": 30,
+      "weight": 0.016,
+      "steps": 65,
       "speed": 200,
-      "measurements": 2
+      "measurements": 5,
+      "oscillate": false,
+      "reverse": false
    },
    "8": {
-      "weight": 0.007,
-      "steps": 14,
+      "weight": 0.008,
+      "steps": 33,
       "speed": 200,
-      "measurements": 5
+      "measurements": 5,
+      "oscillate": false,
+      "reverse": false
    },
    "9": {
-      "weight": 0.003,
-      "steps": 6,
+      "weight": 0.004,
+      "steps": 16,
       "speed": 200,
-      "measurements": 15
+      "measurements": 20,
+      "oscillate": false,
+      "reverse": false
    },
    "10": {
-      "weight": 0.000,
-      "steps": 2,
+      "weight": 0,
+      "steps": 15,
       "speed": 200,
-      "measurements": 20
+      "measurements": 20,
+      "oscillate": false,
+      "reverse": false
    }
 }
 ```
@@ -141,8 +171,8 @@ Beispiel N135 Pulverprofil mit 10 Schritten:
 * steps <- Schritte die der Trickler ausführen soll (360 = 1 Umdrehung)
 * speed <- Geschwindigkeit mit dem der Trickler sich dreht
 * measurements <- Messungen die durchgeführt werden müssen bis zum nächsten Trickel
-* reverse <- true = Drehrichtung umkehren, default ist false
 * oscillate <- für Tricklerrohre die innen nicht blank sind auf "false" stellen (rohr dreht sich in eine Richtung), default ist "true" dabei bewegt sich das rohr hin und her (180°)
+* reverse <- true = Drehrichtung umkehren, default ist false
 
 ### Erstellen
 
@@ -163,57 +193,24 @@ calibrate.txt
 
 Das "calibrate" Profil dreht den Trickler 10x mit der Geschwindigkeit von 200.
 
-Um das "calibrate" Profil zu benutzen, tragen wir dieses in die config.txt ein
-```
-{
-   "wifi":{
-      "ssid":"",
-      "psk":""
-   },
-   "scale":{
-      "protocol":"GG",
-      "baud":9600
-   },
-   "mode":"trickler",
-   "log_measurements":10,
-   "powder":"calibrate",
-   "beeper":"done"
-}
-```
+Um das "calibrate" Profil zu benutzen, wählen wir dieses im "Profile Tab" mit den Pfeiltasten aus.
 
-Bitte nicht einfach kopieren, sondern passt eure config.txt bei dem Eintrag powder an -> "powder":"calibrate".
+![image](https://github.com/ripper121/RoboTrickler/assets/11836272/a941bd0a-9c93-40d5-b2b6-a844727b5865)
 
-1. wenn das erfolgt ist stellt beim Gewicht was getrickelt werden soll 3 Gramm ein
+1. wenn das erfolgt ist stellt beim Gewicht was getrickelt werden soll >3 Gramm ein
 2. jetzt drückt auf Start
 3. wenn ihr den Trickler Tank erst frisch mit Pulver aufgefüllt habt, lasst den Trickler mindestens 5x laufen, damit das Trickler rohr richtig gefüllt ist
-4. notiert euch wie viel der Trickler bei einem Durchgang (10 Umdrehungen) getrickelt hat
+4. notiert euch wie viel der Trickler bei einem Durchgang (10 Umdrehungen) getrickelt hat (ihr könnt auch den Durchschnitt von 10 Trickelvorgängen benutzen, dann wird es noch genauer)
 5. öffnet die profileGenerator.html von der SD Karte (oder im Webbrowser wenn der Trickler mit Wifi verbunden ist)
 
-![image](https://github.com/ripper121/RoboTrickler/assets/11836272/9a0d2455-2591-42fe-bd09-f8511f1c4e20)
+![image](https://github.com/ripper121/RoboTrickler/assets/11836272/1f0889a2-dd43-465e-9663-53749c10e3c1)
 
 6. tragt auf der profileGenerator.html den notierten Wert bei "Weight for 3600 steps:" ein
 7. falls ihr die calibrate.txt Geschwindigkeit angepasst habt, tragt diese bei "Stepper Speed:" ein
 8. klicke auf "Generate Profile"
 9. es wird ein neues Pulverprofil erzeugt
 10. Klickt auf Download und bennent die MyPowderName.txt in euer Pulver um
-11. bearbeite die config.txt und trage bei powder dein neues Profil ein, !ohne! Dateiendung. Profildatei "RS52.txt" -> "powder":"RS52"
-
-```
-{
-   "wifi":{
-      "ssid":"",
-      "psk":""
-   },
-   "scale":{
-      "protocol":"GG",
-      "baud":9600
-   },
-   "mode":"trickler",
-   "log_measurements":10,
-   "powder":"RS52",
-   "beeper":"done"
-}
-```
+11. Steckt die SD-Karte wieder in den Trickler, jetzt sollte euer neues Profil im "Profile Tab" auswählbar sein
 
 Ihr könnt natürlich auch das Pulverprofil komplett selbst erstellen. Der Generator erzeugt nur eine Basis auf die man aufbauen kann.
 
@@ -223,7 +220,7 @@ Wenn man zu wenig "steps" angibt (kommt auf den Motor an der im Trickler verbaut
 
 Der "speed" sollte sich zwischen 10 und 200 befinden, sonst kann es wieder ein das der Trickler sich nicht bewegt.
 
-Niedrigere trickel Geschwindigkeiten bringen meist eine Höhere Pulvermenge getrickelt.
+Niedrigere trickel Geschwindigkeiten ("speed") bringen meist eine Höhere Pulvermenge getrickelt.
 
 Es kann in einem Profil bei jedem Schritt eine andere Geschwindigkeit benutzt werden.
 z.B. kann man am Anfang eine langsame Geschwindigkeit benutzen um viel Pulver zu fördern und am ende hohe Geschwindigkeit um nur ein Körnchen zu trickeln
