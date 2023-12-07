@@ -232,7 +232,7 @@ Wenn ihr die Einheit eurer Waage umstellt, muss auch das Pulverprofil angepasst 
 
 Hierzu müsst ihr bei jedem Schritt im Profil die "weight" auf Grain oder Gramm umrechnen / umstellen.
 
-Wenn ihr bereits ein Profil in Gramm hab, dann einfach die Gramm mit 15,432 multiplizieren.
+Wenn ihr bereits ein Profil in Gramm habt, dann einfach die Gramm mit 15,432 multiplizieren.
 
 Ihr könnt auch für jedes Pulver jeweils für Gramm und Grain ein eigenes [Profil](https://github.com/ripper121/RoboTrickler/wiki#pulverprofil) anlegen.
 
