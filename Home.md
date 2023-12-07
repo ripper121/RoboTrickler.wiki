@@ -362,26 +362,10 @@ Prüfe die config.txt und das damit verwendete Pulverprofil mit dieser Seite: ht
 Die Seite zeigt Formatierungsfehler in den Dateien an und korrigiert sie ggf.
 
 # Logger
-Um den Logger Modus zu starten bearbeite die config.txt -> "mode":"logger"
-Ggf. passe den "log_measurements" Wert an, falls die Messung zu ungenau sind.
 
-```
-{
-   "wifi":{
-      "ssid":"",
-      "psk":""
-   },
-   "scale":{
-      "protocol":"GG",
-      "baud":9600
-   },
-   "mode":"logger",
-   "log_measurements":10,
-   "powder":"N135",
-   "beeper":"done"
-}
-```
-![logger](https://github.com/ripper121/RoboTrickler/assets/11836272/8f29d2a1-4764-428a-acac-aab4dfad293f)
+Drückt auf den "Logger Tab" um in den Logger Modus zu gehen
+
+![image](https://github.com/ripper121/RoboTrickler/assets/11836272/66dca116-4737-4590-a1b0-e0716063a6cd)
 
 1. Klicke auf Start und platziere dein erste Objekt z.B. ein Projektil
 2. Warte bis "Count: N Saved" auf dem Display steht
@@ -409,26 +393,28 @@ Um den Wifi Modus zu Aktivieren trage SSID (Wifi Name) und PSK (Wifi Password) i
 
 ```
 {
-   "wifi":{
-      "ssid":"Mein Wifi Name",
-      "psk":"Mein Wifi Password"
-   },
-   "scale":{
-      "protocol":"GG",
-      "baud":9600
-   },
-   "mode":"trickler",
-   "log_measurements":10,
-   "powder":"calibrate",
-   "beeper":"done",
-   "arduino_ota":false
+    "wifi": {
+        "ssid": "Mein Wifi Name",
+        "psk": "Mein Wifi Password"
+    },
+    "scale": {
+        "protocol": "GG",
+        "baud": 9600
+    },
+    "profile": "n135",
+    "log_measurements": 10,
+    "tolerance": 0,
+    "alarm_threshold": 0.05,
+    "microsteps": 1,
+    "beeper": "done",
+    "debug_log": false
 }
 ```
 Der Trickler sollte sich dann beim Starten mit dem WIFI verbinden und dies im Display anzeigen "Connecting WIFI...".
-Bei Erfolgreicher Verbindung steht auch im Info Feld die IP-Adresse worüber der Trickler erreichbar ist.
+Bei Erfolgreicher Verbindung steht auch im "Info Tab" die IP-Adresse worüber der Trickler erreichbar ist.
 
 Je nachdem welchen Router Ihr habt, solltet ihr den Trickler jetzt über http://robo-trickler.local oder http://robo-trickler erreichen.
-Wenn das nicht geht, benutzt die IP-Adresse welche auf dem Display der Steuerung erscheint und gebt diese IP dann im Browser ein, z.B. http://192.168.178.22
+Wenn das nicht geht, benutzt die IP-Adresse welche im "Info Tab" erscheint und gebt diese IP dann im Browser ein, z.B. http://192.168.178.22
 
 !!! die Website vom Trickler funktioniert nur wenn er nicht Läuft, also klickt vorher nochmal auf "Stop" !!!
 
@@ -445,13 +431,13 @@ Mit dem File Browser könnt ihr die Dateien auf der SD-Karte ganz bequem über d
 
 Hilft bei der Erstellung von Pulverprofilen
 
-![image](https://github.com/ripper121/RoboTrickler/assets/11836272/9a0d2455-2591-42fe-bd09-f8511f1c4e20)
+![image](https://github.com/ripper121/RoboTrickler/assets/11836272/a941bd0a-9c93-40d5-b2b6-a844727b5865)
 
 ## Config.txt Generator
 
 Hilft bei der Erstellung und Anpassung der config.txt
 
-![image](https://github.com/ripper121/RoboTrickler/assets/11836272/3c5364e3-715d-4c6f-8bf3-bb50c9c94b68)
+![image](https://github.com/ripper121/RoboTrickler/assets/11836272/8517fdfa-cf77-41bc-a916-02b4148f9728)
 
 ## Zielgewicht
 Um das Zielgewicht zu setzen kann man http://robo-trickler.local/setValue?targetWeight=WERT aufrufen.
@@ -479,6 +465,8 @@ Hier auch eine Empfehlung für Wiederlader direkt von G&G: https://gandg.de/down
 ### Einstellungen
 
 Man sollte alle Filter aus machen und die Sensibilität auf Maximal stellen.
+
+Falls der Gewichtswert zu sehr schwanken sollte, spielt etwas mit C1 und C2.
 
 Anleitung für G&G Waagen: https://gandg.de/index.php/downloads
 
