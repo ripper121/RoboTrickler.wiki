@@ -433,7 +433,7 @@ Mit dem File Browser könnt ihr die Dateien auf der SD-Karte ganz bequem über d
 
 Hilft bei der Erstellung von Pulverprofilen
 
-![image](https://github.com/ripper121/RoboTrickler/assets/11836272/a941bd0a-9c93-40d5-b2b6-a844727b5865)
+![image](https://github.com/ripper121/RoboTrickler/assets/11836272/1f0889a2-dd43-465e-9663-53749c10e3c1)
 
 ## Config.txt Generator
 
