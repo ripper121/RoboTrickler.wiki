@@ -565,9 +565,11 @@ https://www.sartorius.com/download/492950/manual-cubis-mce-precision-balances-wm
 ### Einstellungen
 
 RS232 Stecker Einstellung:
+
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/12f587be-d7bb-4766-b507-4f53a89fc4ee)
 
 Kern 440-21a wurde erfolgreich getestet.
+
 Kern PCB 100-3 wurde erfolgreich getestet.
 
 [Betriebsanleitung Kern 440](https://dok.kern-sohn.com/manuals/files/German/440-BA-d-1643.pdf)
