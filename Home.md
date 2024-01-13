@@ -564,19 +564,20 @@ https://www.sartorius.com/download/492950/manual-cubis-mce-precision-balances-wm
 
 ### Einstellungen
 
-Die Einstellungen sind für die Kern 440-21a sollten aber auf die anderen Modelle auch zutreffen.
+RS232 Stecker Einstellung:
+![image](https://github.com/ripper121/RoboTrickler/assets/11836272/12f587be-d7bb-4766-b507-4f53a89fc4ee)
 
 Kern 440-21a wurde erfolgreich getestet.
+Kern PCB 100-3 wurde erfolgreich getestet.
 
 [Betriebsanleitung Kern 440](https://dok.kern-sohn.com/manuals/files/German/440-BA-d-1643.pdf)
 
-![image](https://github.com/ripper121/RoboTrickler/assets/11836272/9e3ce085-277e-4ab2-864f-4d12626f8998)
+[Betriebsanleitung Kern PCB 100-3](https://www.kern-sohn.com/manuals/files/French/PCB-BA-def-1617.pdf)
 
-![image](https://github.com/ripper121/RoboTrickler/assets/11836272/bc7c08ad-6d81-4d17-9b1a-cc5b530ea02e)
+Einstellungen für Kern PCB 100-3 , die Kern 440-21a hat leider keine Filter Einstellung:
 
-Ihr braucht ein RS232-TTL Converter mit Male Anschluss:
+![KernSettigns](https://github.com/ripper121/RoboTrickler/assets/11836272/0d9a26fe-68dd-4759-9979-cf476ec7c7a0)
 
-![image](https://github.com/ripper121/RoboTrickler/assets/11836272/fb07bd2f-ba54-41fd-af22-c8f09cd0b43c)
 
 ## A&D
 
