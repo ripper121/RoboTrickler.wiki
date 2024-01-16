@@ -9,7 +9,7 @@ Version 2.00
 
 Jetzt sollte der Robo-Trickler mit einem standard Pulverprofil starten.
 
-Sollte es nicht gleich funktionieren prüft als erstes die [Einstellungen eurer Waage](https://github.com/ripper121/RoboTrickler/wiki#waagen) und ob die [https://github.com/ripper121/RoboTrickler/wiki#konfiguration](Konfiguration passt) ("protocol" & "baud")
+Sollte es nicht gleich funktionieren prüft als erstes die [Einstellungen eurer Waage](https://github.com/ripper121/RoboTrickler/wiki#waagen) und ob die [Konfiguration passt](https://github.com/ripper121/RoboTrickler/wiki#konfiguration) ("protocol" & "baud")
 
 Es MUSS für jedes Pulver [ein eigenes Profil angelegt](https://github.com/ripper121/RoboTrickler/wiki#erstellen) werden, um ein optimales Trickeln zu gewährleiste!
 
