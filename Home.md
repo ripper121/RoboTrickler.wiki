@@ -587,9 +587,9 @@ Einstellungen für Kern PCB 100-3 , die Kern 440-21a hat leider keine Filter Ein
 
 Sind Implementiert aber noch nicht getestet
 
-Ihr braucht ein RS232 Female / Weiblich Anschluss
+Ihr braucht ein RS232-TTL Converter mit Female Anschluss:
 
-![image](https://github.com/ripper121/RoboTrickler/assets/11836272/746b66a3-7ea8-4269-8935-36e17ea5ab2b)
+![image](https://github.com/ripper121/RoboTrickler/assets/11836272/c6d66575-07e2-4255-bab5-ba949c195bcc)
 
 ### Einstellungen
 
