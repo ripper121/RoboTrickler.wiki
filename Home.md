@@ -587,48 +587,53 @@ Einstellungen für Kern PCB 100-3 , die Kern 440-21a hat leider keine Filter Ein
 
 Sind Implementiert aber noch nicht getestet
 
+Ihr braucht ein RS232 Female / Weiblich Anschluss
+
+![image](https://github.com/ripper121/RoboTrickler/assets/11836272/746b66a3-7ea8-4269-8935-36e17ea5ab2b)
+
 ### Einstellungen
 
 https://www.aandd.jp/products/manual/balances/gxa_com_de.pdf
 
-Stream-Modus
+* Stream-Modus
 
-Baudrate 9600
+* Baudrate 9600
 
-Datenbits 8 Bits
+* Datenbits 8 Bits
 
-Parität KEINE (Datenbitlänge 8 Bits)
+* Parität KEINE (Datenbitlänge 8 Bits)
 
-Stoppbits 1 Bit
+* Stoppbits 1 Bit
 
-Code ASCII  
+* Code ASCII  
 
 
 https://www.aandd.jp/products/manual/balances/gp_de.PDF
+
 Kapittel  9.3
 
-  dougt-> Prt -> 3 ( StreamerModus/ Intervallspeichermodus )  
+*   dougt-> Prt -> 3 ( StreamerModus/ Intervallspeichermodus )  
 
-  dougt-> int -> 0 ( Jede Messung )  
+*   dougt-> int -> 0 ( Jede Messung )  
 
-  dougt-> PUSE -> 0 ( Keine Pause )  
+*   dougt-> PUSE -> 0 ( Keine Pause )  
 
 
-  5iF-> bPS ->  4 ( 9600 bps )
+*   5iF-> bPS ->  4 ( 9600 bps )
 
-  5iF->btPr -> 2  (8 bits, keine)
+*   5iF->btPr -> 2  (8 bits, keine)
 
-  5iF->t-UP ->  0 ( Keine Begrenzung )
+*   5iF->t-UP ->  0 ( Keine Begrenzung )
 
 
 
   optional:
 
-  bASFnc -> Cond 0 (FAST )
+*   bASFnc -> Cond 0 (FAST )
 
-  bASFnc -> 5Pd -> 1 ( 10-mal/Sekunde )    
+*   bASFnc -> 5Pd -> 1 ( 10-mal/Sekunde )    
 
-  bASFnc -> Pnt -> 0 ( Punkt (.) )  
+*   bASFnc -> Pnt -> 0 ( Punkt (.) )  
 
 
 
