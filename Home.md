@@ -590,11 +590,17 @@ Sind Implementiert aber noch nicht getestet
 https://www.aandd.jp/products/manual/balances/gxa_com_de.pdf
 
 Stream-Modus
+
 Baudrate 9600
+
 Datenbits 8 Bits
+
 Parität KEINE (Datenbitlänge 8 Bits)
+
 Stoppbits 1 Bit
+
 Code ASCII  
+
 
 https://www.aandd.jp/products/manual/balances/gp_de.PDF
 Kapittel  9.3
