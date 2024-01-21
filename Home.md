@@ -485,14 +485,10 @@ C6 - 0 Belegung der Print-Taste
 C7 - 0 Hinteres Display abschalten
 ```
 
-### Gender Changer Adapter
-Es wird ein RS232 Gender Changer Adapter benötigt:
+#RS232 Converter
 
-![image](https://github.com/ripper121/RoboTrickler/assets/11836272/f5d0d956-1c9e-4566-bcf6-dd29826dcab6)
+![image](https://github.com/ripper121/RoboTrickler/assets/11836272/4a397b8c-e06e-447c-9e50-c234959e1674)
 
-Und ein RS232-TTL Converter mit Female Anschluss:
-
-![image](https://github.com/ripper121/RoboTrickler/assets/11836272/c6d66575-07e2-4255-bab5-ba949c195bcc)
 
 ### PLC Serie
 Empfehlung die G&G PLC100BC, max. 100g und 0,001g Messbereich reichen aus.
