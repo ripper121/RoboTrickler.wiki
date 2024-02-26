@@ -47,8 +47,6 @@ Video Anleitung:
   },
   "profile": "n135",
   "log_Measurements": 20,
-  "tolerance": 0.000,
-  "alarm_threshold": 0.001,
   "microsteps": 1,
   "beeper": "done",
   "debug_log": false
@@ -66,8 +64,6 @@ Video Anleitung:
   * baud <- die Geschwindigkeit mit der die Waage Daten per RS-232 überträgt, meistens mit 9600 baud
 * profile <- der Name des Pulverprofils, wenn der Dateiname "MeinPulver.txt" ist, muss hier "MeinPulver" eingetragen werden
 * log_measurements <- Wie viele Messungen im "Logger Modus" durchgeführt werden müssen, damit der Wert in die CSV Datei geschrieben wird
-* tolerance <- Ist die Abweichung die erlaubt ist zum Zielgewicht in %
-* alarm_threshold <- Gibt ein alarm aus wenn der Zielwert um % überschritten ist
 * beep <- Es gibt 3 Modies, 1. Wenn der Trickler fertig ist soll es Piepen ("done"), 2. Beim drücken auf den Touchscreen ("button"), 3. Beides ("both")
 * microsteps <- Microsteps Einstellung vom Schrittmotor  1/1 = 1, 1/2 = 2, ... , 1/64 = 64
 * debug_log <- true loggt die Daten der Wagge in eine debugLog.txt auf der SD-Karte. Default false
@@ -89,6 +85,8 @@ Beispiel N135 Pulverprofil mit 10 Schritten:
       "steps": 4091,
       "speed": 200,
       "measurements": 5,
+      "tolerance": 0.000,
+      "alarm_threshold": 0.100,
       "oscillate": false,
       "reverse": false
    },
@@ -171,7 +169,9 @@ Beispiel N135 Pulverprofil mit 10 Schritten:
 * weight <- das Gewicht bei dem dieser Schritt ausgeführt wird
 * steps <- Schritte die der Trickler ausführen soll (360 = 1 Umdrehung)
 * speed <- Geschwindigkeit mit dem der Trickler sich dreht
-* measurements <- Messungen die durchgeführt werden müssen bis zum nächsten Trickel
+* measurements <- Messungen die durchgeführt werden müssen bis zum nächsten Trickel. Nur in Schritt 1 Definieren!
+* tolerance <- Ist die Abweichung die erlaubt ist zum Zielgewicht in der verwendeten Einheit. Nur in Schritt 1 Definieren!
+* alarm_threshold <- Gibt ein Alarm aus wenn der Zielwert um die verwendeten Einheit überschritten ist
 * oscillate <- für Tricklerrohre die innen nicht blank sind auf "false" stellen (rohr dreht sich in eine Richtung), default ist "true" dabei bewegt sich das rohr hin und her (180°)
 * reverse <- true = Drehrichtung umkehren, default ist false
 
@@ -284,6 +284,8 @@ Pulverprofil beispiel für 2 Trickler, in den Schritten 1-5 benutzt er Trickler 
       "weight": 1,
       "steps": 2000,
       "speed": 200,
+      "tolerance": 0.000,
+      "alarm_threshold": 0.100,
       "measurements": 2
    },
    "2": {
@@ -407,8 +409,6 @@ Um den Wifi Modus zu Aktivieren trage SSID (Wifi Name) und PSK (Wifi Password) i
     },
     "profile": "n135",
     "log_measurements": 10,
-    "tolerance": 0,
-    "alarm_threshold": 0.05,
     "microsteps": 1,
     "beeper": "done",
     "debug_log": false
