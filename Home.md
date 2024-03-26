@@ -7,9 +7,12 @@ Version 2.01
 3. Stelle sicher das sich die SD-Karte in der Steuereinheit befindet
 4. Verbinde die Steuereinheit mit dem Netzteil
 
-Jetzt sollte der Robo-Trickler mit einem standard Pulverprofil starten.
-
 Sollte es nicht gleich funktionieren prüft als erstes die [Einstellungen eurer Waage](https://github.com/ripper121/RoboTrickler/wiki#waagen) und ob die [Konfiguration passt](https://github.com/ripper121/RoboTrickler/wiki#konfiguration) ("protocol" & "baud")
+
+Jetzt sollte der Robo-Trickler mit einem standard (avg) Pulverprofil starten.
+
+Wähle im Profil-Tab ein passendes Pulver aus, wenn das gewünschte Pulver noch nicht da ist, nimm das "avg" Pulverprofil.
+Das "avg" Pulverprofil ist aus dem durchschnitt vieler Pulver berechnet und sollte mit jedem Pulver funktionieren.
 
 Es MUSS für jedes Pulver [ein eigenes Profil angelegt](https://github.com/ripper121/RoboTrickler/wiki#erstellen) werden, um ein optimales Trickeln zu gewährleiste!
 
