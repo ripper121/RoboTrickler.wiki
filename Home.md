@@ -14,7 +14,8 @@ Jetzt sollte der Robo-Trickler mit einem standard (avg) Pulverprofil starten.
 Wähle im Profil-Tab ein passendes Pulver aus, wenn das gewünschte Pulver noch nicht da ist, nimm das "avg" Pulverprofil.
 Das "avg" Pulverprofil ist aus dem durchschnitt vieler Pulver berechnet und sollte mit jedem Pulver funktionieren.
 
-Es MUSS für jedes Pulver [ein eigenes Profil angelegt](https://github.com/ripper121/RoboTrickler/wiki#erstellen) werden, um ein optimales Trickeln zu gewährleiste!
+**Es MUSS für jedes Pulver [ein eigenes Profil angelegt](https://github.com/ripper121/RoboTrickler/wiki#erstellen) werden, um ein optimales Trickeln zu gewährleiste!**
+
 
 ![screen](https://github.com/ripper121/RoboTrickler/assets/11836272/988fc66b-6269-4b3c-8205-689d55ea32a8)
 
