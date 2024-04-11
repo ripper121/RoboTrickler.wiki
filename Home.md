@@ -677,7 +677,7 @@ TTL Kabel am RS232-TTL Konverter:
 
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/a707c305-6be2-4301-aab5-92149167e254)
 
-Die Firmware ist für 1/1 Schritte mit dem A4988 Driver ausgelegt:
+Motor Driver Einstellungen:
 
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/1617481f-c859-44ee-93a6-0f5c7c211055)
 
