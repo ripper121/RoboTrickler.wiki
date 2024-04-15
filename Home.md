@@ -574,7 +574,11 @@ Kern 440-21a wurde erfolgreich getestet.
 
 Kern PCB 100-3 wurde erfolgreich getestet.
 
-Kern ABT-120 4NM 5-Pol Stecker
+Kern ABT-120 4NM wurde erfolgreich getestet.
+
+Kern EG-220 3NM wurde erfolgreich getestet.
+
+5-Pol Stecker:
 
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/5ded86e4-43c8-4a66-bfd4-8bf8fca7fd6b)
 
