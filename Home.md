@@ -678,6 +678,21 @@ Video Anleitung:
 
 # Hardware Aufbau
 
+Füllt den Standfuß mit etwas schweren.
+Ihr könnt z.B. Bleischrot nehmen, ich fülle ihn immer mit Gips.
+
+Prüft vor der Montage der Lager, ob das Alurohr in die Lager passt. Sollte das nicht passen, klemmt das Aluhrohr in ein Akkuschrauber / Bohrmaschine und schleift etwas mit Sandpapier den Durchmesser des Rohres runter. Prüft regelmäßig, bis alles passt.
+
+Macht vor der Montage der Lager einen Tropfen Sekundenkleber, an die Stelle wo die Lager sitzen werden.
+Genau so an die Stelle der Moto-Kupplung in die das Alurohr rein kommt.
+
+Trickler Körper und Standfuß werden auch miteinander verklebt.
+
+![image](https://github.com/ripper121/RoboTrickler/assets/11836272/73345940-74c1-419e-9a17-0448f0cc215a)
+
+3D-Ansicht: https://a360.co/3uPOsYw
+
+
 Anschluss an die Waage:
 
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/402d324c-5ebe-4109-9119-ce106cf7c60f)
