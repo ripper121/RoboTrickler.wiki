@@ -482,7 +482,7 @@ Beispiel Einstellung für die PLC100:
 ```
 C1 - 0 Sensibilität
 C2 - 0 Schwingungsfilter
-C3 - 6 Baudrate (9600)
+C3 - 6 Baudrate (9600) oder 0 (9600 baud, stream mode)
 C4 - 27 Gerätenummer
 C5 - 0 Autom. Abschaltung
 C6 - 0 Belegung der Print-Taste
