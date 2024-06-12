@@ -1,4 +1,4 @@
-Version 2.03
+Für Firmware Version 2.04
 
 # Erste Schritte
 
@@ -6,10 +6,15 @@ Version 2.03
 2. Verbinde die Steuereinheit mit dem Trickler
 3. Stelle sicher das sich die SD-Karte in der Steuereinheit befindet
 4. Verbinde die Steuereinheit mit dem Netzteil
+5. Schalte die Waage an und Nulle diese (TARE)
+
+Jetzt sollte im Display der Steuerung das gleiche Gewicht wie auf der Waage angezeigt werden.
 
 Sollte es nicht gleich funktionieren prüft als erstes die [Einstellungen eurer Waage](https://github.com/ripper121/RoboTrickler/wiki#waagen) und ob die [Konfiguration passt](https://github.com/ripper121/RoboTrickler/wiki#konfiguration) ("protocol" & "baud")
 
 Jetzt sollte der Robo-Trickler mit einem standard (avg) Pulverprofil starten.
+
+Nun musst du nur noch im Display das Zielgewicht einstellen und auf Start Drücken. Der Trickler startet nur wenn die Wagge Genullt ist (TARE).
 
 Wähle im Profil-Tab ein passendes Pulver aus, wenn das gewünschte Pulver noch nicht da ist, nimm das "avg" Pulverprofil.
 Das "avg" Pulverprofil ist aus dem durchschnitt vieler Pulver berechnet und sollte mit jedem Pulver funktionieren.
@@ -20,26 +25,25 @@ Das "avg" Pulverprofil ist aus dem durchschnitt vieler Pulver berechnet und soll
 ![screen](https://github.com/ripper121/RoboTrickler/assets/11836272/988fc66b-6269-4b3c-8205-689d55ea32a8)
 
 # SD Karte
-Falls die SD-Karte mal defekt ist oder ihr beim bearbeiten ein Fehler gemacht habt, hier könnt ihr euch die SD-Karten Daten neu runterladen.
+Falls die SD-Karte mal defekt ist oder du beim bearbeiten ein Fehler gemacht hast, hier kannst du die SD-Karten Daten neu runterladen.
 
 https://github.com/ripper121/RoboTrickler/releases
 
 Die SD-Karte muss mit FAT32 formatiert sein!
 
-Bei FAT32 gehen nur SD-Karten bis MAXIMAL 4GB!
-
-Unter Windows könnt ihr auch die "Create_SD_Card.bat" benutzen. Dort gebt ihr einfach den Laufwerksbuchstaben ein und die SD-Karte wird automatisch erstellt.
+Unter Windows kannst du auch die "Create_SD_Card.bat" benutzen. Dort gibst du einfach den Laufwerksbuchstaben ein und die SD-Karte wird automatisch erstellt.
 
 Video Anleitung:
 
 [![youtube video](https://img.youtube.com/vi/xDl3C_Wfq4Y/0.jpg)](https://www.youtube.com/watch?v=xDl3C_Wfq4Y)
 
 ## Konfiguration
+
 ```
 {
   "wifi": {
-    "ssid": "",
-    "psk": "",
+    "ssid": "MeinWlanName",
+    "psk": "MeinWlanPassword",
     "IPStatic": "",
     "IPGateway": "",
     "IPSubnet": "",
@@ -47,137 +51,174 @@ Video Anleitung:
   },
   "scale": {
     "protocol": "GG",
+    "customCode": "",
     "baud": 9600
   },
-  "profile": "n135",
+  "profile": "calibrate",
+  "weight": 2.540,
   "log_Measurements": 20,
   "microsteps": 1,
   "beeper": "done",
-  "debug_log": false
+  "debug_log": false,
+  "fw_check": true
 }
 ```
 * wifi
-  * ssid <- Trage hier dein Wifi Name ein, nur 2.4GHz wird unterstützt!
-  * psk  <- Trage hier dein Wifi Password ein
+  * ssid <- Trage hier dein Wlan Name ein, nur 2.4GHz Wlan wird unterstützt!
+  * psk  <- Trage hier dein Wlan Password ein, wenn es ein offenes Wlan ist, einfach leer lassen
   * IPStatic <- Optional Statische IP Adresse
   * IPGateway <- Wenn Statische IP Adresse verwendet wird muss die Gateway IP ausgefüllt werden.
   * IPSubnet <- Wenn Statische IP Adresse verwendet wird muss die Subnet IP ausgefüllt werden.
-  * IPDNS <- Optional DNS Server IP
+  * IPDNS <- Optional DNS Server IP, z.B. 8.8.8.8
 * scale
   * potocol <- zur Zeit werden G&G Waage "GG" , Satorius (Denver) Waagen "SBI", Kern "KERN", Steingerg "STE" und A&D "AD" unterstützt.
   * baud <- die Geschwindigkeit mit der die Waage Daten per RS-232 überträgt, meistens mit 9600 baud
+  * customCode <- Falls es sich um eine Waage handelt welche noch nicht unterstützt ist, kann man hier das Kommando eintragen, mit welchen man Daten von der Waage anfordern kann. Dieses Kommando kann man meistens dem Handbuch entnehmen.
 * profile <- der Name des Pulverprofils, wenn der Dateiname "MeinPulver.txt" ist, muss hier "MeinPulver" eingetragen werden
-* log_measurements <- Wie viele Messungen im "Logger Modus" durchgeführt werden müssen, damit der Wert in die CSV Datei geschrieben wird
-* beep <- Es gibt 3 Modies, 1. Wenn der Trickler fertig ist soll es Piepen ("done"), 2. Beim drücken auf den Touchscreen ("button"), 3. Beides ("both")
+* weight <- das zuletzt eingestellte Gewicht zum trickeln
+* log_measurements <- wie viele Messungen im "Logger Modus" durchgeführt werden müssen, damit der Wert in die CSV Datei geschrieben wird
+* beep <- es gibt 3 Modies, 1. Wenn der Trickler fertig ist soll es Piepen ("done"), 2. Beim drücken auf den Touchscreen ("button"), 3. Beides ("both")
 * microsteps <- Microsteps Einstellung vom Schrittmotor  1/1 = 1, 1/2 = 2, ... , 1/64 = 64
-* debug_log <- true loggt die Daten der Wagge in eine debugLog.txt auf der SD-Karte. Default false
+* debug_log <- true loggt die Daten der Wagge in eine debugLog.txt auf der SD-Karte. Standard Einstellung ist false
+* fw_check <- true prüft ob eine neue Firmware verfügbar ist und zeigt dies im Display an. Standard Einstellung ist true
 
 Auf der SD-Karte ist die configGenerator.html welche das erstellen einer Konfiguration erleichtert. Der configGenerator wird auch via Webserver bereitgestellt.
 
-Wenn die Konfiguration fertig ist, kopiert den Text in eure config.txt oder geht auf Download und kopiert die config.txt direkt auf die SD-Karte
+Wenn die Konfiguration fertig ist, kopiere den Text in deine config.txt oder gehe auf Download und kopiere die config.txt direkt auf die SD-Karte
 
-![image](https://github.com/ripper121/RoboTrickler/assets/11836272/8517fdfa-cf77-41bc-a916-02b4148f9728)
+![image](https://github.com/ripper121/RoboTrickler/assets/11836272/4f03a9cb-fd73-49ec-b0ca-dec5daa9c527)
 
 ## Pulverprofil
 ### Aufbau
 
-Beispiel N135 Pulverprofil mit 10 Schritten:
+Beispiel N135 Pulverprofil mit 12 Schritten:
 ```
 {
-   "1": {
-      "weight": 1,
-      "steps": 4091,
-      "speed": 200,
-      "measurements": 5,
-      "tolerance": 0.000,
-      "alarm_threshold": 0.100,
-      "oscillate": false,
-      "reverse": false
-   },
-   "2": {
-      "weight": 0.5,
-      "steps": 2045,
-      "speed": 200,
-      "measurements": 5,
-      "oscillate": false,
-      "reverse": false
-   },
-   "3": {
-      "weight": 0.25,
-      "steps": 1023,
-      "speed": 200,
-      "measurements": 5,
-      "oscillate": false,
-      "reverse": false
-   },
-   "4": {
-      "weight": 0.125,
-      "steps": 511,
-      "speed": 200,
-      "measurements": 5,
-      "oscillate": false,
-      "reverse": false
-   },
-   "5": {
-      "weight": 0.063,
-      "steps": 258,
-      "speed": 200,
-      "measurements": 5,
-      "oscillate": false,
-      "reverse": false
-   },
-   "6": {
-      "weight": 0.031,
-      "steps": 127,
-      "speed": 200,
-      "measurements": 5,
-      "oscillate": false,
-      "reverse": false
-   },
-   "7": {
-      "weight": 0.016,
-      "steps": 65,
-      "speed": 200,
-      "measurements": 5,
-      "oscillate": false,
-      "reverse": false
-   },
-   "8": {
-      "weight": 0.008,
-      "steps": 33,
-      "speed": 200,
-      "measurements": 5,
-      "oscillate": false,
-      "reverse": false
-   },
-   "9": {
-      "weight": 0.004,
-      "steps": 16,
-      "speed": 200,
-      "measurements": 20,
-      "oscillate": false,
-      "reverse": false
-   },
-   "10": {
-      "weight": 0,
-      "steps": 15,
-      "speed": 200,
-      "measurements": 20,
-      "oscillate": false,
-      "reverse": false
-   }
+    "1": {
+        "weight": 46.297,
+        "tolerance": 0,
+        "alarmThreshold": 1,
+        "stepsPerUnit": 155,
+        "steps": 7165,
+        "speed": 200,
+        "measurements": 5,
+        "oscillate": false,
+        "reverse": false,
+        "acceleration": false
+    },
+    "2": {
+        "weight": 30.865,
+        "steps": 4777,
+        "speed": 200,
+        "measurements": 5,
+        "oscillate": false,
+        "reverse": false,
+        "acceleration": false
+    },
+    "3": {
+        "weight": 15.432,
+        "steps": 2388,
+        "speed": 200,
+        "measurements": 5,
+        "oscillate": false,
+        "reverse": false,
+        "acceleration": false
+    },
+    "4": {
+        "weight": 7.716,
+        "steps": 1194,
+        "speed": 200,
+        "measurements": 5,
+        "oscillate": false,
+        "reverse": false,
+        "acceleration": false
+    },
+    "5": {
+        "weight": 3.858,
+        "steps": 597,
+        "speed": 200,
+        "measurements": 5,
+        "oscillate": false,
+        "reverse": false,
+        "acceleration": false
+    },
+    "6": {
+        "weight": 1.929,
+        "steps": 299,
+        "speed": 200,
+        "measurements": 5,
+        "oscillate": false,
+        "reverse": false,
+        "acceleration": false
+    },
+    "7": {
+        "weight": 0.965,
+        "steps": 149,
+        "speed": 200,
+        "measurements": 5,
+        "oscillate": false,
+        "reverse": false,
+        "acceleration": false
+    },
+    "8": {
+        "weight": 0.482,
+        "steps": 75,
+        "speed": 200,
+        "measurements": 5,
+        "oscillate": false,
+        "reverse": false,
+        "acceleration": false
+    },
+    "9": {
+        "weight": 0.241,
+        "steps": 37,
+        "speed": 200,
+        "measurements": 5,
+        "oscillate": false,
+        "reverse": false,
+        "acceleration": false
+    },
+    "10": {
+        "weight": 0.121,
+        "steps": 19,
+        "speed": 200,
+        "measurements": 10,
+        "oscillate": false,
+        "reverse": false,
+        "acceleration": false
+    },
+    "11": {
+        "weight": 0.06,
+        "steps": 10,
+        "speed": 200,
+        "measurements": 15,
+        "oscillate": false,
+        "reverse": false,
+        "acceleration": false
+    },
+    "12": {
+        "weight": 0,
+        "steps": 10,
+        "speed": 200,
+        "measurements": 15,
+        "oscillate": false,
+        "reverse": false,
+        "acceleration": false
+    }
 }
 ```
-* "ZAHL" <- Nummer des Schrittes, es sind 1 bis 32 Schritte möglich, muss aufsteigend nummeriert sein
-* number <- welcher Trickler verwendet werden soll, 1 oder 2, Default ist 1 wenn man den Parameter weg lässt
-* weight <- das Gewicht bei dem dieser Schritt ausgeführt wird
-* steps <- Schritte die der Trickler ausführen soll (360 = 1 Umdrehung)
+* "ZAHL" <- Nummer des Schrittes, es sind 1 bis 15 Schritte möglich, diese müssen aufsteigend nummeriert sein
+* number <- welcher Trickler verwendet werden soll, 1 oder 2, Standard ist 1 wenn man den Parameter weg lässt
+* weight <- das Gewicht bei dem dieser Schritt ausgeführt wird. Entfernung zum Zielgewicht.
+* steps <- Schritte die der Trickler ausführen soll (200 = 1 Umdrehung)
 * speed <- Geschwindigkeit mit dem der Trickler sich dreht
-* measurements <- Messungen die durchgeführt werden müssen bis zum nächsten Trickel. Nur in Schritt 1 Definieren!
+* measurements <- Anzahl gleicher Messergebnisse von der Waage welche kommen müssen bis zum nächsten Trickel
 * tolerance <- Ist die Abweichung die erlaubt ist zum Zielgewicht in der verwendeten Einheit. Nur in Schritt 1 Definieren!
-* alarm_threshold <- Gibt ein Alarm aus wenn der Zielwert um die verwendeten Einheit überschritten ist
+* alarm_threshold <- Gibt ein Alarm aus wenn der Zielwert um die verwendeten Einheit überschritten ist. Nur in Schritt 1 Definieren!
 * oscillate <- für Tricklerrohre die innen nicht blank sind auf "false" stellen (rohr dreht sich in eine Richtung), default ist "true" dabei bewegt sich das rohr hin und her (180°)
-* reverse <- true = Drehrichtung umkehren, default ist false
+* reverse <- true Drehrichtung umkehren, default ist false
+* stepsPerUnit <- schritte die es braucht um 1 Gramm oder 1 Grain zu Trickeln, Anhand dieses Wertes wird der erste Trickelschrit berechnet, um möglichst schnell zum Zielgewicht zu kommen, wird stepsPerUnit weg gelassen oder auf 0 gesetzt, dann wählt er den nächst passenden Schritt vom Profil aus.  Nur in Schritt 1 Definieren!
+* acceleration <- true = der Tricklermotor beschleunigt, das ist bei hoher Motordrehzahl nötig, sonst vibriert der Motor nur
 
 ### Erstellen
 
@@ -187,37 +228,40 @@ calibrate.txt
 ```
 {
    "1":{
-      "weight":0.001,
-      "steps":3600,
+      "weight":0.000,
+      "steps":20000,
       "speed":200,
-      "measurements":20,
-      "oscillate":false
+      "alarmThreshold": 1,
+      "measurements":20
    }
 }
 ```
 
 Das "calibrate" Profil dreht den Trickler 10x mit der Geschwindigkeit von 200.
 
-Um das "calibrate" Profil zu benutzen, wählen wir dieses im "Profile Tab" mit den Pfeiltasten aus.
+Um das "calibrate" Profil zu benutzen, wähle dieses im "Profile Tab" auf der Steuerung mit den Pfeiltasten aus.
 
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/a941bd0a-9c93-40d5-b2b6-a844727b5865)
 
-1. wenn das erfolgt ist stellt beim Gewicht was getrickelt werden soll >3 Gramm ein
-2. jetzt drückt auf Start
-3. wenn ihr den Trickler Tank erst frisch mit Pulver aufgefüllt habt, lasst den Trickler mindestens 5x laufen, damit das Trickler rohr richtig gefüllt ist
-4. notiert euch wie viel der Trickler bei einem Durchgang (10 Umdrehungen) getrickelt hat (ihr könnt auch den Durchschnitt von 10 Trickelvorgängen benutzen, dann wird es noch genauer)
+1. wenn das erfolgt ist stell beim Gewicht welches getrickelt werden soll >3 Gramm oder >40 Grain ein
+2. jetzt drücke auf Start
+3. wenn du den Trickler Tank erst frisch mit Pulver aufgefüllt hast, lasse den Trickler mindestens 3x mit dem calibrate Profil laufen, damit das Tricklerrohr richtig gefüllt ist
+4. notiere dir wie viel der Trickler bei einem Durchgang (10 Umdrehungen) getrickelt hat
 5. öffnet die profileGenerator.html von der SD Karte (oder im Webbrowser wenn der Trickler mit Wifi verbunden ist)
 
-![image](https://github.com/ripper121/RoboTrickler/assets/11836272/1f0889a2-dd43-465e-9663-53749c10e3c1)
+![image](https://github.com/ripper121/RoboTrickler/assets/11836272/67fcc33f-f18f-44a9-9f25-5ea08cc997fe)
 
-6. tragt auf der profileGenerator.html den notierten Wert bei "Weight for 3600 steps:" ein
-7. falls ihr die calibrate.txt Geschwindigkeit angepasst habt, tragt diese bei "Stepper Speed:" ein
+6. trage beim "Profile Generator" den notierten Wert bei "Weight of Calibration run (20000 Steps)" ein
+7. wähle die Einheit mit der du getrickelt hast, Unit Gramm / Grain
 8. klicke auf "Generate Profile"
 9. es wird ein neues Pulverprofil erzeugt
-10. Klickt auf Download und bennent die MyPowderName.txt in euer Pulver um
-11. Steckt die SD-Karte wieder in den Trickler, jetzt sollte euer neues Profil im "Profile Tab" auswählbar sein
+10. trage ein Profilname ein, am einfachsten das Pulver Kürzel, bei "Vihtavuori n140" z.B. n140
+11. klicke auf Download
+12. kopiere das heruntergeladene Profil in das Hauptverzeichniss der SD-Karte
+13. Steckt die SD-Karte wieder in den Trickler und starte diesen neu (Strom ab / dran)
+14. jetzt sollte euer neues Profil im "Profile Tab" auswählbar sein
 
-Ihr könnt natürlich auch das Pulverprofil komplett selbst erstellen. Der Generator erzeugt nur eine Basis auf die man aufbauen kann.
+Du kannst natürlich auch das Pulverprofil komplett selbst erstellen. Der Generator erzeugt nur eine Basis auf die man aufbauen kann.
 
 Noch ein paar Dinge auf die man achten sollte.
 
@@ -236,17 +280,17 @@ Gegen ende sollte man aber min. 5 Messungen durchführen lassen.
 
 ### Gramm / Grain
 
-Wenn ihr die Einheit eurer Waage umstellt, muss auch das Pulverprofil angepasst werden.
+Wenn du die Einheit der Waage umstellt, muss auch das Pulverprofil angepasst werden.
 
-Hierzu müsst ihr bei jedem Schritt im Profil die "weight" auf Grain oder Gramm umrechnen / umstellen.
+Hierzu musst du bei jedem Schritt im Profil die "weight" auf Grain oder Gramm umrechnen / umstellen.
 
-Wenn ihr bereits ein Profil in Gramm habt, dann einfach die Gramm mit 15,432 multiplizieren.
+Wenn du bereits ein Profil in Gramm hast, dann einfach die Gramm mit 15,432 multiplizieren.
 
-Ihr könnt auch für jedes Pulver jeweils für Gramm und Grain ein eigenes [Profil](https://github.com/ripper121/RoboTrickler/wiki#pulverprofil) anlegen.
+DU kannst auch für jedes Pulver jeweils für Gramm und Grain ein eigenes [Profil](https://github.com/ripper121/RoboTrickler/wiki#pulverprofil) anlegen.
 
 Z.B. RS14Gramm.txt und RS14Grain.txt
 
-diese könnt ihr dann einfach in der [config.txt](https://github.com/ripper121/RoboTrickler/wiki#konfiguration) bei "powder" umstellen.
+diese kannst du dann einfach in der [config.txt](https://github.com/ripper121/RoboTrickler/wiki#konfiguration) bei "powder" umstellen.
 
 Gramm Profil:
 ```
