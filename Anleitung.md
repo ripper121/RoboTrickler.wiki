@@ -10,7 +10,7 @@ Für Firmware Version 2.04
 
 Jetzt sollte im Display der Steuerung das gleiche Gewicht wie auf der Waage angezeigt werden.
 
-Sollte es nicht gleich funktionieren prüft als erstes die [Einstellungen eurer Waage](https://github.com/ripper121/RoboTrickler/wiki#waagen) und ob die [Konfiguration passt](https://github.com/ripper121/RoboTrickler/wiki#konfiguration) ("protocol" & "baud")
+Sollte es nicht gleich funktionieren prüft als erstes die [Einstellungen der Waage](https://github.com/ripper121/RoboTrickler/wiki#waagen) und ob die [Konfiguration passt](https://github.com/ripper121/RoboTrickler/wiki#konfiguration) ("protocol" & "baud")
 
 Jetzt sollte der Robo-Trickler mit einem standard (avg) Pulverprofil starten.
 
