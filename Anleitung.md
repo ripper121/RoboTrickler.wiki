@@ -650,11 +650,7 @@ Ihr braucht einen RS232-TTL Converter mit Male Anschluss:
 
 Lade die ZIP herunter: https://github.com/ripper121/RoboTrickler/releases/latest
 
-Entpacke sie, öffne die flash.bat und trage den COM Port ein, dann drücke auf Enter. Im Geräte-Manager wird dir der COM-Port angezeigt (in meinem Fall, COM7).
-
-Video Anleitung:
-
-[![youtube video](https://img.youtube.com/vi/YgwGswSUJdI/0.jpg)](https://www.youtube.com/watch?v=YgwGswSUJdI)
+Entpacke sie, öffne die flash.bat und trage den COM Port ein, dann drücke auf Enter. Im Geräte-Manager wird dir der COM-Port angezeigt (in meinem Fall, COM7)
 
 # Hardware Aufbau
 
