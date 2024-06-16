@@ -14,7 +14,11 @@ Der Robo-Trickler sollte jetzt mit einem Standard (avg) Pulverprofil starten. St
 
 Wähle im Profil-Tab ein passendes Pulver aus. Falls das gewünschte Pulver nicht vorhanden ist, verwende das "avg" Pulverprofil. Das "avg" Pulverprofil ist ein Durchschnitt vieler Pulver und sollte mit jedem Pulver funktionieren.
 
+**Jede Waage MUSS vor dem Gebrauch warm Laufen, je nach Modell bis zu 1h!
+Ansonsten "driftet" der gewogene Wert und die Waage geht nicht auf 0 wenn man die Pulverpfanne leer auf die Waage stellt.**
+
 **Für jedes Pulver MUSS ein [eigenes Profil angelegt](https://github.com/ripper121/RoboTrickler/wiki#erstellen) werden, um ein optimales Trickeln zu gewährleisten!**
+
 
 ![screen](https://github.com/ripper121/RoboTrickler/assets/11836272/988fc66b-6269-4b3c-8205-689d55ea32a8)
 
