@@ -22,9 +22,9 @@ Ansonsten "driftet" der gewogene Wert und die Waage geht nicht auf 0 wenn man di
 
 ![screen](https://github.com/ripper121/RoboTrickler/assets/11836272/988fc66b-6269-4b3c-8205-689d55ea32a8)
 
-## Pulverprofil
+# Pulverprofil
 
-### Aufbau
+## Aufbau
 
 Beispiel N135 Pulverprofil mit 12 Schritten:
 
@@ -159,7 +159,7 @@ Beispiel N135 Pulverprofil mit 12 Schritten:
 * stepsPerUnit: Schritte, die es braucht, um 1 Gramm oder 1 Grain zu trickeln. Anhand dieses Wertes wird der erste Trickelschritt berechnet, um möglichst schnell zum Zielgewicht zu kommen. Wird stepsPerUnit weggelassen oder auf 0 gesetzt, wählt er den nächst passenden Schritt vom Profil aus. Nur in Schritt 1 definieren!
 * acceleration: true, der Tricklermotor beschleunigt. Das ist bei hoher Motordrehzahl nötig, sonst vibriert der Motor nur.
 
-### Erstellen
+## Erstellen
 
 Zum Erstellen eines eigenen Pulverprofils wird das "calibrate" Profil benutzt, welches sich in der calibrate.txt befindet.
 
@@ -209,7 +209,7 @@ Noch ein paar Hinweise:
 * In einem Profil kann bei jedem Schritt eine andere Geschwindigkeit benutzt werden, z.B. am Anfang eine langsame Geschwindigkeit für viel Pulver und am Ende eine hohe Geschwindigkeit für nur ein Körnchen.
 * Zu viele "measurements" und es kann sehr lange dauern, bis ein Schritt bearbeitet ist. Am Anfang reichen meist 2 Messungen, am Ende sollten es mindestens 5 sein.
 
-### Gramm / Grain
+## Gramm / Grain
 
 Wenn du die Einheit der Waage umstellst, muss auch das Pulverprofil angepasst werden.
 
@@ -245,7 +245,7 @@ Umgebaut auf Grain:
 }
 ```
 
-### Mehrere Trickler
+## Mehrere Trickler
 
 Über den Parameter "number" im Pulverprofil wird festgelegt, welcher Trickler benutzt wird. Wird "number" nicht angegeben, benutzt er standardmäßig Trickler 1, um kompatibel mit alten Profilen zu bleiben.
 
