@@ -22,68 +22,6 @@ Ansonsten "driftet" der gewogene Wert und die Waage geht nicht auf 0 wenn man di
 
 ![screen](https://github.com/ripper121/RoboTrickler/assets/11836272/988fc66b-6269-4b3c-8205-689d55ea32a8)
 
-# SD-Karte
-
-Falls die SD-Karte defekt ist oder beim Bearbeiten Fehler aufgetreten sind, können die SD-Karten-Daten [hier](https://github.com/ripper121/RoboTrickler/releases) neu heruntergeladen werden. Die SD-Karte muss mit FAT32 formatiert sein!
-
-Unter Windows kannst du auch die "Create_SD_Card.bat" nutzen. Gib den Laufwerksbuchstaben ein und die SD-Karte wird automatisch erstellt.
-
-Video Anleitung:
-
-[![youtube video](https://img.youtube.com/vi/xDl3C_Wfq4Y/0.jpg)](https://www.youtube.com/watch?v=xDl3C_Wfq4Y)
-
-## Konfiguration
-
-```json
-{
-  "wifi": {
-    "ssid": "MeinWlanName",
-    "psk": "MeinWlanPassword",
-    "IPStatic": "",
-    "IPGateway": "",
-    "IPSubnet": "",
-    "IPDNS": ""
-  },
-  "scale": {
-    "protocol": "GG",
-    "customCode": "",
-    "baud": 9600
-  },
-  "profile": "calibrate",
-  "weight": 2.540,
-  "log_Measurements": 20,
-  "microsteps": 1,
-  "beeper": "done",
-  "debug_log": false,
-  "fw_check": true
-}
-```
-
-* wifi
-  * ssid: Trage hier deinen WLAN-Namen ein. Nur 2.4GHz WLAN wird unterstützt!
-  * psk: Trage hier dein WLAN-Passwort ein. Bei offenem WLAN einfach leer lassen.
-  * IPStatic: Optional, statische IP-Adresse.
-  * IPGateway: Wenn statische IP-Adresse verwendet wird, muss die Gateway-IP ausgefüllt werden.
-  * IPSubnet: Wenn statische IP-Adresse verwendet wird, muss die Subnet-IP ausgefüllt werden.
-  * IPDNS: Optional, DNS-Server-IP, z.B. 8.8.8.8.
-* scale
-  * protocol: Unterstützte Waagenprotokolle: G&G "GG", Sartorius (Denver) "SBI", Kern "KERN", Steinberg "STE" und A&D "AD".
-  * baud: Die Geschwindigkeit, mit der die Waage Daten per RS-232 überträgt, meistens 9600 baud.
-  * customCode: Falls eine nicht unterstützte Waage verwendet wird, kann hier das Kommando eingetragen werden, mit dem Daten von der Waage angefordert werden. Dieses Kommando ist meist im Handbuch der Waage zu finden.
-* profile: Der Name des Pulverprofils. Wenn der Dateiname "MeinPulver.txt" ist, muss hier "MeinPulver" eingetragen werden.
-* weight: Das zuletzt eingestellte Gewicht zum Trickeln.
-* log_measurements: Anzahl der Messungen im "Logger Modus", die durchgeführt werden müssen, damit der Wert in die CSV-Datei geschrieben wird.
-* beeper: Es gibt drei Modi: 1. Bei Abschluss des Trickelns piepen ("done"), 2. Beim Drücken auf den Touchscreen ("button"), 3. Beides ("both").
-* microsteps: Microsteps-Einstellung des Schrittmotors 1/1 = 1, 1/2 = 2, ..., 1/64 = 64.
-* debug_log: true loggt die Daten der Waage in eine debugLog.txt auf der SD-Karte. Standard-Einstellung ist false.
-* fw_check: true prüft, ob eine neue Firmware verfügbar ist und zeigt dies im Display an. Standard-Einstellung ist true.
-
-Auf der SD-Karte befindet sich die configGenerator.html, welche das Erstellen einer Konfiguration erleichtert. Der configGenerator wird auch via Webserver bereitgestellt.
-
-Wenn die Konfiguration fertig ist, kopiere den Text in deine config.txt oder gehe auf Download und kopiere die config.txt direkt auf die SD-Karte.
-
-![image](https://github.com/ripper121/RoboTrickler/assets/11836272/4f03a9cb-fd73-49ec-b0ca-dec5daa9c527)
-
 ## Pulverprofil
 
 ### Aufbau
@@ -391,6 +329,69 @@ Pulverprofil-Beispiel für 2 Trickler, in den Schritten 1-5 benutzt er Trickler 
    }
 }
 ```
+
+# SD-Karte
+
+Falls die SD-Karte defekt ist oder beim Bearbeiten Fehler aufgetreten sind, können die SD-Karten-Daten [hier](https://github.com/ripper121/RoboTrickler/releases) neu heruntergeladen werden. Die SD-Karte muss mit FAT32 formatiert sein!
+
+Unter Windows kannst du auch die "Create_SD_Card.bat" nutzen. Gib den Laufwerksbuchstaben ein und die SD-Karte wird automatisch erstellt.
+
+Video Anleitung:
+
+[![youtube video](https://img.youtube.com/vi/xDl3C_Wfq4Y/0.jpg)](https://www.youtube.com/watch?v=xDl3C_Wfq4Y)
+
+## Konfiguration
+
+```json
+{
+  "wifi": {
+    "ssid": "MeinWlanName",
+    "psk": "MeinWlanPassword",
+    "IPStatic": "",
+    "IPGateway": "",
+    "IPSubnet": "",
+    "IPDNS": ""
+  },
+  "scale": {
+    "protocol": "GG",
+    "customCode": "",
+    "baud": 9600
+  },
+  "profile": "calibrate",
+  "weight": 2.540,
+  "log_Measurements": 20,
+  "microsteps": 1,
+  "beeper": "done",
+  "debug_log": false,
+  "fw_check": true
+}
+```
+
+* wifi
+  * ssid: Trage hier deinen WLAN-Namen ein. Nur 2.4GHz WLAN wird unterstützt!
+  * psk: Trage hier dein WLAN-Passwort ein. Bei offenem WLAN einfach leer lassen.
+  * IPStatic: Optional, statische IP-Adresse.
+  * IPGateway: Wenn statische IP-Adresse verwendet wird, muss die Gateway-IP ausgefüllt werden.
+  * IPSubnet: Wenn statische IP-Adresse verwendet wird, muss die Subnet-IP ausgefüllt werden.
+  * IPDNS: Optional, DNS-Server-IP, z.B. 8.8.8.8.
+* scale
+  * protocol: Unterstützte Waagenprotokolle: G&G "GG", Sartorius (Denver) "SBI", Kern "KERN", Steinberg "STE" und A&D "AD".
+  * baud: Die Geschwindigkeit, mit der die Waage Daten per RS-232 überträgt, meistens 9600 baud.
+  * customCode: Falls eine nicht unterstützte Waage verwendet wird, kann hier das Kommando eingetragen werden, mit dem Daten von der Waage angefordert werden. Dieses Kommando ist meist im Handbuch der Waage zu finden.
+* profile: Der Name des Pulverprofils. Wenn der Dateiname "MeinPulver.txt" ist, muss hier "MeinPulver" eingetragen werden.
+* weight: Das zuletzt eingestellte Gewicht zum Trickeln.
+* log_measurements: Anzahl der Messungen im "Logger Modus", die durchgeführt werden müssen, damit der Wert in die CSV-Datei geschrieben wird.
+* beeper: Es gibt drei Modi: 1. Bei Abschluss des Trickelns piepen ("done"), 2. Beim Drücken auf den Touchscreen ("button"), 3. Beides ("both").
+* microsteps: Microsteps-Einstellung des Schrittmotors 1/1 = 1, 1/2 = 2, ..., 1/64 = 64.
+* debug_log: true loggt die Daten der Waage in eine debugLog.txt auf der SD-Karte. Standard-Einstellung ist false.
+* fw_check: true prüft, ob eine neue Firmware verfügbar ist und zeigt dies im Display an. Standard-Einstellung ist true.
+
+Auf der SD-Karte befindet sich die configGenerator.html, welche das Erstellen einer Konfiguration erleichtert. Der configGenerator wird auch via Webserver bereitgestellt.
+
+Wenn die Konfiguration fertig ist, kopiere den Text in deine config.txt oder gehe auf Download und kopiere die config.txt direkt auf die SD-Karte.
+
+![image](https://github.com/ripper121/RoboTrickler/assets/11836272/4f03a9cb-fd73-49ec-b0ca-dec5daa9c527)
+
 
 ## Firmware Update
 
