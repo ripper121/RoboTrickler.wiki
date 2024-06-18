@@ -24,6 +24,92 @@ Ansonsten "driftet" der gewogene Wert und die Waage geht nicht auf 0 wenn man di
 
 # Pulverprofil
 
+## Erstellen
+
+Zum Erstellen eines eigenen Pulverprofils wird das "calibrate" Profil benutzt, welches sich in der calibrate.txt befindet.
+
+```json
+{
+   "1": {
+      "weight": 0.000,
+      "steps": 20000,
+      "speed": 200,
+      "alarmThreshold": 1,
+      "measurements": 20
+   }
+}
+```
+
+Das "calibrate" Profil dreht den Trickler 10x mit der Geschwindigkeit von 200.
+
+Um das "calibrate" Profil zu benutzen, wähle dieses im "Profile Tab" auf der Steuerung mit den Pfeiltasten aus.
+
+![image](https://github.com/ripper121/RoboTrickler/assets/11836272/a941bd0a-9c93-40d5-b2b6-a844727b5865)
+
+1. Stelle das Gewicht, das getrickelt werden soll, auf >3 Gramm oder >40 Grain ein.
+2. Drücke auf Start.
+3. Lasse den Trickler mindestens 3x mit dem calibrate Profil laufen, wenn du den Trickler-Tank frisch mit Pulver aufgefüllt hast, damit das Tricklerrohr richtig gefüllt ist.
+4. Notiere dir, wie viel der Trickler bei einem Durchgang (10 Umdrehungen) getrickelt hat.
+5. Öffne die profileGenerator.html von der SD-Karte (oder im Webbrowser, wenn der Trickler mit Wifi verbunden ist).
+
+![image](https://github.com/ripper121/RoboTrickler/assets/11836272/67fcc33f-f18f-44a9-9f25-5ea08cc997fe)
+
+6. Trage beim "Profile Generator" den notierten Wert bei "Weight of Calibration run (20000 Steps)" ein.
+7. Wähle die Einheit, mit der du getrickelt hast (Unit Gramm / Grain).
+8. Klicke auf "Generate Profile".
+9. Es wird ein neues Pulverprofil erzeugt.
+10. Trage einen Profilnamen ein, z.B. das Kürzel des Pulvers, bei "Vihtavuori n140" z.B. n140.
+11. Klicke auf Download.
+12. Kopiere das heruntergeladene Profil in das Hauptverzeichnis der SD-Karte.
+13. Stecke die SD-Karte wieder in den Trickler und starte diesen neu (Strom ab und wieder dran).
+14. Jetzt sollte euer neues Profil im "Profile Tab" auswählbar sein.
+
+Du kannst natürlich auch das Pulverprofil komplett selbst erstellen. Der Generator erzeugt nur eine Basis, auf die man aufbauen kann.
+
+Noch ein paar Hinweise:
+
+* Wenn man zu wenig "steps" angibt (abhängig vom Motor im Trickler), kann es sein, dass sich der Trickler gar nicht bewegt.
+* Die "speed" sollte zwischen 10 und 200 liegen, sonst kann es sein, dass sich der Trickler nicht bewegt.
+* Niedrigere Trickel-Geschwindigkeiten ("speed") fördern meist eine höhere Pulvermenge.
+* In einem Profil kann bei jedem Schritt eine andere Geschwindigkeit benutzt werden, z.B. am Anfang eine langsame Geschwindigkeit für viel Pulver und am Ende eine hohe Geschwindigkeit für nur ein Körnchen.
+* Zu viele "measurements" und es kann sehr lange dauern, bis ein Schritt bearbeitet ist. Am Anfang reichen meist 2 Messungen, am Ende sollten es mindestens 5 sein.
+
+## Gramm / Grain
+
+Wenn du die Einheit der Waage umstellst, muss auch das Pulverprofil angepasst werden.
+
+Hierzu musst du bei jedem Schritt im Profil das "weight" auf Grain oder Gramm umrechnen/umstellen.
+
+Um ein Profil von Gramm auf Grain umzustellen, multipliziere die Gramm mit 15,432.
+
+Du kannst auch für jedes Pulver jeweils für Gramm und Grain ein eigenes [Profil](https://github.com/ripper121/RoboTrickler/wiki#pulverprofil) anlegen, z.B. RS14Gramm.txt und RS14Grain.txt, und diese dann in der [config.txt](https://github.com/ripper121/RoboTrickler/wiki#konfiguration) bei "powder" umstellen.
+
+Gramm Profil:
+
+```json
+{
+   "1": {
+      "weight": 0.001,
+      "steps": 3600,
+      "speed": 200,
+      "measurements": 20
+   }
+}
+```
+
+Umgebaut auf Grain:
+
+```json
+{
+   "1": {
+      "weight": 0.015,
+      "steps": 3600,
+      "speed": 200,
+      "measurements": 20
+   }
+}
+```
+
 ## Aufbau
 
 Beispiel N135 Pulverprofil mit 12 Schritten:
@@ -159,91 +245,6 @@ Beispiel N135 Pulverprofil mit 12 Schritten:
 * stepsPerUnit: Schritte, die es braucht, um 1 Gramm oder 1 Grain zu trickeln. Anhand dieses Wertes wird der erste Trickelschritt berechnet, um möglichst schnell zum Zielgewicht zu kommen. Wird stepsPerUnit weggelassen oder auf 0 gesetzt, wählt er den nächst passenden Schritt vom Profil aus. Nur in Schritt 1 definieren!
 * acceleration: true, der Tricklermotor beschleunigt. Das ist bei hoher Motordrehzahl nötig, sonst vibriert der Motor nur.
 
-## Erstellen
-
-Zum Erstellen eines eigenen Pulverprofils wird das "calibrate" Profil benutzt, welches sich in der calibrate.txt befindet.
-
-```json
-{
-   "1": {
-      "weight": 0.000,
-      "steps": 20000,
-      "speed": 200,
-      "alarmThreshold": 1,
-      "measurements": 20
-   }
-}
-```
-
-Das "calibrate" Profil dreht den Trickler 10x mit der Geschwindigkeit von 200.
-
-Um das "calibrate" Profil zu benutzen, wähle dieses im "Profile Tab" auf der Steuerung mit den Pfeiltasten aus.
-
-![image](https://github.com/ripper121/RoboTrickler/assets/11836272/a941bd0a-9c93-40d5-b2b6-a844727b5865)
-
-1. Stelle das Gewicht, das getrickelt werden soll, auf >3 Gramm oder >40 Grain ein.
-2. Drücke auf Start.
-3. Lasse den Trickler mindestens 3x mit dem calibrate Profil laufen, wenn du den Trickler-Tank frisch mit Pulver aufgefüllt hast, damit das Tricklerrohr richtig gefüllt ist.
-4. Notiere dir, wie viel der Trickler bei einem Durchgang (10 Umdrehungen) getrickelt hat.
-5. Öffne die profileGenerator.html von der SD-Karte (oder im Webbrowser, wenn der Trickler mit Wifi verbunden ist).
-
-![image](https://github.com/ripper121/RoboTrickler/assets/11836272/67fcc33f-f18f-44a9-9f25-5ea08cc997fe)
-
-6. Trage beim "Profile Generator" den notierten Wert bei "Weight of Calibration run (20000 Steps)" ein.
-7. Wähle die Einheit, mit der du getrickelt hast (Unit Gramm / Grain).
-8. Klicke auf "Generate Profile".
-9. Es wird ein neues Pulverprofil erzeugt.
-10. Trage einen Profilnamen ein, z.B. das Kürzel des Pulvers, bei "Vihtavuori n140" z.B. n140.
-11. Klicke auf Download.
-12. Kopiere das heruntergeladene Profil in das Hauptverzeichnis der SD-Karte.
-13. Stecke die SD-Karte wieder in den Trickler und starte diesen neu (Strom ab und wieder dran).
-14. Jetzt sollte euer neues Profil im "Profile Tab" auswählbar sein.
-
-Du kannst natürlich auch das Pulverprofil komplett selbst erstellen. Der Generator erzeugt nur eine Basis, auf die man aufbauen kann.
-
-Noch ein paar Hinweise:
-
-* Wenn man zu wenig "steps" angibt (abhängig vom Motor im Trickler), kann es sein, dass sich der Trickler gar nicht bewegt.
-* Die "speed" sollte zwischen 10 und 200 liegen, sonst kann es sein, dass sich der Trickler nicht bewegt.
-* Niedrigere Trickel-Geschwindigkeiten ("speed") fördern meist eine höhere Pulvermenge.
-* In einem Profil kann bei jedem Schritt eine andere Geschwindigkeit benutzt werden, z.B. am Anfang eine langsame Geschwindigkeit für viel Pulver und am Ende eine hohe Geschwindigkeit für nur ein Körnchen.
-* Zu viele "measurements" und es kann sehr lange dauern, bis ein Schritt bearbeitet ist. Am Anfang reichen meist 2 Messungen, am Ende sollten es mindestens 5 sein.
-
-## Gramm / Grain
-
-Wenn du die Einheit der Waage umstellst, muss auch das Pulverprofil angepasst werden.
-
-Hierzu musst du bei jedem Schritt im Profil das "weight" auf Grain oder Gramm umrechnen/umstellen.
-
-Um ein Profil von Gramm auf Grain umzustellen, multipliziere die Gramm mit 15,432.
-
-Du kannst auch für jedes Pulver jeweils für Gramm und Grain ein eigenes [Profil](https://github.com/ripper121/RoboTrickler/wiki#pulverprofil) anlegen, z.B. RS14Gramm.txt und RS14Grain.txt, und diese dann in der [config.txt](https://github.com/ripper121/RoboTrickler/wiki#konfiguration) bei "powder" umstellen.
-
-Gramm Profil:
-
-```json
-{
-   "1": {
-      "weight": 0.001,
-      "steps": 3600,
-      "speed": 200,
-      "measurements": 20
-   }
-}
-```
-
-Umgebaut auf Grain:
-
-```json
-{
-   "1": {
-      "weight": 0.015,
-      "steps": 3600,
-      "speed": 200,
-      "measurements": 20
-   }
-}
-```
 
 ## Mehrere Trickler
 
