@@ -675,9 +675,11 @@ Gib vor der Montage der Lager einen Tropfen Sekundenkleber an die Stelle, wo die
 
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/402d324c-5ebe-4109-9119-ce106cf7c60f)
 
-## RS232 Konverter:
+## RS232 Konverter
 
 **!!! Verpolung beschädigt den RS232 Stecker !!!**
+
+Hier die Korrekte Verkabelung:
 
 ```
 | Steuerung | RS232 Stecker |
@@ -692,12 +694,14 @@ Gib vor der Montage der Lager einen Tropfen Sekundenkleber an die Stelle, wo die
 
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/a707c305-6be2-4301-aab5-92149167e254)
 
-## Motor Treiber Anschluss:
+## Motor Treiber Anschluss
 
 **!!! Verpolung beschädigt den Motor Treiber !!!**
 
+Hier sieht man wie der Motor Treiber richtig rum gesteckt ist (verschiedene Modelle):
+
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/cd5a5732-4a88-4232-9ace-a2b0bba3e675)
 
-## Motor Treiber Einstellungen:
+## Motor Treiber Einstellungen
 
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/1617481f-c859-44ee-93a6-0f5c7c211055)
