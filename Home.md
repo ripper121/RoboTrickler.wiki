@@ -670,18 +670,28 @@ Gib vor der Montage der Lager einen Tropfen Sekundenkleber an die Stelle, wo die
 
 3D-Ansicht: https://a360.co/3uPOsYw
 
-Anschluss an die Waage:
+## Anschluss an die Waage:
 
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/402d324c-5ebe-4109-9119-ce106cf7c60f)
 
-TTL (RS232) Kabel an der Steuerung:
+## RS232 Kabel an der Steuerung:
+
+**!!! Verpolung beschädigt den RS232 Stecker !!!**
 
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/3f49355b-6205-420c-b77b-78484a10c055)
 
-TTL Kabel am RS232-TTL Konverter:
+## RS232-TTL Konverter:
+
+**!!! Verpolung beschädigt den RS232 Stecker !!!**
 
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/a707c305-6be2-4301-aab5-92149167e254)
 
-Motor Driver Einstellungen:
+## Motor Treiber Anschluss:
+
+**!!! Verpolung beschädigt den Motor Treiber !!!**
+
+![image](https://github.com/ripper121/RoboTrickler/assets/11836272/cd5a5732-4a88-4232-9ace-a2b0bba3e675)
+
+## Motor Treiber Einstellungen:
 
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/1617481f-c859-44ee-93a6-0f5c7c211055)
