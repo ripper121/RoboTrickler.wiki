@@ -660,6 +660,7 @@ Entpacke sie, öffne die flash.bat und trage den COM Port ein, dann drücke auf 
 
 # Hardware Aufbau
 
+## Trickler
 Fülle den Standfuß mit etwas Schwerem, z.B. Bleischrot oder Gips.
 
 Prüfe vor der Montage der Lager, ob das Alurohr in die Lager passt. Sollte es nicht passen, klemme das Alurohr in einen Akkuschrauber/Bohrmaschine und schleife mit Sandpapier den Durchmesser des Rohres herunter. Prüfe regelmäßig, bis alles passt.
@@ -678,11 +679,23 @@ Gib vor der Montage der Lager einen Tropfen Sekundenkleber an die Stelle, wo die
 
 **!!! Verpolung beschädigt den RS232 Stecker !!!**
 
+Steuerung	-	RS232 Stecker
+3V3			VCC
+GND			GND
+SDA			TXD
+SCL			RXD
+
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/3f49355b-6205-420c-b77b-78484a10c055)
 
 ## RS232-TTL Konverter:
 
 **!!! Verpolung beschädigt den RS232 Stecker !!!**
+
+Steuerung	-	RS232 Stecker
+3V3			VCC
+GND			GND
+SDA			TXD
+SCL			RXD
 
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/a707c305-6be2-4301-aab5-92149167e254)
 
