@@ -679,11 +679,11 @@ Gib vor der Montage der Lager einen Tropfen Sekundenkleber an die Stelle, wo die
 
 **!!! Verpolung beschädigt den RS232 Stecker !!!**
 
-Steuerung	-	RS232 Stecker
+`Steuerung	-	RS232 Stecker
 3V3			VCC
 GND			GND
 SDA			TXD
-SCL			RXD
+SCL			RXD`
 
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/3f49355b-6205-420c-b77b-78484a10c055)
 
@@ -691,11 +691,11 @@ SCL			RXD
 
 **!!! Verpolung beschädigt den RS232 Stecker !!!**
 
-Steuerung	-	RS232 Stecker
+`Steuerung	-	RS232 Stecker
 3V3			VCC
 GND			GND
 SDA			TXD
-SCL			RXD
+SCL			RXD`
 
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/a707c305-6be2-4301-aab5-92149167e254)
 
