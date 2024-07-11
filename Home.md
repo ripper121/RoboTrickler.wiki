@@ -712,7 +712,8 @@ Falls das Alurohr nicht in die Lager passt (die Toleranzen sind bei den Rohren l
 
 Dazu das Rohr einfach in eine Bohrmaschine einspannen und mit Schleifpapier bearbeiten.
 
-![20240710_212914](https://github.com/user-attachments/assets/ff7dabb0-a129-40da-ba1f-6afb91381c21)
+![20240710_212914](https://github.com/user-attachments/assets/5b6ddeb4-6d4e-43b2-a49b-fde387b6b977)
 
-![20240710_212923](https://github.com/user-attachments/assets/a2cfa913-110e-4b32-bf48-181a678df2e6)
+![20240710_212923](https://github.com/user-attachments/assets/2413a764-6fdf-4191-a5a3-37876a219bc0)
+
 
