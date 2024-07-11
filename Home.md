@@ -705,3 +705,14 @@ Hier sieht man wie der Motor Treiber richtig rum gesteckt ist (verschiedene Mode
 ## Motor Treiber Einstellungen
 
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/1617481f-c859-44ee-93a6-0f5c7c211055)
+
+## Alurohr Passung
+
+Falls das Alurohr nicht in die Lager passt (die Toleranzen sind bei den Rohren leider nicht immer optimal), muss man es etwas nachbearbeiten.
+
+Dazu das Rohr einfach in eine Bohrmaschine einspannen und mit Schleifpapier bearbeiten.
+
+![20240710_212914](https://github.com/user-attachments/assets/ff7dabb0-a129-40da-ba1f-6afb91381c21)
+
+![20240710_212923](https://github.com/user-attachments/assets/a2cfa913-110e-4b32-bf48-181a678df2e6)
+
