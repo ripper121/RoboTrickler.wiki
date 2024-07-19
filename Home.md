@@ -13,7 +13,7 @@ Falls dies nicht der Fall ist, überprüfe die [Einstellungen der Waage](https:/
 
 Der Robo-Trickler sollte jetzt mit einem Standard (avg) Pulverprofil starten. Stelle das Zielgewicht im Display ein und drücke auf Start. Der Trickler startet nur, wenn die Waage genullt ist (TARE).
 
-Wähle im Profil-Tab ein passendes Pulver aus. Falls das gewünschte Pulver nicht vorhanden ist, kann zum testen das "avg" Pulverprofil genommen werden. Das "avg" Pulverprofil ist ein Durchschnitt vieler Pulver und sollte mit jedem Pulver funktionieren, das aber recht langsam. Deswegen erstellt für jedes Pulver ein eigenes Profil
+Wähle im Profil-Tab ein passendes Pulver aus. Falls das gewünschte Pulver nicht vorhanden ist, kann zum testen das "avg" Pulverprofil genommen werden. Das "avg" Pulverprofil ist ein Durchschnitt vieler Pulver und sollte mit jedem Pulver funktionieren, das aber recht langsam. Deswegen erstellt für jedes Pulver ein eigenes Profil!
 
 **Für jedes Pulver MUSS ein [eigenes Profil angelegt](https://github.com/ripper121/RoboTrickler/wiki#erstellen) werden, um ein optimales Trickeln zu gewährleisten!**
 
