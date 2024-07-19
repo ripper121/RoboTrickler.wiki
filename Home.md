@@ -3,8 +3,9 @@
 1. Verbinde die Steuereinheit mit der Waage via RS-232 Stecker.
 2. Verbinde die Steuereinheit mit dem Trickler.
 3. Stelle sicher, dass sich die SD-Karte in der Steuereinheit befindet.
-4. Verbinde die Steuereinheit mit dem Netzteil.
-5. Schalte die Waage an und nulle diese (TARE).
+4. Schalte die Waage an und nulle diese (TARE).
+5. Verbinde die Steuereinheit mit dem Netzteil.
+
 
 Im Display der Steuerung sollte nun das gleiche Gewicht wie auf der Waage angezeigt werden. 
 
