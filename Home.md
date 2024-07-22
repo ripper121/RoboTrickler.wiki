@@ -339,7 +339,24 @@ Unter Windows kannst du auch die "Create_SD_Card.bat" nutzen. Gib den Laufwerksb
 
 Video Anleitung:
 
-[![youtube video](https://img.youtube.com/vi/xDl3C_Wfq4Y/0.jpg)](https://www.youtube.com/watch?v=xDl3C_Wfq4Y)
+[![youtube video](https://img.youtube.com/vi/QKmBHEd7rD4/0.jpg)](https://www.youtube.com/watch?v=QKmBHEd7rD4)
+
+1. Stecke die Micro SD Karte in den PC
+
+2. Download Etcher
+   -> https://etcher.balena.io/#download-etcher
+
+3. Download das neuste SD-Files.img
+   -> https://robo-trickler.de
+
+4. Start Etcher
+
+5. Wähle das SD-Files.img aus
+
+6. Flash
+
+7. Fertig
+
 
 ## Konfiguration
 
