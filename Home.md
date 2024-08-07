@@ -26,6 +26,11 @@ Ansonsten "driftet" der gewogene Wert und die Waage geht nicht auf 0 wenn man di
 
 ## Erstellen
 
+Video Anleitung:
+
+[![youtube video](https://img.youtube.com/vi/Y3HOAB9iIfA/0.jpg)](https://www.youtube.com/watch?v=Y3HOAB9iIfA)
+
+
 Zum Erstellen eines eigenen Pulverprofils wird das "calibrate" Profil benutzt, welches sich in der calibrate.txt befindet.
 
 ```json
