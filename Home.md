@@ -546,6 +546,11 @@ C6 - 0 Belegung der Print-Taste
 C7 - 0 Hinteres Display abschalten
 ```
 
+Video Anleitung:
+
+[![youtube video](https://img.youtube.com/vi/GhTdLqd6Yn4/0.jpg)](https://www.youtube.com/watch?v=GhTdLqd6Yn4)
+
+
 ### RS232 Converter
 
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/4a397b8c-e06e-447c-9e50-c234959e1674)
