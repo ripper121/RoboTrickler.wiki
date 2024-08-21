@@ -743,7 +743,15 @@ Hier sieht man wie der Motor Treiber richtig rum gesteckt ist (verschiedene Mode
 
 ## Motor Treiber Einstellungen
 
+Standard Treiber ist der A4988 mit Full Step:
+
+![image](https://github.com/user-attachments/assets/1453375b-e0a7-45d3-9df5-898fa958f221)
+
+Einstellung für andere Treiber.
+
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/1617481f-c859-44ee-93a6-0f5c7c211055)
+
+Wenn man eine andere Schrittgröße möchte muss das auch in der Config.txt angepasst werden.
 
 ## Alurohr Passung
 
