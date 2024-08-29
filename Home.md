@@ -731,7 +731,7 @@ Hier die Korrekte Verkabelung:
 
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/3f49355b-6205-420c-b77b-78484a10c055)
 
-![image](https://github.com/ripper121/RoboTrickler/assets/11836272/a707c305-6be2-4301-aab5-92149167e254)
+![WhatsApp Image 2024-07-25 at 16 59 53 (1)](https://github.com/user-attachments/assets/18194712-d94c-4fef-b7af-5f61e27070c5)
 
 ## Motor Treiber Anschluss
 
