@@ -700,9 +700,24 @@ Ihr braucht einen RS232-TTL Converter mit Male Anschluss:
 
 # Flash via USB
 
-Lade die ZIP herunter: https://github.com/ripper121/RoboTrickler/releases/latest
+Lade die usb-flash.zip herunter: https://github.com/ripper121/RoboTrickler/releases/latest
 
-Entpacke sie, öffne die flash.bat und trage den COM Port ein, dann drücke auf Enter. Im Geräte-Manager wird dir der COM-Port angezeigt (in meinem Fall, COM7)
+Schließe die Steuerung mit dem USB-Kabel an den PC an und verbinde die Steuerung mit dem Netzteil.
+
+
+Für Windows:
+
+Entpacke die usb-flash.zip und öffne die flash.bat, dann drücke auf Enter. 
+
+
+Für Mac und Linux:
+
+Entpacke die usb-flash.zip benutze die esptool.py (dafür gibt es bereits viele Anleitung im Internet).
+
+esptool.py --chip esp32 erase_flash
+
+esptool.py --chip esp32 --baud 921600 --before default_reset --after hard_reset write_flash -z --flash_mode dout --flash_freq 80m --flash_size 4MB 0x1000 ./RoboTricklerUI.ino.bootloader.bin 0x8000 ./RoboTricklerUI.ino.partitions.bin 0xe000 ./boot_app0.bin 0x10000 ./RoboTricklerUI.ino.bin
+
 
 # Hardware Aufbau
 
