@@ -749,8 +749,8 @@ Hier die Korrekte Verkabelung:
 |-----------|---------------|
 | 3V3       | VCC           |
 | GND       | GND           |
-| SDA       | TXD           |
-| SCL       | RXD           |
+| SDA       | RXD           |
+| SCL       | TXD           |
 ```
 
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/3f49355b-6205-420c-b77b-78484a10c055)
