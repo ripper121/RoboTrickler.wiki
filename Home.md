@@ -398,7 +398,7 @@ Video Anleitung:
   * IPSubnet: Wenn statische IP-Adresse verwendet wird, muss die Subnet-IP ausgefüllt werden.
   * IPDNS: Optional, DNS-Server-IP, z.B. 8.8.8.8.
 * scale
-  * protocol: Unterstützte Waagenprotokolle: G&G "GG", Sartorius (Denver) "SBI", Kern "KERN", Steinberg "STE" und A&D "AD".
+  * protocol: Unterstützte Waagenprotokolle: G&G "GG", Sartorius (Denver) "SBI", Kern "KERN", Kern ABT "KERN-ABT", Steinberg "STE" und A&D "AD".
   * baud: Die Geschwindigkeit, mit der die Waage Daten per RS-232 überträgt, meistens 9600 baud.
   * customCode: Falls eine nicht unterstützte Waage verwendet wird, kann hier das Kommando eingetragen werden, mit dem Daten von der Waage angefordert werden. Dieses Kommando ist meist im Handbuch der Waage zu finden.
 * profile: Der Name des Pulverprofils. Wenn der Dateiname "MeinPulver.txt" ist, muss hier "MeinPulver" eingetragen werden.
