@@ -45,7 +45,7 @@ Zum Erstellen eines eigenen Pulverprofils wird das "calibrate" Profil benutzt, w
 }
 ```
 
-Das "calibrate" Profil dreht den Trickler 10x mit der Geschwindigkeit von 200.
+Das "calibrate" Profil dreht den Trickler 100x (20000 Schritte / 200 = 100U) mit der Geschwindigkeit von 200U/min.
 
 Um das "calibrate" Profil zu benutzen, wähle dieses im "Profile Tab" auf der Steuerung mit den Pfeiltasten aus.
 
