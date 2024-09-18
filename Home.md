@@ -553,7 +553,11 @@ Video Anleitung:
 
 ### RS232 Converter
 
-![image](https://github.com/ripper121/RoboTrickler/assets/11836272/4a397b8c-e06e-447c-9e50-c234959e1674)
+Male Adapter
+
+Jumper: RXD Links, TXD Rechts
+
+![image](https://github.com/user-attachments/assets/44a68c1d-5b82-4271-a65c-3e39c4b497fd)
 
 ### PLC Serie
 
