@@ -718,9 +718,18 @@ SBS-LW-200A
 
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/ad7d7a08-e925-4a65-bd4b-26a1941fcecf)
 
-Ihr braucht einen RS232-TTL Converter mit Male Anschluss:
+### RS232 Converter
 
-![image](https://github.com/ripper121/RoboTrickler/assets/11836272/fb07bd2f-ba54-41fd-af22-c8f09cd0b43c)
+Male Adapter
+
+Jumper: RXD Links, TXD Rechts
+
+![image](https://github.com/user-attachments/assets/44a68c1d-5b82-4271-a65c-3e39c4b497fd)
+
+Lötpunkte Unterseite PCB (X Geschlossen, Leer Offen):
+
+![image](https://github.com/user-attachments/assets/f6042e03-561b-42ac-8850-440e07cd8451)
+
 
 # Flash via USB
 
