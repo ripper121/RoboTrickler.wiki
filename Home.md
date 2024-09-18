@@ -782,8 +782,8 @@ Hier die Korrekte Verkabelung:
 |-----------|---------------|
 | 3V3       | VCC           |
 | GND       | GND           |
-| SDA       | RXD           |
-| SCL       | TXD           |
+| SDA       | TXD           |
+| SCL       | RXD           |
 ```
 
 ![image](https://github.com/user-attachments/assets/7d2dbbee-4da4-4fb7-a685-2082077151fe)
