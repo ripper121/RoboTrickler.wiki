@@ -625,8 +625,6 @@ https://github.com/ripper121/RoboTrickler/blob/main/Doc/Sartorius_Trickler_Param
 
 ## Kern
 
-### Einstellungen
-
 ### RS232 Converter
 
 Male Adapter
@@ -643,6 +641,8 @@ Kern 440-21a, Kern PCB 100-3, Kern ABT-120 4NM und Kern EG-220 3NM wurden erfolg
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/9330e2ba-fd3d-4b44-8cd4-ee5ada302e3a)
 
 https://www.amazon.de/dp/B000LB4Q7G
+
+### Einstellungen
 
 [Betriebsanleitung Kern 440](https://dok.kern-sohn.com/manuals/files/German/440-BA-d-1643.pdf)
 
