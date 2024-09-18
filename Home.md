@@ -559,6 +559,11 @@ Jumper: RXD Links, TXD Rechts
 
 ![image](https://github.com/user-attachments/assets/44a68c1d-5b82-4271-a65c-3e39c4b497fd)
 
+Lötpunkte Unterseite PCB (X Geschlossen, Leer Offen):
+
+![image](https://github.com/user-attachments/assets/5b458bc9-3f59-49bc-8881-647bff3cbd19)
+
+
 ### PLC Serie
 
 Empfehlung: die G&G PLC100BC, max. 100g und 0,001g Messbereich reichen aus. Diese habe ich selbst im Einsatz.
