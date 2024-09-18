@@ -586,9 +586,13 @@ Es sollten alle Sartorius Waagen mit RS232 kompatibel sein. Ich habe das Übertr
 
 * SI-603A habe ich persönlich (sehr altes Modell, wurde noch von Denver vertrieben).
 
-Ihr braucht einen RS232-TTL Converter mit Male Anschluss:
+### RS232 Converter
 
-![image](https://github.com/ripper121/RoboTrickler/assets/11836272/fb07bd2f-ba54-41fd-af22-c8f09cd0b43c)
+Female Adapter
+
+Jumper: RXD Links, TXD Rechts
+
+![image](https://github.com/user-attachments/assets/b5c6bbb2-9b60-4f15-b5c3-37ae580ae52b)
 
 ### Einstellungen
 
