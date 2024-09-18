@@ -647,9 +647,15 @@ Kern 440-21a, Kern PCB 100-3, Kern ABT-120 4NM und Kern EG-220 3NM wurden erfolg
 5-Pol Stecker:
 
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/5ded86e4-43c8-4a66-bfd4-8bf8fca7fd6b)
+
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/9330e2ba-fd3d-4b44-8cd4-ee5ada302e3a)
 
 https://www.amazon.de/dp/B000LB4Q7G
+
+Lötpunkte Unterseite PCB (X Geschlossen, Leer Offen):
+
+![image](https://github.com/user-attachments/assets/48750e42-f598-4837-9e98-9678695f4e9f)
+
 
 ### Einstellungen
 
