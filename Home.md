@@ -654,20 +654,17 @@ Einstellungen für Kern PCB 100-3, die Kern 440-21a hat leider keine Filter Eins
 
 ## A&D
 
-Ihr braucht einen RS232-TTL Converter mit Female Anschluss:
+### RS232 Converter
 
-Lötbrücken auf der Unterseite:
+Female Adapter
 
-ROT = Offen
+Jumper: RXD Links, TXD Rechts
 
-GRÜN = Geschlossen
+![image](https://github.com/user-attachments/assets/b5c6bbb2-9b60-4f15-b5c3-37ae580ae52b)
 
-![WhatsApp Image 2024-07-25 at 16 59 53](https://github.com/user-attachments/assets/8de3b0f9-5275-4fa1-9080-b478531a584e)
+Lötpunkte Unterseite PCB (X Geschlossen, Leer Offen):
 
-Jumoper
-
-![WhatsApp Image 2024-07-25 at 16 59 53 (1)](https://github.com/user-attachments/assets/18194712-d94c-4fef-b7af-5f61e27070c5)
-
+![image](https://github.com/user-attachments/assets/9f027fbe-3737-4327-8e98-811adefcde9d)
 
 
 ### Einstellungen
