@@ -599,6 +599,10 @@ Jumper: RXD Links, TXD Rechts
 
 ![image](https://github.com/user-attachments/assets/b5c6bbb2-9b60-4f15-b5c3-37ae580ae52b)
 
+Lötpunkte Unterseite PCB (X Geschlossen, Leer Offen):
+
+![image](https://github.com/user-attachments/assets/5b458bc9-3f59-49bc-8881-647bff3cbd19)
+
 ### Einstellungen
 
 * DAT.PROT. - SBI
