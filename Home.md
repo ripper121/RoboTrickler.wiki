@@ -627,9 +627,13 @@ https://github.com/ripper121/RoboTrickler/blob/main/Doc/Sartorius_Trickler_Param
 
 ### Einstellungen
 
-RS232 Stecker Einstellung:
+### RS232 Converter
 
-![image](https://github.com/ripper121/RoboTrickler/assets/11836272/12f587be-d7bb-4766-b507-4f53a89fc4ee)
+Male Adapter
+
+Jumper: RXD Rechts, TXD Links
+
+![image](https://github.com/user-attachments/assets/44a68c1d-5b82-4271-a65c-3e39c4b497fd)
 
 Kern 440-21a, Kern PCB 100-3, Kern ABT-120 4NM und Kern EG-220 3NM wurden erfolgreich getestet.
 
