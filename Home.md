@@ -504,8 +504,8 @@ Hilft bei der Erstellung und Anpassung der config.txt.
 
 ## Zielgewicht
 
-Um das Zielgewicht zu setzen, kann man http://robo-trickler.local/setValue?targetWeight=WERT aufrufen.
-Für 2.353g -> http://robo-trickler.local/setValue?targetWeight=2.353
+Um das Zielgewicht zu setzen, kann man http://robo-trickler.local/setTarget?targetWeight=WERT aufrufen.
+Für 40gr -> http://robo-trickler.local/setTarget?targetWeight=40
 
 ## Reboot
 
