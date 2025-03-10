@@ -805,7 +805,7 @@ Standard Treiber ist der A4988 mit Full Step:
 
 ![image](https://github.com/user-attachments/assets/1453375b-e0a7-45d3-9df5-898fa958f221)
 
-! Achtung manche als A4988 gekennzeichnete Treiber sind in Wirklichkeit TMC2208, man merkt es das der Motor sehr langsam dreht. !
+** ! Achtung manche als A4988 gekennzeichnete Treiber sind in Wirklichkeit TMC2208, man merkt es das der Motor sehr langsam dreht. ! **
 
 Einstellung für andere Treiber.
 
