@@ -815,6 +815,8 @@ Wenn man eine andere Schrittgröße möchte muss das auch in der Config.txt ange
 
 ## Gehäuse Aufbau
 
+Kann verschraubt werden, ich verklebe es aber einfach mit Sekundenkleber.
+
 ![Case_2](https://github.com/user-attachments/assets/c7cf622f-5486-4696-9e57-ce4c6e4f7e5f)
 ![Case_1](https://github.com/user-attachments/assets/d891660f-0360-420c-9ee1-87ce05dc7131)
 
