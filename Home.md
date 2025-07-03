@@ -763,7 +763,7 @@ Prüfe vor der Montage der Lager, ob das Alurohr in die Lager passt. Sollte es n
 
 Gib vor der Montage der Lager einen Tropfen Sekundenkleber an die Stelle, wo die Lager sitzen werden. Genau so an die Stelle der Motor-Kupplung, in die das Alurohr kommt. Trickler-Körper und Standfuß werden ebenfalls miteinander verklebt.
 
-![image](https://github.com/ripper121/RoboTrickler/assets/11836272/73345940-74c1-419e-9a17-0448f0cc215a)
+![image](https://github.com/user-attachments/assets/b183c545-5a58-4399-8d65-bd04e90f2303)
 
 3D-Ansicht: https://a360.co/3uPOsYw
 
