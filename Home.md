@@ -336,6 +336,11 @@ Pulverprofil-Beispiel für 2 Trickler, in den Schritten 1-5 benutzt er Trickler 
 }
 ```
 
+## Profil Ablaufplan
+
+<img width="789" height="1600" alt="image" src="https://github.com/user-attachments/assets/32d6d247-d452-4469-940e-2ce495263db8" />
+
+
 # SD-Karte
 
 Falls die SD-Karte defekt ist oder beim Bearbeiten Fehler aufgetreten sind, können die SD-Karten-Daten [hier](https://github.com/ripper121/RoboTrickler/releases) neu heruntergeladen werden. Die SD-Karte muss mit FAT32 formatiert sein!
