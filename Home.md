@@ -338,6 +338,8 @@ Pulverprofil-Beispiel für 2 Trickler, in den Schritten 1-5 benutzt er Trickler 
 
 ## Profil Ablaufplan
 
+[Mermaidchart](https://www.mermaidchart.com/d/766e35d2-3566-4ae9-9ccd-6fdcd064747b)
+
 <img width="789" height="1600" alt="image" src="https://github.com/user-attachments/assets/32d6d247-d452-4469-940e-2ce495263db8" />
 
 
