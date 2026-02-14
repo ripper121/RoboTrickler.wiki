@@ -657,6 +657,15 @@ Kern 440-21a, Kern PCB 100-3, Kern ABT-120 4NM und Kern EG-220 3NM wurden erfolg
 
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/9330e2ba-fd3d-4b44-8cd4-ee5ada302e3a)
 
+<img width="721" height="313" alt="image" src="https://github.com/user-attachments/assets/60f05ad0-8968-4775-8157-455d723be5fe" />
+
+`1	rot	RXD
+2	weiss	GND
+3	gelb
+4	gruen	TXD
+5	blau
+`
+
 https://www.amazon.de/dp/B000LB4Q7G
 
 Lötpunkte Unterseite PCB (X Geschlossen, Leer Offen):
