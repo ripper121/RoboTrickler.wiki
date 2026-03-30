@@ -1,6 +1,6 @@
 # FAQ
 
-Diese FAQ ist als schnelle Hilfe gedacht; für Details sind vor allem die Bereiche [Erste Schritte](https://github.com/ripper121/RoboTrickler/wiki#erste-schritte), [Pulverprofil](https://github.com/ripper121/RoboTrickler/wiki#pulverprofil), [SD-Karte](https://github.com/ripper121/RoboTrickler/wiki#sd-karte), [Wifi (WLAN)](https://github.com/ripper121/RoboTrickler/wiki#wifi-wlan), [Waagen](https://github.com/ripper121/RoboTrickler/wiki#waagen) und [Hardware Aufbau](https://github.com/ripper121/RoboTrickler/wiki#hardware-aufbau) im [RoboTrickler-Wiki](https://github.com/ripper121/RoboTrickler/wiki) relevant.
+Diese FAQ ist als schnelle Hilfe gedacht; für Details sind vor allem die Bereiche [Erste Schritte](https://github.com/ripper121/RoboTrickler/wiki/Anleitung#erste-schritte), [Pulverprofil](https://github.com/ripper121/RoboTrickler/wiki/Anleitung#pulverprofil), [SD-Karte](https://github.com/ripper121/RoboTrickler/wiki/Anleitung#sd-karte), [Wifi (WLAN)](https://github.com/ripper121/RoboTrickler/wiki/Anleitung#wifi-wlan), [Waagen](https://github.com/ripper121/RoboTrickler/wiki/Anleitung#waagen) und [Hardware Aufbau](https://github.com/ripper121/RoboTrickler/wiki/Anleitung#hardware-aufbau) im [RoboTrickler-Wiki](https://github.com/ripper121/RoboTrickler/wiki/Anleitung) relevant.
 
 ## Allgemein
 
@@ -18,7 +18,7 @@ Nein, nicht im Sinne eines permanenten Selbstlernens. Die Qualität hängt vor a
 
 ### Welche Waagen werden unterstützt?
 
-Laut [RoboTrickler-Wiki](https://github.com/ripper121/RoboTrickler/wiki#waagen) werden diese Protokolle unterstützt:
+Laut [RoboTrickler-Wiki](https://github.com/ripper121/RoboTrickler/wiki/Anleitung#waagen) werden diese Protokolle unterstützt:
 
 - G&G: `GG`
 - Sartorius / Denver: `SBI`
@@ -86,7 +86,7 @@ Ja. Das `avg`-Profil ist nur eine brauchbare Basis zum Testen, aber für saubere
 
 ### Wie erstelle ich ein Pulverprofil richtig?
 
-Kurzfassung aus dem [Wiki](https://github.com/ripper121/RoboTrickler/wiki#pulverprofil):
+Kurzfassung aus dem [Wiki](https://github.com/ripper121/RoboTrickler/wiki/Anleitung#pulverprofil):
 
 1. `calibrate`-Profil wählen.
 2. Zielgewicht auf mehr als `3 g` oder mehr als `40 gr` stellen.
@@ -123,7 +123,7 @@ Häufige Ursachen:
 - Ein `Pulverdach` kann helfen, wenn sich der Druck von oben stark ändert
 - Das Profil wurde zu früh oder unter anderen Bedingungen erstellt
 
-Darum empfiehlt das [Wiki](https://github.com/ripper121/RoboTrickler/wiki#erstellen) ausdrücklich mehrere Kalibrierläufe nach dem Auffüllen.
+Darum empfiehlt das [Wiki](https://github.com/ripper121/RoboTrickler/wiki/Anleitung#erstellen) ausdrücklich mehrere Kalibrierläufe nach dem Auffüllen.
 
 ### Wie bekomme ich den ersten Wurf schneller, ohne ständig zu überwerfen?
 
@@ -170,7 +170,7 @@ Drift wird oft direkt durch eine noch kalte Waage verursacht.
 
 ### Änderungen im Webinterface werden nicht sofort übernommen. Ist das normal?
 
-Ja. Änderungen an `config.txt` oder Pulverprofilen werden laut [Wiki](https://github.com/ripper121/RoboTrickler/wiki#file-browser) erst nach einem Neustart übernommen. Genau dafür gibt es im Webinterface den `Reboot`-Button.
+Ja. Änderungen an `config.txt` oder Pulverprofilen werden laut [Wiki](https://github.com/ripper121/RoboTrickler/wiki/Anleitung#file-browser) erst nach einem Neustart übernommen. Genau dafür gibt es im Webinterface den `Reboot`-Button.
 
 ### `Could not load update.bin from sd root` wird angezeigt. Ist das ein Fehler?
 
@@ -180,7 +180,7 @@ Wenn gleichzeitig Profile fehlen oder die SD-Karte merkwürdig reagiert, sollte 
 
 ### Die SD-Karte macht Probleme oder Profile verschwinden. Wie setze ich sie sauber neu auf?
 
-Laut [Wiki](https://github.com/ripper121/RoboTrickler/wiki#sd-karte):
+Laut [Wiki](https://github.com/ripper121/RoboTrickler/wiki/Anleitung#sd-karte):
 
 - SD-Karte mit `FAT32` formatieren
 - Die aktuellen SD-Dateien aus den Releases neu aufspielen
@@ -190,7 +190,7 @@ Zusätzlich sollte die SD-Karte am PC sauber ausgeworfen werden, weil unsauberes
 
 ### Was bedeutet `Deserialization failed`?
 
-Fast immer ein Formatfehler in `config.txt` oder im Pulverprofil. Das [Wiki](https://github.com/ripper121/RoboTrickler/wiki#deserialization-failed) empfiehlt, beide Dateien als JSON zu prüfen. Typische Fehler sind fehlende Klammern, falsche Kommas oder ein Dezimalkomma statt Dezimalpunkt.
+Fast immer ein Formatfehler in `config.txt` oder im Pulverprofil. Das [Wiki](https://github.com/ripper121/RoboTrickler/wiki/Anleitung#deserialization-failed) empfiehlt, beide Dateien als JSON zu prüfen. Typische Fehler sind fehlende Klammern, falsche Kommas oder ein Dezimalkomma statt Dezimalpunkt.
 
 ### WLAN verbindet nicht oder zeigt `No wifi`. Was ist wichtig?
 
@@ -205,7 +205,7 @@ Manche Router funktionieren problemlos, andere zickig. Wenn das Gerät im Router
 
 ### Wie mache ich ein Firmware-Update?
 
-Es gibt laut [Wiki](https://github.com/ripper121/RoboTrickler/wiki#firmware-update) drei gängige Wege:
+Es gibt laut [Wiki](https://github.com/ripper121/RoboTrickler/wiki/Anleitung#firmware-update) drei gängige Wege:
 
 - `update.bin` auf die SD-Karte legen
 - Im Webinterface `FW Update` benutzen
@@ -217,7 +217,7 @@ Für ein komplett leeres oder falsch geflashtes Board ist der USB-Flash-Weg der 
 
 ### Der Motor dreht nicht oder ist extrem langsam. Was prüfe ich?
 
-Die häufigsten Ursachen laut [Wiki](https://github.com/ripper121/RoboTrickler/wiki#motor-treiber-einstellungen):
+Die häufigsten Ursachen laut [Wiki](https://github.com/ripper121/RoboTrickler/wiki/Anleitung#motor-treiber-einstellungen):
 
 - Motortreiber falsch herum gesteckt
 - Falsche Microstep-Einstellung am Treiber
@@ -225,11 +225,11 @@ Die häufigsten Ursachen laut [Wiki](https://github.com/ripper121/RoboTrickler/w
 - Kabel oder Pinbelegung fehlerhaft
 - Ein als `A4988` gelabelter Treiber ist in Wirklichkeit ein `TMC2208`
 
-Gerade der letzte Fall wird im [Wiki](https://github.com/ripper121/RoboTrickler/wiki#motor-treiber-einstellungen) ausdrücklich als Fehlerquelle genannt.
+Gerade der letzte Fall wird im [Wiki](https://github.com/ripper121/RoboTrickler/wiki/Anleitung#motor-treiber-einstellungen) ausdrücklich als Fehlerquelle genannt.
 
 ### Das Rohr passt nicht sauber in die Lager. Was ist die Lösung?
 
-Das ist laut [Wiki](https://github.com/ripper121/RoboTrickler/wiki#alurohr-passung) normal, weil die Toleranzen der Alurohre schwanken können. Das Rohr dann in Bohrmaschine oder Akkuschrauber spannen und mit Schleifpapier vorsichtig nacharbeiten, bis es sauber läuft.
+Das ist laut [Wiki](https://github.com/ripper121/RoboTrickler/wiki/Anleitung#alurohr-passung) normal, weil die Toleranzen der Alurohre schwanken können. Das Rohr dann in Bohrmaschine oder Akkuschrauber spannen und mit Schleifpapier vorsichtig nacharbeiten, bis es sauber läuft.
 
 ### Kann ich zwei Trickler oder einen großen und einen kleinen Trickler betreiben?
 
@@ -237,10 +237,10 @@ Ja. Ein zweiter Treiber kann an der `Y`-Achse genutzt werden. Im Profil kann dan
 
 ## Schnelllinks ins Wiki
 
-- [Erste Schritte](https://github.com/ripper121/RoboTrickler/wiki#erste-schritte)
-- [Pulverprofil](https://github.com/ripper121/RoboTrickler/wiki#pulverprofil)
-- [SD-Karte](https://github.com/ripper121/RoboTrickler/wiki#sd-karte)
-- [Wifi (WLAN)](https://github.com/ripper121/RoboTrickler/wiki#wifi-wlan)
-- [Waagen](https://github.com/ripper121/RoboTrickler/wiki#waagen)
-- [Flash via USB](https://github.com/ripper121/RoboTrickler/wiki#flash-via-usb)
-- [Hardware Aufbau](https://github.com/ripper121/RoboTrickler/wiki#hardware-aufbau)
+- [Erste Schritte](https://github.com/ripper121/RoboTrickler/wiki/Anleitung#erste-schritte)
+- [Pulverprofil](https://github.com/ripper121/RoboTrickler/wiki/Anleitung#pulverprofil)
+- [SD-Karte](https://github.com/ripper121/RoboTrickler/wiki/Anleitung#sd-karte)
+- [Wifi (WLAN)](https://github.com/ripper121/RoboTrickler/wiki/Anleitung#wifi-wlan)
+- [Waagen](https://github.com/ripper121/RoboTrickler/wiki/Anleitung#waagen)
+- [Flash via USB](https://github.com/ripper121/RoboTrickler/wiki/Anleitung#flash-via-usb)
+- [Hardware Aufbau](https://github.com/ripper121/RoboTrickler/wiki/Anleitung#hardware-aufbau)
