@@ -9,13 +9,13 @@
 
 Im Display der Steuerung sollte nun das gleiche Gewicht wie auf der Waage angezeigt werden. 
 
-Falls dies nicht der Fall ist, überprüfe die [Einstellungen der Waage](https://github.com/ripper121/RoboTrickler/wiki#waagen) und die [Konfiguration](https://github.com/ripper121/RoboTrickler/wiki#konfiguration) ("protocol" & "baud").
+Falls dies nicht der Fall ist, überprüfe die [Einstellungen der Waage](https://github.com/ripper121/RoboTrickler/wiki/Anleitung#waagen) und die [Konfiguration](https://github.com/ripper121/RoboTrickler/wiki/Anleitung#konfiguration) ("protocol" & "baud").
 
 Der Robo-Trickler sollte jetzt mit einem Standard (avg) Pulverprofil starten. Stelle das Zielgewicht im Display ein und drücke auf Start. Der Trickler startet nur, wenn die Waage genullt ist (TARE).
 
 Wähle im Profil-Tab ein passendes Pulver aus. Falls das gewünschte Pulver nicht vorhanden ist, kann zum testen das "avg" Pulverprofil genommen werden. Das "avg" Pulverprofil ist ein Durchschnitt vieler Pulver und sollte mit jedem Pulver funktionieren, das aber recht langsam. Deswegen erstellt für jedes Pulver ein eigenes Profil!
 
-**Für jedes Pulver MUSS ein [eigenes Profil angelegt](https://github.com/ripper121/RoboTrickler/wiki#erstellen) werden, um ein optimales Trickeln zu gewährleisten!**
+**Für jedes Pulver MUSS ein [eigenes Profil angelegt](https://github.com/ripper121/RoboTrickler/wiki/Anleitung#erstellen) werden, um ein optimales Trickeln zu gewährleisten!**
 
 **Jede Waage MUSS vor dem Gebrauch warm Laufen, je nach Modell bis zu 1h!
 Ansonsten "driftet" der gewogene Wert und die Waage geht nicht auf 0 wenn man die Pulverpfanne leer auf die Waage stellt.**
@@ -87,7 +87,7 @@ Hierzu musst du bei jedem Schritt im Profil das "weight" auf Grain oder Gramm um
 
 Um ein Profil von Gramm auf Grain umzustellen, multipliziere die Gramm mit 15,432.
 
-Du kannst auch für jedes Pulver jeweils für Gramm und Grain ein eigenes [Profil](https://github.com/ripper121/RoboTrickler/wiki#pulverprofil) anlegen, z.B. RS14Gramm.txt und RS14Grain.txt, und diese dann in der [config.txt](https://github.com/ripper121/RoboTrickler/wiki#konfiguration) bei "powder" umstellen.
+Du kannst auch für jedes Pulver jeweils für Gramm und Grain ein eigenes [Profil](https://github.com/ripper121/RoboTrickler/wiki/Anleitung#pulverprofil) anlegen, z.B. RS14Gramm.txt und RS14Grain.txt, und diese dann in der [config.txt](https://github.com/ripper121/RoboTrickler/wiki/Anleitung#konfiguration) bei "powder" umstellen.
 
 Gramm Profil:
 
