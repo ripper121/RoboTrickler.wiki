@@ -1,3 +1,3 @@
-# [Anleitung](https://github.com/ripper121/RoboTrickler/wiki/Anleitung)
+[Anleitung](https://github.com/ripper121/RoboTrickler/wiki/Anleitung)
 
-# [FAQ - Häufig gestellte Fragen](https://github.com/ripper121/RoboTrickler/wiki/FAQ)
+[FAQ - Häufig gestellte Fragen](https://github.com/ripper121/RoboTrickler/wiki/FAQ)
