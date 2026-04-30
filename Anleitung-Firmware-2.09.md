@@ -1,3 +1,5 @@
+Download alte Firmware: https://github.com/ripper121/RoboTrickler/releases/tag/v2.09
+
 # Erste Schritte
 
 1. Verbinde die Steuereinheit mit der Waage via RS-232 Stecker.
