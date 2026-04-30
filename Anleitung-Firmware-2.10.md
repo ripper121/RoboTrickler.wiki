@@ -16,11 +16,9 @@ Falls dies nicht der Fall ist, überprüfe die [Einstellungen der Waage](https:/
 
 Der Robo-Trickler startet mit dem in `config.txt` eingetragenen Profil. Auf der SD-Karte ist standardmäßig `avg` vorhanden. Stelle das Zielgewicht im Display ein und drücke auf Start. Starte erst, wenn die Waage mit leerer Pulverpfanne genullt ist.
 
-Das Zielgewicht gehört ab Firmware 2.10 zum Profil (`general.targetWeight`). Wenn du es am Display änderst, wird es beim Starten des Trickelns im aktuell gewählten Profil gespeichert. Über die Web-API `/setTarget` wird es sofort gespeichert.
-
 Wähle im Profil-Tab ein passendes Pulver aus. Falls das gewünschte Pulver nicht vorhanden ist, kann zum Testen das `avg` Pulverprofil genommen werden. `avg` ist ein Durchschnittsprofil und funktioniert mit vielen Pulvern, ist aber nicht optimal. Für gutes und schnelles Trickeln sollte jedes Pulver ein eigenes Profil bekommen.
 
-**Für jedes Pulver sollte ein eigenes Profil angelegt werden, um ein optimales Trickeln zu gewährleisten.**
+**Für jedes Pulver muss ein eigenes Profil angelegt werden, um ein optimales Trickeln zu gewährleisten.**
 
 **Jede Waage muss vor dem Gebrauch warm laufen, je nach Modell bis zu 1 Stunde. Sonst kann der angezeigte Wert driften und die Waage geht nach dem Leeren der Pulverpfanne nicht sauber auf 0 zurück.**
 
