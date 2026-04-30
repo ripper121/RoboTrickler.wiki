@@ -22,6 +22,11 @@ Wähle im Profil-Tab ein passendes Pulver aus. Falls das gewünschte Pulver nich
 
 **Jede Waage muss vor dem Gebrauch warm laufen, je nach Modell bis zu 1 Stunde. Sonst kann der angezeigte Wert driften und die Waage geht nach dem Leeren der Pulverpfanne nicht sauber auf 0 zurück.**
 
+Weitere Informationen:
+
+* [Automatisches Profil aus Kalibrierlauf erstellen](#automatisches-profil-aus-kalibrierlauf-erstellen)
+* [Profil Generator](#profil-generator)
+
 ![screen](https://github.com/ripper121/RoboTrickler/assets/11836272/988fc66b-6269-4b3c-8205-689d55ea32a8)
 
 # Pulverprofile
@@ -62,6 +67,8 @@ Das `calibrate` Profil liegt als `/profiles/calibrate.txt` auf der SD-Karte:
 ```
 
 Dieses Profil dreht den Trickler 100 Umdrehungen, weil 200 Schritte einer Umdrehung entsprechen.
+
+**Die Waage muss fuer den Kalibrierlauf auf GRAIN gestellt sein.**
 
 Vorgehen:
 
