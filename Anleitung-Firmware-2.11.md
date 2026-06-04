@@ -1,6 +1,6 @@
 # Robo-Trickler Anleitung
 
-Stand: Firmware 2.10.
+Stand: Firmware 2.11.
 
 ## Erste Schritte
 
@@ -12,11 +12,11 @@ Stand: Firmware 2.10.
 
 Im Display der Steuerung sollte nun das gleiche Gewicht wie auf der Waage angezeigt werden.
 
-Falls dies nicht der Fall ist, überprüfe die [Einstellungen der Waage](https://github.com/ripper121/RoboTrickler/wiki/Anleitung-Firmware-2.10#waagen) und die [Konfiguration](https://github.com/ripper121/RoboTrickler/wiki/Anleitung-Firmware-2.10#konfiguration), besonders `scale.protocol` und `scale.baud`.
+Falls dies nicht der Fall ist, überprüfe die [Einstellungen der Waage](#waagen) und die [Konfiguration](#konfiguration), besonders `scale.protocol` und `scale.baud`.
 
-Der Robo-Trickler startet mit dem in `config.txt` eingetragenen Profil. Auf der SD-Karte ist standardmäßig `avg` vorhanden. Stelle das Zielgewicht im Display ein und drücke auf Start. Starte erst, wenn die Waage mit leerer Pulverpfanne genullt ist.
+Der Robo-Trickler startet mit dem in `config.txt` eingetragenen Profil. Auf der vollständigen SD-Karte ist standardmäßig `avg` vorhanden. Wenn `config.txt` fehlt oder nicht gelesen werden kann, erzeugt die Firmware eine Standard-Konfiguration mit dem Profil `calibrate`. Stelle das Zielgewicht im Display ein und drücke `Start`. Starte erst, wenn die Waage mit leerer Pulverpfanne genullt ist.
 
-Wähle im Profil-Tab ein passendes Pulver aus. Falls das gewünschte Pulver nicht vorhanden ist, kann zum Testen das `avg` Pulverprofil genommen werden. `avg` ist ein Durchschnittsprofil und funktioniert mit vielen Pulvern, ist aber nicht optimal. Für gutes und schnelles Trickeln sollte jedes Pulver ein eigenes Profil bekommen.
+Wähle im Tab `Profil` ein passendes Pulver aus. Falls das gewünschte Pulver nicht vorhanden ist, kann zum Testen das `avg` Pulverprofil genommen werden. `avg` ist ein Durchschnittsprofil und funktioniert mit vielen Pulvern, ist aber nicht optimal. Für gutes und schnelles Trickeln sollte jedes Pulver ein eigenes Profil bekommen.
 
 **Für jedes Pulver muss ein eigenes Profil angelegt werden, um ein optimales Trickeln zu gewährleisten.**
 
@@ -25,7 +25,7 @@ Wähle im Profil-Tab ein passendes Pulver aus. Falls das gewünschte Pulver nich
 Weitere Informationen:
 
 * [Automatisches Profil aus Kalibrierlauf erstellen](#automatisches-profil-aus-kalibrierlauf-erstellen)
-* [Profil Generator](#profil-generator)
+* [Profilgenerator](#profilgenerator)
 
 ![screen](https://github.com/ripper121/RoboTrickler/assets/11836272/988fc66b-6269-4b3c-8205-689d55ea32a8)
 
@@ -33,7 +33,7 @@ Weitere Informationen:
 
 ## Speicherort
 
-Pulverprofile liegen ab Firmware 2.10 in diesen Ordnern auf der SD-Karte:
+Pulverprofile liegen in diesem Ordner auf der SD-Karte:
 
 * `/profiles`
 
@@ -51,38 +51,37 @@ dazu gehört die Datei:
 /profiles/avg.txt
 ```
 
-Die Profilliste im Display und über die Web-API enthält nur gültige Profile. Ungültige Profile werden beim Scannen ignoriert und im Display gemeldet. Wenn das aktuell ausgewählte Profil beim Start oder beim Starten des Trickelns nicht geladen werden kann, benennt die Firmware die Datei nach `.cor.txt` um, stellt auf `calibrate` um und startet neu.
+Die Profilliste im Display und über die Web-API enthält nur gültige Profile. Es werden bis zu 32 gültige `.txt`-Profile angezeigt; Dateien mit `.cor.txt` im Namen werden ignoriert. Ungültige Profile werden beim Scannen ignoriert und im Display gemeldet. Wenn das aktuell ausgewählte Profil beim Start oder beim Starten des Trickelns nicht geladen werden kann, benennt die Firmware die Datei nach `.cor.txt` um, stellt auf `calibrate` um und startet neu.
 
 ## Automatisches Profil aus Kalibrierlauf erstellen
 
-Das `calibrate` Profil liegt als `/profiles/calibrate.txt` auf der SD-Karte:
+Das `calibrate` Profil liegt als `/profiles/calibrate.txt` auf der SD-Karte.
 
 ```json
 {
   "actuator": "stepper1",
   "steps": 20000,
-  "speed": 200,
-  "reverse": false
+  "speed": 200
 }
 ```
 
-Dieses Profil dreht den Trickler 100 Umdrehungen, weil 200 Schritte einer Umdrehung entsprechen.
+Dieses Profil nutzt `steps: 20000`. Das sind 20000 direkte STEP-Pulse; bei 200 STEP-Pulsen pro Umdrehung entspricht das dem Kalibrierlauf über 100 Umdrehungen.
 
 **Die Waage muss für den automatischen Kalibrierlauf auf Grain gestellt sein.** Die Firmware übernimmt den gemessenen Wert direkt als Grain und zeigt die Bestätigung als `gn` an.
 
 **Vorgehen:**
 
-1. Wähle im Profil-Tab `calibrate`.
-2. Drücke Start.
-3. Lasse den Kalibrierlauf bei frisch gefülltem Trickler am besten 3-mal laufen, damit das Rohr gleichmäßig gefüllt ist. Klicke dabei bei `Create profile from calibration?` auf `No`, damit noch kein neues Profil erstellt wird.
-4. Bestätige am Display `Create profile from calibration?` mit `Yes`.
+1. Wähle im Tab `Profil` `calibrate`.
+2. Drücke `Start`.
+3. Lasse den Kalibrierlauf bei frisch gefülltem Trickler am besten 3-mal laufen, damit das Rohr gleichmäßig gefüllt ist. Klicke dabei bei `Profil aus Kalibrierung erstellen?` auf `Nein`, damit noch kein neues Profil erstellt wird.
+4. Bestätige am Display `Profil aus Kalibrierung erstellen?` mit `Ja`.
 5. Nach dem Kalibrierlauf liest die Firmware das stabile Gewicht von der Waage.
 
 Die Firmware erstellt dann automatisch ein neues Profil in `/profiles` mit dem Namen `powder_000.txt`, `powder_001.txt` usw., wählt dieses Profil aus und speichert es in `config.txt`.
 
-Der automatisch erzeugte Profilaufbau basiert auf der gemessenen Pulvermenge pro 100 Umdrehungen. `unitsPerThrow` wird aus `Kalibriergewicht / 100` berechnet. Die Firmware legt fünf Feinschritte an (`1.929`, `0.965`, `0.482`, `0.241`, `0.000` gn) und verwendet dabei einen Sicherheitsfaktor von 65 % für die berechneten Schrittzahlen.
+Der automatisch erzeugte Profilaufbau basiert auf der gemessenen Pulvermenge pro 100 Umdrehungen. `unitsPerThrow` wird aus `Kalibriergewicht / 100` berechnet. Die Firmware legt fünf Feinwurf-Einträge an (`1.929`, `0.965`, `0.482`, `0.241`, `0.000` gn) und verwendet dabei einen Sicherheitsfaktor von 65 % für die berechneten STEP-Pulse.
 
-## Profil Generator
+## Profilgenerator
 
 Alternativ kann ein Profil mit `profileGenerator.html` erzeugt werden. Die Datei liegt auf der SD-Karte unter:
 
@@ -96,23 +95,22 @@ Video Anleitung:
 
 [![youtube video](https://img.youtube.com/vi/Y3HOAB9iIfA/0.jpg)](https://www.youtube.com/watch?v=Y3HOAB9iIfA)
 
-1. Öffne den Profile Generator.
-2. Trage bei `Weight of calibration run` die Pulvermenge des Kalibrierlaufs ein.
-3. Wähle die Einheit `Gram` oder `Grain`.
-4. Stelle bei Bedarf `Weight gap`, `Stepper speed rpm`, `Calculation tolerance`, `Threshold for alarm`, `Tolerance` und `Reverse` ein.
-5. Klicke auf `Generate Profile`.
-6. Trage einen Profilnamen ein, z.B. `n140`.
-7. Klicke auf `Download` oder, wenn du über den Webserver arbeitest, auf `Save`.
-8. Speichere das Profil als `.txt` in `/profiles`.
-9. Starte den Trickler neu, damit die neue Profilliste geladen wird.
+1. Öffne den `Pulverprofil-Generator`.
+2. Trage bei `Gewicht des Kalibrierlaufs:` die Pulvermenge des Kalibrierlaufs ein.
+3. Wähle unter `Einheit` `Gramm:` oder `Grain:`.
+4. Stelle bei Bedarf `Gewichtsabstand:`, `Stepper-Drehzahl rpm:`, `Allgemeine Messungen (mit PLC 100-BC 5 nutzen):`, `Bulk actuator:`, `Berechnungstoleranz in %:`, `Alarmgrenze:`, `Toleranz:` und `Nur bei 0.000 starten:` ein.
+5. Trage bei `Profilname:` einen Profilnamen ein, z.B. `n140`.
+6. Klicke auf `Download` oder, wenn du über den Webserver arbeitest, auf `Speichern`.
+7. Speichere das Profil als `.txt` in `/profiles`.
+8. Starte den Trickler neu, damit die neue Profilliste geladen wird.
 
-Der Generator erzeugt aktuell `general.measurements` mit `20` und die fünf Feinschritte mit `2`, `2`, `5`, `10` und `15` Messungen.
+Der Generator übernimmt `Allgemeine Messungen` als `general.measurements`. Für die fünf Feinwurf-Einträge verwendet er mindestens diesen Wert und sonst die Stufen `2`, `2`, `5`, `10` und `15` Messungen. `general.actuator` bestimmt den Stepper für den automatischen ersten Grobwurf. Die Feinwurf-Einträge in `rs232TrickleMap` nutzen weiterhin `stepper1`.
 
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/67fcc33f-f18f-44a9-9f25-5ea08cc997fe)
 
-## Profile Editor
+## Pulverprofil-Editor
 
-Der Webserver enthält zusätzlich `profileEditor.html`. Damit können Profile im neuen Format bearbeitet und alte Profile in das neue Format übernommen werden. Alte Felder wie `weight` und `stepsPerUnit` werden vom Editor in `diffWeight` und `unitsPerThrow` umgerechnet.
+Der Webserver enthält zusätzlich `profileEditor.html` als `Pulverprofil-Editor`. Damit können die im Editor sichtbaren Profilfelder bearbeitet, heruntergeladen und über den Webserver direkt in `/profiles` gespeichert werden. `general.trickleCounter` wird von der Firmware unterstützt, ist im aktuellen Editor aber kein eigenes Eingabefeld.
 
 ## Gramm / Grain
 
@@ -137,6 +135,9 @@ Beispiel für das neue Profilformat:
     "tolerance": 0.000,
     "alarmThreshold": 1.000,
     "weightGap": 1.000,
+    "actuator": "stepper1",
+    "startAtZero": false,
+    "trickleCounter": false,
     "measurements": 5
   },
   "actuator": {
@@ -157,7 +158,6 @@ Beispiel für das neue Profilformat:
       "actuator": "stepper1",
       "steps": 669,
       "speed": 200,
-      "reverse": false,
       "measurements": 2
     },
     {
@@ -165,7 +165,6 @@ Beispiel für das neue Profilformat:
       "actuator": "stepper1",
       "steps": 335,
       "speed": 200,
-      "reverse": false,
       "measurements": 2
     },
     {
@@ -173,7 +172,6 @@ Beispiel für das neue Profilformat:
       "actuator": "stepper1",
       "steps": 167,
       "speed": 200,
-      "reverse": false,
       "measurements": 5
     },
     {
@@ -181,7 +179,6 @@ Beispiel für das neue Profilformat:
       "actuator": "stepper1",
       "steps": 84,
       "speed": 200,
-      "reverse": false,
       "measurements": 10
     },
     {
@@ -189,7 +186,6 @@ Beispiel für das neue Profilformat:
       "actuator": "stepper1",
       "steps": 5,
       "speed": 200,
-      "reverse": false,
       "measurements": 15
     }
   ]
@@ -202,7 +198,12 @@ Beispiel für das neue Profilformat:
 * `tolerance`: erlaubte Abweichung zum Zielgewicht. Bei `0.000` muss der Zielwert ohne Toleranz erreicht werden.
 * `alarmThreshold`: Überwurf-Grenze. Wenn `targetWeight + alarmThreshold` erreicht oder überschritten wird, stoppt die Firmware, piept mehrfach und zeigt eine Warnung an. Bei `0` ist der Alarm deaktiviert.
 * `weightGap`: Abstand zum Zielgewicht, bei dem der automatische erste Grobwurf enden soll.
+* `actuator`: optionaler Bulk-Actuator für den automatischen ersten Grobwurf. Erlaubt sind `stepper1` und `stepper2`. Wenn das Feld fehlt, leer oder ungültig ist, verwendet die Firmware `stepper1`.
+* `startAtZero`: Wenn `true`, wartet die Firmware vor dem ersten Wurf auf exakt `0.000`. Wenn `false`, startet der erste Wurf bei jedem Gewicht ab `0.000`.
+* `trickleCounter`: Wenn `true`, zeigt `Done :)` zusaetzlich die Anzahl der fertigen Trickles seit dem letzten Stop an. Standard ist `false`.
 * `measurements`: Anzahl stabiler Messwerte, die vor dem ersten Wurf und nach dem automatischen Grobwurf abgewartet werden.
+
+Wenn `general` fehlt, bleiben die Standardwerte aktiv: `tolerance = 0.000`, `alarmThreshold = 0.000`, `weightGap = 1.000`, `actuator = stepper1`, `startAtZero = false`, `trickleCounter = false` und `measurements = 20`.
 
 ### `actuator`
 
@@ -211,24 +212,23 @@ Beispiel für das neue Profilformat:
 * `unitsPerThrow`: Pulvermenge pro Umdrehung bei `unitsPerThrowSpeed`. Die Einheit muss zur Waage passen.
 * `unitsPerThrowSpeed`: Geschwindigkeit für den automatischen ersten Grobwurf.
 
-Der automatische Grobwurf läuft nur beim ersten Wurf. Die Firmware berechnet aus Zielgewicht, aktuellem Gewicht, `weightGap` und `unitsPerThrow` die benötigten Schritte. Dabei wird erst `stepper2`, danach `stepper1` verwendet, wenn beide aktiviert sind.
+Der automatische Grobwurf läuft nur beim ersten Wurf. Die Firmware berechnet aus Zielgewicht, aktuellem Gewicht, `weightGap` und `unitsPerThrow` die benötigten STEP-Pulse. Es wird genau der in `general.actuator` eingetragene Bulk-Actuator verwendet; ohne gültigen Eintrag ist das `stepper1`. Wenn der gewählte Stepper nicht aktiviert ist oder `unitsPerThrow` fehlt bzw. `0` ist, wird der automatische Grobwurf übersprungen.
 
 ### `rs232TrickleMap`
 
 `rs232TrickleMap` ist die eigentliche Trickel-Tabelle. Es sind maximal 16 Einträge möglich.
 
-* `diffWeight`: Abstand zum Zielgewicht, ab dem dieser Schritt verwendet wird.
+* `diffWeight`: Abstand zum Zielgewicht, ab dem dieser Eintrag verwendet wird.
 * `actuator`: `stepper1` oder `stepper2`.
-* `steps`: Motorschritte für diesen Wurf. 200 Schritte entsprechen einer Umdrehung.
+* `steps`: Anzahl direkter STEP-Pulse für diesen Wurf. Die Firmware gibt diesen Wert unverändert an den Stepper aus.
 * `speed`: Motorgeschwindigkeit in U/min. Sinnvolle Werte liegen meist zwischen 10 und 200.
-* `reverse`: `true` kehrt die Drehrichtung um, Standard ist `false`.
 * `measurements`: Anzahl stabiler Messwerte, die nach diesem Wurf abgewartet werden.
 
 Die Firmware wählt den ersten Eintrag, dessen `diffWeight` noch zum Abstand zwischen aktuellem Gewicht und Zielgewicht passt. Je näher das Zielgewicht kommt, desto kleinere `diffWeight`-Einträge werden verwendet.
 
 Hinweise:
 
-* Bei zu kleinen `steps` kann es sein, dass sich der Trickler nicht bewegt.
+* Bei zu wenigen STEP-Pulsen kann es sein, dass sich der Trickler nicht bewegt.
 * Niedrigere Geschwindigkeiten fördern je nach Pulver oft mehr Pulver pro Umdrehung.
 * Zu viele `measurements` machen das Trickeln langsam. Am Anfang reichen meist 2 Messungen, am Ende sind 10 bis 15 sinnvoll.
 
@@ -243,6 +243,9 @@ Für mehrere Trickler wird `actuator` verwendet:
     "tolerance": 0.000,
     "alarmThreshold": 1.000,
     "weightGap": 1.000,
+    "actuator": "stepper2",
+    "startAtZero": false,
+    "trickleCounter": false,
     "measurements": 5
   },
   "actuator": {
@@ -263,7 +266,6 @@ Für mehrere Trickler wird `actuator` verwendet:
       "actuator": "stepper2",
       "steps": 200,
       "speed": 200,
-      "reverse": false,
       "measurements": 2
     },
     {
@@ -271,7 +273,6 @@ Für mehrere Trickler wird `actuator` verwendet:
       "actuator": "stepper1",
       "steps": 80,
       "speed": 200,
-      "reverse": false,
       "measurements": 5
     },
     {
@@ -279,7 +280,6 @@ Für mehrere Trickler wird `actuator` verwendet:
       "actuator": "stepper1",
       "steps": 5,
       "speed": 200,
-      "reverse": false,
       "measurements": 15
     }
   ]
@@ -311,8 +311,8 @@ Die Konfiguration liegt als `/config.txt` im Hauptverzeichnis der SD-Karte.
 ```json
 {
   "wifi": {
-    "ssid": "MeinWlanName",
-    "psk": "MeinWlanPassword",
+    "ssid": "",
+    "psk": "",
     "IPStatic": "",
     "IPGateway": "",
     "IPSubnet": "",
@@ -324,8 +324,13 @@ Die Konfiguration liegt als `/config.txt` im Hauptverzeichnis der SD-Karte.
     "baud": 9600
   },
   "profile": "avg",
+  "language": "de",
   "beeper": "done",
-  "fw_check": true
+  "trickleCounter": false,
+  "trickleCount": 0,
+  "fw_update": {
+    "check": true
+  }
 }
 ```
 
@@ -335,16 +340,21 @@ Die Konfiguration liegt als `/config.txt` im Hauptverzeichnis der SD-Karte.
 * `wifi.IPGateway`: Gateway-IP, nötig bei statischer IP.
 * `wifi.IPSubnet`: Subnetzmaske, nötig bei statischer IP.
 * `wifi.IPDNS`: optionaler DNS-Server. Wenn leer, nutzt die Firmware `8.8.8.8`.
+* Falls DHCP verwendet werden soll, lasse `wifi.IPStatic`, `wifi.IPGateway`, `wifi.IPSubnet` und `wifi.IPDNS` leer.
 * `scale.protocol`: unterstützte Werte sind `GG`, `SBI`, `KERN`, `KERN-ABT`, `AD`, `CUSTOM` und leer für kein aktives Anfragekommando.
-* `scale.customCode`: nur bei `CUSTOM`; Kommando, mit dem Messwerte von der Waage angefordert werden.
+* `scale.customCode`: nur bei `CUSTOM`; Hex-Bytefolge wie `0x51 0x0D 0x0A`, mit der Messwerte von der Waage angefordert werden.
 * `scale.baud`: Baudrate der Waage, meistens `9600`.
 * `profile`: Profilname ohne `.txt`. Das Zielgewicht kommt aus `general.targetWeight` im gewählten Profil.
+* `language`: Sprache der Oberfläche. Die Firmware normalisiert Werte wie `de-DE` zu `de`. Unterstützt werden JSON-Dateien in `/lang` und `/system/lang`, z. B. `de` oder `en`; falls keine Datei geladen werden kann, nutzt die Firmware eingebaute englische Fallback-Texte.
 * `beeper`: `done`, `button`, `both` oder `off`.
-* `fw_check`: `true` prüft beim WLAN-Start, ob eine neue Firmware verfügbar ist.
+* `trickleCounter`: aktiviert den dauerhaften Gesamtzaehler fuer fertige Trickles.
+* `trickleCount`: gespeicherter Stand des dauerhaften Gesamtzaehlers. Standard ist `0`.
+* `fw_update.check`: aktiviert die automatische Prüfung auf neue Firmware.
+* Die Firmware-Update-URL ist intern in der Firmware definiert und gehört nicht in `config.txt`.
 
 Wenn `config.txt` fehlt oder nicht gelesen werden kann, erzeugt die Firmware eine Standard-Konfiguration, zeigt eine Fehlermeldung an und startet neu.
 
-Auf der SD-Karte befindet sich `system/configGenerator.html`, welcher das Erstellen einer Konfiguration erleichtert. Der Generator wird auch über den Webserver bereitgestellt.
+Auf der SD-Karte befindet sich `system/configGenerator.html`, welcher das Erstellen der wichtigsten Konfigurationsfelder und `fw_update.check` erleichtert. Der Generator wird auch über den Webserver bereitgestellt. `trickleCounter` und `trickleCount` werden von der Firmware unterstützt, werden vom aktuellen Konfigurationsgenerator aber nicht erzeugt.
 
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/4f03a9cb-fd73-49ec-b0ca-dec5daa9c527)
 
@@ -354,12 +364,12 @@ Prüfe `config.txt` und das verwendete Pulverprofil mit [dieser Seite](https://j
 
 * Pulverprofile müssen gültiges JSON sein.
 
-## Firmware Update
+## Firmware-Update
 
 Es gibt zwei Möglichkeiten, ein Firmware-Update durchzuführen:
 
 1. Kopiere `update.bin` in das Hauptverzeichnis der SD-Karte und starte den Trickler neu. Nach erfolgreichem Update löscht die Firmware die Datei und startet erneut.
-2. Führe das Update über den Webbrowser mit `FW Update` oder `http://robo-trickler.local/fwupdate` durch.
+2. Führe das Update über den Webbrowser mit `Firmware-Update` oder `http://robo-trickler.local/fwupdate` durch.
 
 Die neueste Firmware findest du [hier](https://github.com/ripper121/RoboTrickler/releases).
 
@@ -369,7 +379,7 @@ Um den WLAN-Modus zu aktivieren, trage `ssid` und `psk` in `config.txt` ein.
 
 **Nur 2.4 GHz WLAN wird unterstützt.**
 
-Beim Start zeigt der Trickler `Connect to Wifi...` an. Bei erfolgreicher Verbindung steht im Info-Tab die IP-Adresse.
+Beim Start zeigt der Trickler `Mit WLAN verbinden:` an. Bei erfolgreicher Verbindung steht im Tab `Info` die IP-Adresse.
 
 Je nach Router erreichst du den Trickler über:
 
@@ -391,19 +401,21 @@ http://192.168.178.22
 
 Die Startseite lädt `/system/index.html` von der SD-Karte. Von dort erreichst du:
 
-* Trickler-Steuerung
-* File Browser
-* Profile Generator
-* Profile Editor
-* Configuration Generator
-* Firmware Update
-* Reboot
+* Trickler
+* Dateibrowser
+* Pulverprofil-Generator
+* Pulverprofil-Editor
+* Konfigurationsgenerator
+* Firmware-Update
+* Neustart
 
-## File Browser
+## Dateibrowser
 
-Mit dem File Browser kannst du Dateien auf der SD-Karte über den Webbrowser bearbeiten. Änderungen an `config.txt` oder Pulverprofilen werden erst nach einem Neustart übernommen.
+Mit dem `Dateibrowser` kannst du Dateien auf der SD-Karte über den Webbrowser bearbeiten. Änderungen an `config.txt` oder Pulverprofilen werden erst nach einem Neustart übernommen.
 
 **Jede Änderung an einer Konfigurationsdatei oder einem Pulverprofil wird erst nach einem Neustart des Tricklers übernommen.**
+
+Ausnahmen sind die Web-API-Funktionen `/setTarget` und `/setProfile`: Sie speichern das Zielgewicht bzw. Profil sofort über die Firmware-Logik.
 
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/e3c420b0-bd87-42ac-ae9b-8e6ad72f0107)
 
@@ -415,6 +427,7 @@ Diese Endpunkte können im Browser oder aus einer eigenen Steuerung aufgerufen w
 * `GET /getTarget`: Zielgewicht lesen.
 * `GET /setTarget?targetWeight=WERT`: Zielgewicht setzen und im aktuellen Profil speichern. Erlaubt sind Werte größer `0` und kleiner `999`. Beispiel: `/setTarget?targetWeight=40`.
 * `GET /getProfile`: aktuelles Profil lesen.
+* `GET /getLanguage`: aktuell geladene Sprache lesen.
 * `GET /getProfileList`: Liste der erkannten Profile als JSON lesen.
 * `GET /setProfile?profileNumber=NUMMER`: Profil über die Nummer aus der Profilliste wählen.
 * `GET /system/start`: Trickeln starten.
@@ -438,7 +451,7 @@ Die Firmware fragt die Waage je nach `scale.protocol` so ab:
 * `KERN`: Kern Kommando `w`.
 * `KERN-ABT`: Kern ABT Kommando `D05 CR LF`.
 * `SBI`: Sartorius Balance Interface Kommando `P CR LF`.
-* `CUSTOM`: sendet `scale.customCode`.
+* `CUSTOM`: sendet `scale.customCode` als Hex-Bytefolge, z. B. `0x51 0x0D 0x0A`.
 * leer oder unbekannt: wartet nur auf eingehende Daten.
 
 Die Firmware liest die Antwort bis `LF`, extrahiert die Zahl und erkennt `g`, `gn` oder `gr` aus dem Text der Waagenantwort.
@@ -641,7 +654,7 @@ SBS-LW-200A
 * 2COM
 * 9600 brt
 
-Da Firmware 2.10 kein eigenes `STE` Protokoll mehr auswertet, nutze für streamende Steinberg-Waagen ein leeres `scale.protocol` oder `CUSTOM`, falls deine Waage ein Anfragekommando benötigt.
+Da Firmware 2.11 kein eigenes `STE` Protokoll auswertet, nutze für streamende Steinberg-Waagen ein leeres `scale.protocol` oder `CUSTOM`, falls deine Waage ein Anfragekommando benötigt.
 
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/ad7d7a08-e925-4a65-bd4b-26a1941fcecf)
 
@@ -726,7 +739,7 @@ Hier sieht man, wie der Motor-Treiber richtig herum gesteckt ist:
 
 ## Motor Treiber Einstellungen
 
-Standard-Treiber ist der A4988 mit Full Step. Die Firmware 2.10 initialisiert beide Stepper mit Full Step.
+Standard-Treiber ist der A4988. Die Firmware steuert nur Enable, Richtung und direkte STEP-Pulse.
 
 ![image](https://github.com/user-attachments/assets/1453375b-e0a7-45d3-9df5-898fa958f221)
 
