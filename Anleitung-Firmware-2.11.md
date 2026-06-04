@@ -67,8 +67,6 @@ Das `calibrate` Profil liegt als `/profiles/calibrate.txt` auf der SD-Karte.
 
 Dieses Profil nutzt `steps: 20000`. Das sind 20000 direkte STEP-Pulse; bei 200 STEP-Pulsen pro Umdrehung entspricht das dem Kalibrierlauf über 100 Umdrehungen.
 
-**Die Waage muss für den automatischen Kalibrierlauf auf Grain gestellt sein.** Die Firmware übernimmt den gemessenen Wert direkt als Grain und zeigt die Bestätigung als `gn` an.
-
 **Vorgehen:**
 
 1. Wähle im Tab `Profil` `calibrate`.
@@ -194,14 +192,14 @@ Beispiel für das neue Profilformat:
 
 ### `general`
 
-* `targetWeight`: Wird beim Laden des Profils übernommen. Änderungen am Display werden beim Starten des Trickelns wieder in dieses Profil geschrieben; Änderungen über `/setTarget` werden sofort geschrieben.
-* `tolerance`: erlaubte Abweichung zum Zielgewicht. Bei `0.000` muss der Zielwert ohne Toleranz erreicht werden.
+* `targetWeight`: Wird beim Laden des Profils übernommen. Änderungen am Display werden beim Starten des Trickelns wieder in dieses Profil geschrieben.
+* `tolerance`: erlaubte Abweichung zum Zielgewicht.
 * `alarmThreshold`: Überwurf-Grenze. Wenn `targetWeight + alarmThreshold` erreicht oder überschritten wird, stoppt die Firmware, piept mehrfach und zeigt eine Warnung an. Bei `0` ist der Alarm deaktiviert.
 * `weightGap`: Abstand zum Zielgewicht, bei dem der automatische erste Grobwurf enden soll.
 * `actuator`: optionaler Bulk-Actuator für den automatischen ersten Grobwurf. Erlaubt sind `stepper1` und `stepper2`. Wenn das Feld fehlt, leer oder ungültig ist, verwendet die Firmware `stepper1`.
 * `startAtZero`: Wenn `true`, wartet die Firmware vor dem ersten Wurf auf exakt `0.000`. Wenn `false`, startet der erste Wurf bei jedem Gewicht ab `0.000`.
-* `trickleCounter`: Wenn `true`, zeigt `Done :)` zusaetzlich die Anzahl der fertigen Trickles seit dem letzten Stop an. Standard ist `false`.
-* `measurements`: Anzahl stabiler Messwerte, die vor dem ersten Wurf und nach dem automatischen Grobwurf abgewartet werden.
+* `trickleCounter`: Wenn `true`, zeigt die Anzahl der fertigen Trickles seit dem letzten Stop an. Standard ist `false`.
+* `measurements`: Anzahl stabiler Messwerte bevor der nächste Tricklevorgang gestartet wird (bei neu aufsetzen der Pulverpfanne).
 
 Wenn `general` fehlt, bleiben die Standardwerte aktiv: `tolerance = 0.000`, `alarmThreshold = 0.000`, `weightGap = 1.000`, `actuator = stepper1`, `startAtZero = false`, `trickleCounter = false` und `measurements = 20`.
 
@@ -209,7 +207,7 @@ Wenn `general` fehlt, bleiben die Standardwerte aktiv: `tolerance = 0.000`, `ala
 
 * `stepper1` und `stepper2`: Einstellungen für Trickler 1 und Trickler 2.
 * `enabled`: aktiviert den jeweiligen Stepper für den automatischen ersten Grobwurf.
-* `unitsPerThrow`: Pulvermenge pro Umdrehung bei `unitsPerThrowSpeed`. Die Einheit muss zur Waage passen.
+* `unitsPerThrow`: Pulvermenge pro Umdrehung bei `unitsPerThrowSpeed`.
 * `unitsPerThrowSpeed`: Geschwindigkeit für den automatischen ersten Grobwurf.
 
 Der automatische Grobwurf läuft nur beim ersten Wurf. Die Firmware berechnet aus Zielgewicht, aktuellem Gewicht, `weightGap` und `unitsPerThrow` die benötigten STEP-Pulse. Es wird genau der in `general.actuator` eingetragene Bulk-Actuator verwendet; ohne gültigen Eintrag ist das `stepper1`. Wenn der gewählte Stepper nicht aktiviert ist oder `unitsPerThrow` fehlt bzw. `0` ist, wird der automatische Grobwurf übersprungen.
@@ -221,8 +219,8 @@ Der automatische Grobwurf läuft nur beim ersten Wurf. Die Firmware berechnet au
 * `diffWeight`: Abstand zum Zielgewicht, ab dem dieser Eintrag verwendet wird.
 * `actuator`: `stepper1` oder `stepper2`.
 * `steps`: Anzahl direkter STEP-Pulse für diesen Wurf. Die Firmware gibt diesen Wert unverändert an den Stepper aus.
-* `speed`: Motorgeschwindigkeit in U/min. Sinnvolle Werte liegen meist zwischen 10 und 200.
-* `measurements`: Anzahl stabiler Messwerte, die nach diesem Wurf abgewartet werden.
+* `speed`: Motorgeschwindigkeit in U/min. Sinnvolle Werte liegen meist zwischen 5 und 300.
+* `measurements`: Anzahl stabiler Messwerte die abgewartet bis dieser Wurf ausgeführt wird.
 
 Die Firmware wählt den ersten Eintrag, dessen `diffWeight` noch zum Abstand zwischen aktuellem Gewicht und Zielgewicht passt. Je näher das Zielgewicht kommt, desto kleinere `diffWeight`-Einträge werden verwendet.
 
@@ -311,23 +309,23 @@ Die Konfiguration liegt als `/config.txt` im Hauptverzeichnis der SD-Karte.
 ```json
 {
   "wifi": {
-    "ssid": "",
-    "psk": "",
-    "IPStatic": "",
-    "IPGateway": "",
-    "IPSubnet": "",
-    "IPDNS": ""
+    "ssid": "RoboTrickler-WiFi",
+    "psk": "change-me-1234",
+    "IPStatic": "192.168.178.50",
+    "IPGateway": "192.168.178.1",
+    "IPSubnet": "255.255.255.0",
+    "IPDNS": "8.8.8.8"
   },
   "scale": {
-    "protocol": "GG",
-    "customCode": "",
+    "protocol": "CUSTOM",
+    "customCode": "0x1B 0x70 0x0D 0x0A",
     "baud": 9600
   },
   "profile": "avg",
   "language": "de",
-  "beeper": "done",
-  "trickleCounter": false,
-  "trickleCount": 0,
+  "beeper": "both",
+  "trickleCounter": true,
+  "trickleCount": 128,
   "fw_update": {
     "check": true
   }
@@ -346,11 +344,10 @@ Die Konfiguration liegt als `/config.txt` im Hauptverzeichnis der SD-Karte.
 * `scale.baud`: Baudrate der Waage, meistens `9600`.
 * `profile`: Profilname ohne `.txt`. Das Zielgewicht kommt aus `general.targetWeight` im gewählten Profil.
 * `language`: Sprache der Oberfläche. Die Firmware normalisiert Werte wie `de-DE` zu `de`. Unterstützt werden JSON-Dateien in `/lang` und `/system/lang`, z. B. `de` oder `en`; falls keine Datei geladen werden kann, nutzt die Firmware eingebaute englische Fallback-Texte.
-* `beeper`: `done`, `button`, `both` oder `off`.
+* `beeper`: `done` Beep wenn Trickle fertig, `button` Beep bei Touch betätigung, `both` beides aktiv oder `off` Beeper aus.
 * `trickleCounter`: aktiviert den dauerhaften Gesamtzaehler fuer fertige Trickles.
-* `trickleCount`: gespeicherter Stand des dauerhaften Gesamtzaehlers. Standard ist `0`.
+* `trickleCount`: gespeicherter Stand des dauerhaften Gesamtzaehlers.
 * `fw_update.check`: aktiviert die automatische Prüfung auf neue Firmware.
-* Die Firmware-Update-URL ist intern in der Firmware definiert und gehört nicht in `config.txt`.
 
 Wenn `config.txt` fehlt oder nicht gelesen werden kann, erzeugt die Firmware eine Standard-Konfiguration, zeigt eine Fehlermeldung an und startet neu.
 
@@ -358,18 +355,10 @@ Auf der SD-Karte befindet sich `system/configGenerator.html`, welcher das Erstel
 
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/4f03a9cb-fd73-49ec-b0ca-dec5daa9c527)
 
-## Deserialization failed
-
-Prüfe `config.txt` und das verwendete Pulverprofil mit [dieser Seite](https://jsonformatter.curiousconcept.com). Die Seite zeigt Formatierungsfehler in den Dateien an und korrigiert sie gegebenenfalls.
-
-* Pulverprofile müssen gültiges JSON sein.
-
 ## Firmware-Update
 
-Es gibt zwei Möglichkeiten, ein Firmware-Update durchzuführen:
-
-1. Kopiere `update.bin` in das Hauptverzeichnis der SD-Karte und starte den Trickler neu. Nach erfolgreichem Update löscht die Firmware die Datei und startet erneut.
-2. Führe das Update über den Webbrowser mit `Firmware-Update` oder `http://robo-trickler.local/fwupdate` durch.
+1. SD-Karte mit FAT32 Formatieren
+2. Kopiere alle Dateien aus der SD-Files.zip in das Hauptverzeichnis der SD-Karte und starte den Trickler neu.
 
 Die neueste Firmware findest du [hier](https://github.com/ripper121/RoboTrickler/releases).
 
@@ -453,8 +442,6 @@ Die Firmware fragt die Waage je nach `scale.protocol` so ab:
 * `SBI`: Sartorius Balance Interface Kommando `P CR LF`.
 * `CUSTOM`: sendet `scale.customCode` als Hex-Bytefolge, z. B. `0x51 0x0D 0x0A`.
 * leer oder unbekannt: wartet nur auf eingehende Daten.
-
-Die Firmware liest die Antwort bis `LF`, extrahiert die Zahl und erkennt `g`, `gn` oder `gr` aus dem Text der Waagenantwort.
 
 ## G&G
 
