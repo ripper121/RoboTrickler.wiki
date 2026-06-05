@@ -693,11 +693,11 @@ Prüfe vor der Montage der Lager, ob das Alurohr in die Lager passt. Sollte es n
 
 Gib vor der Montage der Lager einen Tropfen Sekundenkleber an die Stelle, an der die Lager sitzen werden. Das gleiche gilt für die Stelle der Motor-Kupplung, in die das Alurohr kommt. Trickler-Körper und Standfuß werden ebenfalls miteinander verklebt.
 
-![image](https://github.com/user-attachments/assets/4fef64f3-8915-4898-8454-f5276cb16af0")
+![image](https://github.com/user-attachments/assets/4fef64f3-8915-4898-8454-f5276cb16af0)
 
-![image]("https://github.com/user-attachments/assets/2425d182-7688-447e-9712-952fe3b3e999")
+![image](https://github.com/user-attachments/assets/2425d182-7688-447e-9712-952fe3b3e999)
 
-![image]("https://github.com/user-attachments/assets/07e61690-ed64-4d9b-a55a-3a6080bbe288")
+![image](https://github.com/user-attachments/assets/07e61690-ed64-4d9b-a55a-3a6080bbe288)
 
 
 ## Anschluss an die Waage
