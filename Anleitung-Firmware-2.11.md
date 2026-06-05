@@ -399,6 +399,9 @@ Die Startseite lädt `/system/index.html` von der SD-Karte. Von dort erreichst d
 * Firmware-Update
 * Neustart
 
+<img width="556" height="675" alt="image" src="https://github.com/user-attachments/assets/a1242108-1b66-4a10-99d4-2867f0f85b6c" />
+
+
 ## Dateibrowser
 
 Mit dem `Dateibrowser` kannst du Dateien auf der SD-Karte über den Webbrowser bearbeiten. Änderungen an `config.txt` oder Pulverprofilen werden erst nach einem Neustart übernommen.
