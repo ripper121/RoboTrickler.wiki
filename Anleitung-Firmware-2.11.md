@@ -104,7 +104,7 @@ Video Anleitung:
 
 Der Generator übernimmt `Allgemeine Messungen` als `general.measurements`. Für die fünf Feinwurf-Einträge verwendet er mindestens diesen Wert und sonst die Stufen `2`, `2`, `5`, `10` und `15` Messungen. `general.actuator` bestimmt den Stepper für den automatischen ersten Grobwurf. Die Feinwurf-Einträge in `rs232TrickleMap` nutzen weiterhin `stepper1`.
 
-![image](https://github.com/ripper121/RoboTrickler/assets/11836272/67fcc33f-f18f-44a9-9f25-5ea08cc997fe)
+<img width="447" height="1201" alt="image" src="https://github.com/user-attachments/assets/cd842237-bff4-4a58-b9f4-565258d935ef" />
 
 ## Pulverprofil-Editor
 
@@ -286,21 +286,15 @@ Für mehrere Trickler wird `actuator` verwendet:
 
 # SD-Karte
 
-Falls die SD-Karte defekt ist oder beim Bearbeiten Fehler aufgetreten sind, können die SD-Karten-Daten [hier](https://github.com/ripper121/RoboTrickler/releases) neu heruntergeladen werden. Die SD-Karte muss mit FAT32 formatiert sein.
+Falls die SD-Karte defekt ist oder beim Bearbeiten Fehler aufgetreten sind, können die SD-Karten-Daten [hier](https://github.com/ripper121/RoboTrickler/releases) neu heruntergeladen werden.
 
-Unter Windows kannst du auch `Create_SD_Card.bat` nutzen. Gib den Laufwerksbuchstaben ein und die SD-Karte wird automatisch erstellt.
+1. SD-Karte mit FAT32 Formatieren
+2. Kopiere alle Dateien aus der SD-Files.zip in das Hauptverzeichnis der SD-Karte und starte den Trickler neu.
 
-Video Anleitung:
+SD-Karten mit mehr als 32 GB:
 
-[![youtube video](https://img.youtube.com/vi/QKmBHEd7rD4/0.jpg)](https://www.youtube.com/watch?v=QKmBHEd7rD4)
-
-1. Stecke die Micro-SD-Karte in den PC.
-2. Lade Etcher herunter: https://etcher.balena.io/#download-etcher
-3. Lade das neueste `SD-Files.img` herunter: https://robo-trickler.de
-4. Starte Etcher.
-5. Wähle `SD-Files.img` aus.
-6. Flash.
-7. Fertig.
+Ist die SD-Karte zu groß, gibt es hier eine Anleitung wie man sie Trotzdem mit FAT32 formatieren kann:
+https://www.simon42.com/grosse-sd-karte-formatieren-fat32/
 
 ## Konfiguration
 
@@ -353,7 +347,8 @@ Wenn `config.txt` fehlt oder nicht gelesen werden kann, erzeugt die Firmware ein
 
 Auf der SD-Karte befindet sich `system/configGenerator.html`, welcher das Erstellen der wichtigsten Konfigurationsfelder und `fw_update.check` erleichtert. Der Generator wird auch über den Webserver bereitgestellt. `trickleCounter` und `trickleCount` werden von der Firmware unterstützt, werden vom aktuellen Konfigurationsgenerator aber nicht erzeugt.
 
-![image](https://github.com/ripper121/RoboTrickler/assets/11836272/4f03a9cb-fd73-49ec-b0ca-dec5daa9c527)
+<img width="372" height="1220" alt="image" src="https://github.com/user-attachments/assets/bfb98107-4ebd-4d78-a6bd-ee829973a59f" />
+
 
 ## Firmware-Update
 
@@ -361,6 +356,11 @@ Auf der SD-Karte befindet sich `system/configGenerator.html`, welcher das Erstel
 2. Kopiere alle Dateien aus der SD-Files.zip in das Hauptverzeichnis der SD-Karte und starte den Trickler neu.
 
 Die neueste Firmware findest du [hier](https://github.com/ripper121/RoboTrickler/releases).
+
+SD-Karten mit mehr als 32 GB:
+
+Ist die SD-Karte zu groß, gibt es hier eine Anleitung wie man sie Trotzdem mit FAT32 formatieren kann:
+https://www.simon42.com/grosse-sd-karte-formatieren-fat32/
 
 # WLAN und Webserver
 
