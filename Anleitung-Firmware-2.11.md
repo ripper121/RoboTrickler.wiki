@@ -384,7 +384,8 @@ Beispiel:
 http://192.168.178.22
 ```
 
-![image](https://github.com/ripper121/RoboTrickler/assets/11836272/6d1b3d82-a14a-4d59-b1f0-4ec83f4624f1)
+<img width="564" height="803" alt="image" src="https://github.com/user-attachments/assets/1020a029-fa60-4a1b-92d6-dadfe88fd2e2" />
+
 
 ## Weboberfläche
 
