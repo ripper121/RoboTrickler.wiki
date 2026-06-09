@@ -70,12 +70,29 @@ Dieses Profil nutzt `steps: 20000`. Das sind 20000 direkte STEP-Pulse; bei 200 S
 **Vorgehen:**
 
 1. Wähle im Tab `Profil` `calibrate`.
-2. Drücke `Start`.
+
+<img width="480" height="320" alt="screen0004" src="https://github.com/user-attachments/assets/db308896-3430-4eed-ab49-77892091905f" />
+
+2. Im Tab `Trickler` drücke `Start`
+
+<img width="480" height="320" alt="screen0003" src="https://github.com/user-attachments/assets/7e8f285f-1c29-48e5-a9c3-da177f38d81b" />
+
 3. Lasse den Kalibrierlauf bei frisch gefülltem Trickler am besten 3-mal laufen, damit das Rohr gleichmäßig gefüllt ist. Klicke dabei bei `Profil aus Kalibrierung erstellen?` auf `Nein`, damit noch kein neues Profil erstellt wird.
+
+<img width="480" height="320" alt="screen0006" src="https://github.com/user-attachments/assets/523f93df-8171-45a6-8560-e898ec7e2113" />
+
 4. Bestätige am Display `Profil aus Kalibrierung erstellen?` mit `Ja`.
-5. Nach dem Kalibrierlauf liest die Firmware das stabile Gewicht von der Waage.
+
+<img width="480" height="320" alt="screen0006" src="https://github.com/user-attachments/assets/117c15f5-0c80-46e9-9fcc-f55e8c3a297b" />
+
+5. Nach dem Kalibrierlauf liest die Firmware das stabile Gewicht von der Waage und erstellt ein neues Profil
+
+<img width="480" height="320" alt="screen0007" src="https://github.com/user-attachments/assets/6b20ee20-ac44-4f2b-ad1c-cdf644a76e9c" />
+
 
 Die Firmware erstellt dann automatisch ein neues Profil in `/profiles` mit dem Namen `powder_000.txt`, `powder_001.txt` usw., wählt dieses Profil aus und speichert es in `config.txt`.
+
+Es sind max. 30 Profile möglich, ist das erreicht müssen von der SD-Karte im Profil Ordner nicht mehr benötigte Profile gelöscht werden.
 
 Der automatisch erzeugte Profilaufbau basiert auf der gemessenen Pulvermenge pro 100 Umdrehungen. `unitsPerThrow` wird aus `Kalibriergewicht / 100` berechnet. Die Firmware legt fünf Feinwurf-Einträge an (`1.929`, `0.965`, `0.482`, `0.241`, `0.000` gn) und verwendet dabei einen Sicherheitsfaktor von 65 % für die berechneten STEP-Pulse.
 
