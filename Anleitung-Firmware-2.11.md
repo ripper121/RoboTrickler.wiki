@@ -89,8 +89,14 @@ Dieses Profil nutzt `steps: 20000`. Das sind 20000 direkte STEP-Pulse; bei 200 S
 
 <img width="480" height="320" alt="screen0007" src="https://github.com/user-attachments/assets/6b20ee20-ac44-4f2b-ad1c-cdf644a76e9c" />
 
+6. Jetzt kann man das neue Profil verwenden, einfach ein Zielgewicht einstellen und auf Start drücken
 
-Die Firmware erstellt dann automatisch ein neues Profil in `/profiles` mit dem Namen `powder_000.txt`, `powder_001.txt` usw., wählt dieses Profil aus und speichert es in `config.txt`.
+<img width="480" height="320" alt="screen0004" src="https://github.com/user-attachments/assets/db308896-3430-4eed-ab49-77892091905f" />
+
+
+**Infos:**
+
+Die Firmware erstellt automatisch ein neues Profil in `/profiles` mit dem Namen `powder_000.txt`, `powder_001.txt` usw., wählt dieses Profil aus und speichert es in `config.txt`.
 
 Es sind max. 30 Profile möglich, ist das erreicht müssen von der SD-Karte im Profil Ordner nicht mehr benötigte Profile gelöscht werden.
 
