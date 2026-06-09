@@ -81,7 +81,7 @@ Dieses Profil nutzt `steps: 20000`. Das sind 20000 direkte STEP-Pulse; bei 200 S
 
 <img width="480" height="320" alt="screen0006" src="https://github.com/user-attachments/assets/523f93df-8171-45a6-8560-e898ec7e2113" />
 
-4. Bestätige am Display `Profil aus Kalibrierung erstellen?` mit `Ja`.
+4. Nach dem Kalibrierlauf  Bestätige am Display `Profil aus Kalibrierung erstellen?` mit `Ja`.
 
 <img width="480" height="320" alt="screen0006" src="https://github.com/user-attachments/assets/117c15f5-0c80-46e9-9fcc-f55e8c3a297b" />
 
@@ -91,7 +91,7 @@ Dieses Profil nutzt `steps: 20000`. Das sind 20000 direkte STEP-Pulse; bei 200 S
 
 6. Jetzt kann man das neue Profil verwenden, einfach ein Zielgewicht einstellen und auf Start drücken
 
-<img width="480" height="320" alt="screen0004" src="https://github.com/user-attachments/assets/db308896-3430-4eed-ab49-77892091905f" />
+<img width="480" height="320" alt="screen0003" src="https://github.com/user-attachments/assets/7e8f285f-1c29-48e5-a9c3-da177f38d81b" />
 
 
 **Infos:**
