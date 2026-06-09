@@ -22,10 +22,8 @@ Wähle im Tab `Profil` ein passendes Pulver aus. Falls das gewünschte Pulver ni
 
 **Jede Waage muss vor dem Gebrauch warm laufen, je nach Modell bis zu 1 Stunde. Sonst kann der angezeigte Wert driften und die Waage geht nach dem Leeren der Pulverpfanne nicht sauber auf 0 zurück.**
 
-Weitere Informationen:
+** [Profil erstellen](#automatisches-profil-aus-kalibrierlauf-erstellen) **
 
-* [Automatisches Profil aus Kalibrierlauf erstellen](#automatisches-profil-aus-kalibrierlauf-erstellen)
-* [Profilgenerator](#profilgenerator)
 
 <img width="722" height="482" alt="Screen" src="https://github.com/user-attachments/assets/dddc2665-baae-4eac-bc0d-5eb91caa13f8" />
 
