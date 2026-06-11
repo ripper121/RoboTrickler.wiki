@@ -717,7 +717,26 @@ https://weighing.andprecision.com/wp-content/uploads/2017/04/FX-iFZ-i_Bedienungs
 
 ---
 
-## 2. Gewünschte Einstellungen konfigurieren
+## 2. Einheit dauerhaft auf GN (Grain) einstellen
+
+### GN als einzige Wägeeinheit aktivieren
+
+1. Taste **SAMPLE** gedrückt halten, bis das Funktionsmenü erscheint.
+2. Zum Menü **Unit** navigieren.
+3. Alle Einheiten außer **GN** deaktivieren.
+4. **GN** aktivieren.
+5. Menü mit **CAL** verlassen.
+
+### GN auswählen
+
+1. Taste **MODE** drücken, bis **GN** angezeigt wird.
+2. Waage aus- und wieder einschalten.
+
+Da nur noch **GN** aktiviert ist, startet die Waage künftig automatisch im Modus **GN (Grain)** und ein versehentliches Umschalten auf andere Einheiten ist nicht mehr möglich.
+
+---
+
+## 3. Gewünschte Einstellungen konfigurieren
 
 ### Druckeinstellungen (dout)
 
@@ -745,7 +764,7 @@ https://weighing.andprecision.com/wp-content/uploads/2017/04/FX-iFZ-i_Bedienungs
 
 ---
 
-## 3. Einstellungen speichern
+## 4. Einstellungen speichern
 
 1. Mit **CAL** das Menü verlassen.
 2. Die Einstellungen werden automatisch gespeichert.
@@ -760,6 +779,23 @@ https://weighing.andprecision.com/wp-content/uploads/2017/04/FX-iFZ-i_Bedienungs
 
 ```text
 SAMPLE → init → ALL → PRINT
+```
+
+### GN dauerhaft einstellen
+
+```text
+SAMPLE → Unit
+
+GN = ON
+g  = OFF
+oz = OFF
+ozt = OFF
+ct = OFF
+mom = OFF
+dwt = OFF
+
+CAL
+MODE → GN
 ```
 
 ### Konfiguration
@@ -780,6 +816,7 @@ bASFnc → Pnt  → 0
 
 ### Zielkonfiguration
 
+- Wägeeinheit: GN (Grain)
 - RS-232: 9600 Baud, 8N1
 - FAST-Modus
 - 20 Messungen pro Sekunde
