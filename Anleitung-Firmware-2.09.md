@@ -685,27 +685,32 @@ Einstellungen für Kern PCB 100-3, die Kern 440-21a hat leider keine Filter Eins
 
 ![KernSettings](https://github.com/ripper121/RoboTrickler/assets/11836272/0d9a26fe-68dd-4759-9979-cf476ec7c7a0)
 
-## A&D
+# A&D
 
-### RS232 Converter
+## RS232 Converter
 
-Female Adapter
+### Female Adapter
 
-Jumper: RXD Links, TXD Rechts
+Jumper:
+- RXD Links
+- TXD Rechts
 
 ![image](https://github.com/user-attachments/assets/b5c6bbb2-9b60-4f15-b5c3-37ae580ae52b)
 
-Lötpunkte Unterseite PCB (X Geschlossen, Leer Offen):
+Lötpunkte Unterseite PCB:
+- X = Geschlossen
+- Leer = Offen
 
 ![image](https://github.com/user-attachments/assets/9f027fbe-3737-4327-8e98-811adefcde9d)
 
+---
 
-# A&D FX-i / FZ-i – Werksreset und Konfiguration
+## FX-i / FZ-i – Werksreset und Konfiguration
 
 **Bedienungsanleitung (PDF):**  
 https://weighing.andprecision.com/wp-content/uploads/2017/04/FX-iFZ-i_Bedienungsanleitung_DE.pdf
 
-## 1. Werksreset durchführen
+### 1. Werksreset durchführen
 
 1. Waage ausschalten.
 2. Taste **SAMPLE** gedrückt halten und die Waage einschalten.
@@ -717,9 +722,9 @@ https://weighing.andprecision.com/wp-content/uploads/2017/04/FX-iFZ-i_Bedienungs
 
 ---
 
-## 2. Einheit dauerhaft auf GN (Grain) einstellen
+### 2. Einheit dauerhaft auf GN (Grain) einstellen
 
-### GN als einzige Wägeeinheit aktivieren
+#### GN als einzige Wägeeinheit aktivieren
 
 1. Taste **SAMPLE** gedrückt halten, bis das Funktionsmenü erscheint.
 2. Zum Menü **Unit** navigieren.
@@ -727,7 +732,7 @@ https://weighing.andprecision.com/wp-content/uploads/2017/04/FX-iFZ-i_Bedienungs
 4. **GN** aktivieren.
 5. Menü mit **CAL** verlassen.
 
-### GN auswählen
+#### GN auswählen
 
 1. Taste **MODE** drücken, bis **GN** angezeigt wird.
 2. Waage aus- und wieder einschalten.
@@ -736,35 +741,35 @@ Da nur noch **GN** aktiviert ist, startet die Waage künftig automatisch im Modu
 
 ---
 
-## 3. Gewünschte Einstellungen konfigurieren
+### 3. Gewünschte Einstellungen konfigurieren
 
-### Druckeinstellungen (dout)
+#### Druckeinstellungen (dout)
 
 | Menü | Parameter | Wert | Bedeutung |
-|--------|--------|--------|--------|
+|-------|-----------|------|-----------|
 | dout | Prt | 0 | Ausgabe nur bei PRINT-Taste bzw. Kommunikationsbefehl |
 | dout | int | 0 | Intervallmodus aus / keine automatische Intervallausgabe |
 | dout | PUSE | 0 | Keine Pause zwischen Datenausgaben |
 
-### Schnittstelle (siF)
+#### Schnittstelle (siF)
 
 | Menü | Parameter | Wert | Bedeutung |
-|--------|--------|--------|--------|
+|-------|-----------|------|-----------|
 | siF | bPS | 4 | 9600 bps |
 | siF | btPr | 2 | 8 Datenbits, keine Parität, 1 Stoppbit (8N1) |
 | siF | t-UP | 0 | Keine Übertragungsbegrenzung |
 
-### Basisfunktionen (bASFnc)
+#### Basisfunktionen (bASFnc)
 
 | Menü | Parameter | Wert | Bedeutung |
-|--------|--------|--------|--------|
+|-------|-----------|------|-----------|
 | bASFnc | Cond | 0 | FAST (schnellste Stabilitätserkennung) |
 | bASFnc | 5Pd | 2 | 20 Messungen pro Sekunde |
 | bASFnc | Pnt | 0 | Dezimaltrennzeichen Punkt (.) |
 
 ---
 
-## 4. Einstellungen speichern
+### 4. Einstellungen speichern
 
 1. Mit **CAL** das Menü verlassen.
 2. Die Einstellungen werden automatisch gespeichert.
@@ -773,24 +778,24 @@ Da nur noch **GN** aktiviert ist, startet die Waage künftig automatisch im Modu
 
 ---
 
-## Kurzanweisung
+### Kurzanweisung
 
-### Werksreset
+#### Werksreset
 
 ```text
 SAMPLE → init → ALL → PRINT
 ```
 
-### GN dauerhaft einstellen
+#### GN dauerhaft einstellen
 
 ```text
 SAMPLE → Unit
 
-GN = ON
-g  = OFF
-oz = OFF
+GN  = ON
+g   = OFF
+oz  = OFF
 ozt = OFF
-ct = OFF
+ct  = OFF
 mom = OFF
 dwt = OFF
 
@@ -798,7 +803,7 @@ CAL
 MODE → GN
 ```
 
-### Konfiguration
+#### Konfiguration
 
 ```text
 dout   → Prt  → 0
@@ -814,7 +819,7 @@ bASFnc → 5Pd  → 2
 bASFnc → Pnt  → 0
 ```
 
-### Zielkonfiguration
+#### Zielkonfiguration
 
 - Wägeeinheit: GN (Grain)
 - RS-232: 9600 Baud, 8N1
@@ -824,7 +829,6 @@ bASFnc → Pnt  → 0
 - Keine automatische Intervallausgabe
 - Keine Pause zwischen Datenausgaben
 - Keine Übertragungsbegrenzung
-
 
 ## Steinberg
 
