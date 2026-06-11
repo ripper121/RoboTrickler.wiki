@@ -576,7 +576,7 @@ https://github.com/ripper121/RoboTrickler/blob/main/Doc/Sartorius_Trickler_Param
 
 ## Kern
 
-Kern 440-21a, Kern PCB 100-3, Kern ABT-120 4NM, Kern ABT 80-4  und Kern EG-220 3NM wurden erfolgreich getestet.
+Kern 440-21a, Kern PCB 100-3, Kern ABT-120 4NM, Kern ABS 80-4  und Kern EG-220 3NM wurden erfolgreich getestet.
 
 | Befehl | Verhalten                               |
 |---------|-----------------------------------------|
@@ -590,7 +590,7 @@ Kern ABT-120 4NM -> D05
 `"protocol": "CUSTOM"`
 `"customCode": "0x44 0x30 0x35 0x0D 0x0A"`
 
-Kern ABT 80-4 -> D01:
+Kern ABS 80-4 -> D01:
 `"protocol": "CUSTOM"`
 `"customCode": "0x44 0x30 0x31 0x0D 0x0A"`
 
