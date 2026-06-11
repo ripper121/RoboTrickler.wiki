@@ -586,6 +586,14 @@ Kern 440-21a, Kern PCB 100-3, Kern ABT-120 4NM, Kern ABT 80-4  und Kern EG-220 3
 | D08     | Einmal senden, aber erst wenn stabil    |
 | D09     | D01/D06 stoppen                         |
 
+Kern ABT-120 4NM -> D05
+`"protocol": "CUSTOM"`
+`"customCode": "0x44 0x30 0x35 0x0D 0x0A"`
+
+Kern ABT 80-4 -> D01:
+`"protocol": "CUSTOM"`
+`"customCode": "0x44 0x30 0x31 0x0D 0x0A"`
+
 ### RS232 Converter
 
 Male Adapter
