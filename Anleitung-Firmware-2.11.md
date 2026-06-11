@@ -594,6 +594,24 @@ Kern ABT 80-4 -> D01:
 `"protocol": "CUSTOM"`
 `"customCode": "0x44 0x30 0x31 0x0D 0x0A"`
 
+```text
+intFACE
+ └─ iF:USEr
+     ├─ io.b:9600
+     ├─ io.P:P-no    (8 Bit, keine Parität)
+     ├─ io.S:S-S1    (1 Stopbit)
+     ├─ io.H:H-oFF   (kein Handshake)
+     └─ io.d:d-CrLF  (CR/LF empfohlen)
+
+FUnC.SEL
+ ├─ trC:on      Auto-Zero ON
+ ├─ b-1         Sehr ruhige Umgebung (0,1 mg)
+ ├─ AP-oF       Auto Print OFF
+ ├─ Ad-on       Analog-/Kapazitätsanzeige ON
+ └─ Stnd        Standard-Wägemodus
+```
+
+
 ### RS232 Converter
 
 Male Adapter
