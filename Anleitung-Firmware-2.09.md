@@ -724,20 +724,24 @@ https://weighing.andprecision.com/wp-content/uploads/2017/04/FX-iFZ-i_Bedienungs
 
 ### 2. Einheit dauerhaft auf GN (Grain) einstellen
 
-#### GN als einzige Wägeeinheit aktivieren
+Die Waage startet mit der ersten in der Unit-Liste gespeicherten Einheit. Wird ausschließlich **GN** gespeichert, startet die Waage künftig immer im Modus **GN (Grain)**.
 
-1. Taste **SAMPLE** gedrückt halten, bis das Funktionsmenü erscheint.
-2. Zum Menü **Unit** navigieren.
-3. Alle Einheiten außer **GN** deaktivieren.
-4. **GN** aktivieren.
-5. Menü mit **CAL** verlassen.
+#### GN als einzige Einheit speichern
 
-#### GN auswählen
+```text
+SAMPLE (gedrückt halten)
+→ Unit
+→ PRINT
 
-1. Taste **MODE** drücken, bis **GN** angezeigt wird.
-2. Waage aus- und wieder einschalten.
+Mit SAMPLE bis GN wechseln.
+Mit RE-ZERO GN auswählen.
+(Stabilitätssymbol erscheint.)
 
-Da nur noch **GN** aktiviert ist, startet die Waage künftig automatisch im Modus **GN (Grain)** und ein versehentliches Umschalten auf andere Einheiten ist nicht mehr möglich.
+Keine weiteren Einheiten auswählen.
+
+PRINT
+CAL
+```
 
 ---
 
@@ -751,13 +755,13 @@ Da nur noch **GN** aktiviert ist, startet die Waage künftig automatisch im Modu
 | dout | int | 0 | Intervallmodus aus / keine automatische Intervallausgabe |
 | dout | PUSE | 0 | Keine Pause zwischen Datenausgaben |
 
-#### Schnittstelle (siF)
+#### Schnittstelle (5iF)
 
 | Menü | Parameter | Wert | Bedeutung |
 |-------|-----------|------|-----------|
-| siF | bPS | 4 | 9600 bps |
-| siF | btPr | 2 | 8 Datenbits, keine Parität, 1 Stoppbit (8N1) |
-| siF | t-UP | 0 | Keine Übertragungsbegrenzung |
+| 5iF | bPS | 4 | 9600 bps |
+| 5iF | btPr | 2 | 8 Datenbits, keine Parität, 1 Stoppbit (8N1) |
+| 5iF | t-UP | 0 | Keine Übertragungsbegrenzung |
 
 #### Basisfunktionen (bASFnc)
 
@@ -786,34 +790,33 @@ Da nur noch **GN** aktiviert ist, startet die Waage künftig automatisch im Modu
 SAMPLE → init → ALL → PRINT
 ```
 
-#### GN dauerhaft einstellen
+#### GN als Starteinheit
 
 ```text
-SAMPLE → Unit
+SAMPLE (halten)
+→ Unit
+→ PRINT
 
-GN  = ON
-g   = OFF
-oz  = OFF
-ozt = OFF
-ct  = OFF
-mom = OFF
-dwt = OFF
-
-CAL
-MODE → GN
+→ GN mit RE-ZERO auswählen
+→ PRINT
+→ CAL
 ```
 
-#### Konfiguration
+#### RS232
 
 ```text
 dout   → Prt  → 0
 dout   → int  → 0
 dout   → PUSE → 0
 
-siF    → bPS  → 4
-siF    → btPr → 2
-siF    → t-UP → 0
+5iF    → bPS  → 4
+5iF    → btPr → 2
+5iF    → t-UP → 0
+```
 
+#### Messung
+
+```text
 bASFnc → Cond → 0
 bASFnc → 5Pd  → 2
 bASFnc → Pnt  → 0
