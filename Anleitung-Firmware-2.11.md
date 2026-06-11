@@ -618,47 +618,153 @@ Einstellungen für Kern PCB 100-3, die Kern 440-21a hat leider keine Filter-Eins
 
 ![KernSettings](https://github.com/ripper121/RoboTrickler/assets/11836272/0d9a26fe-68dd-4759-9979-cf476ec7c7a0)
 
-## A&D
+# A&D
 
-### RS232 Converter
+## RS232 Converter
 
-Female Adapter
+### Female Adapter
 
-Jumper: RXD links, TXD rechts
+Jumper:
+- RXD Links
+- TXD Rechts
 
 ![image](https://github.com/user-attachments/assets/b5c6bbb2-9b60-4f15-b5c3-37ae580ae52b)
 
-Lötpunkte Unterseite PCB (X geschlossen, leer offen):
+Lötpunkte Unterseite PCB:
+- X = Geschlossen
+- Leer = Offen
 
 ![image](https://github.com/user-attachments/assets/9f027fbe-3737-4327-8e98-811adefcde9d)
 
-### Einstellungen
+---
 
-https://www.aandd.jp/products/manual/balances/gxa_com_de.pdf
+## FX-i / FZ-i – Werksreset und Konfiguration
 
-* Stream-Modus
-* Baudrate 9600
-* Datenbits 8 Bits
-* Parität keine
-* Stoppbits 1 Bit
-* Code ASCII
+**Bedienungsanleitung (PDF):**  
+https://weighing.andprecision.com/wp-content/uploads/2017/04/FX-iFZ-i_Bedienungsanleitung_DE.pdf
 
-https://www.aandd.jp/products/manual/balances/gp_de.PDF
+### 1. Werksreset durchführen
 
-Kapitel 9.3:
+1. Waage ausschalten.
+2. Taste **SAMPLE** gedrückt halten und die Waage einschalten.
+3. Zum Menü **init** navigieren.
+4. **ALL** auswählen.
+5. Mit **PRINT** bestätigen.
+6. Die Initialisierung abwarten.
+7. Waage neu starten.
 
-* `dougt -> Prt -> 3`
-* `dougt -> int -> 0`
-* `dougt -> PUSE -> 0`
-* `5iF -> bPS -> 4`
-* `5iF -> btPr -> 2`
-* `5iF -> t-UP -> 0`
+---
 
-Optional:
+### 2. Einheit dauerhaft auf GN (Grain) einstellen
 
-* `bASFnc -> Cond 0`
-* `bASFnc -> 5Pd -> 1`
-* `bASFnc -> Pnt -> 0`
+Die Waage startet mit der ersten in der Unit-Liste gespeicherten Einheit. Wird ausschließlich **GN** gespeichert, startet die Waage künftig immer im Modus **GN (Grain)**.
+
+#### GN als einzige Einheit speichern
+
+```text
+SAMPLE (gedrückt halten)
+→ Unit
+→ PRINT
+
+Mit SAMPLE bis GN wechseln.
+Mit RE-ZERO GN auswählen.
+(Stabilitätssymbol erscheint.)
+
+Keine weiteren Einheiten auswählen.
+
+PRINT
+CAL
+```
+
+---
+
+### 3. Gewünschte Einstellungen konfigurieren
+
+#### Druckeinstellungen (dout)
+
+| Menü | Parameter | Wert | Bedeutung |
+|-------|-----------|------|-----------|
+| dout | Prt | 0 | Ausgabe nur bei PRINT-Taste bzw. Kommunikationsbefehl |
+| dout | int | 0 | Intervallmodus aus / keine automatische Intervallausgabe |
+| dout | PUSE | 0 | Keine Pause zwischen Datenausgaben |
+
+#### Schnittstelle (5iF)
+
+| Menü | Parameter | Wert | Bedeutung |
+|-------|-----------|------|-----------|
+| 5iF | bPS | 4 | 9600 bps |
+| 5iF | btPr | 2 | 8 Datenbits, keine Parität, 1 Stoppbit (8N1) |
+| 5iF | t-UP | 0 | Keine Übertragungsbegrenzung |
+
+#### Basisfunktionen (bASFnc)
+
+| Menü | Parameter | Wert | Bedeutung |
+|-------|-----------|------|-----------|
+| bASFnc | Cond | 0 | FAST (schnellste Stabilitätserkennung) |
+| bASFnc | 5Pd | 2 | 20 Messungen pro Sekunde |
+| bASFnc | Pnt | 0 | Dezimaltrennzeichen Punkt (.) |
+
+---
+
+### 4. Einstellungen speichern
+
+1. Mit **CAL** das Menü verlassen.
+2. Die Einstellungen werden automatisch gespeichert.
+3. Waage aus- und wieder einschalten.
+4. Funktion prüfen.
+
+---
+
+### Kurzanweisung
+
+#### Werksreset
+
+```text
+SAMPLE → init → ALL → PRINT
+```
+
+#### GN als Starteinheit
+
+```text
+SAMPLE (halten)
+→ Unit
+→ PRINT
+
+→ GN mit RE-ZERO auswählen
+→ PRINT
+→ CAL
+```
+
+#### RS232
+
+```text
+dout   → Prt  → 0
+dout   → int  → 0
+dout   → PUSE → 0
+
+5iF    → bPS  → 4
+5iF    → btPr → 2
+5iF    → t-UP → 0
+```
+
+#### Messung
+
+```text
+bASFnc → Cond → 0
+bASFnc → 5Pd  → 2
+bASFnc → Pnt  → 0
+```
+
+#### Zielkonfiguration
+
+- Wägeeinheit: GN (Grain)
+- RS-232: 9600 Baud, 8N1
+- FAST-Modus
+- 20 Messungen pro Sekunde
+- Dezimalpunkt (.)
+- Keine automatische Intervallausgabe
+- Keine Pause zwischen Datenausgaben
+- Keine Übertragungsbegrenzung
 
 ## Steinberg
 
