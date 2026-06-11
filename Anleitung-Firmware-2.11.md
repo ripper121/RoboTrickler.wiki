@@ -576,7 +576,15 @@ https://github.com/ripper121/RoboTrickler/blob/main/Doc/Sartorius_Trickler_Param
 
 ## Kern
 
-Kern 440-21a, Kern PCB 100-3, Kern ABT-120 4NM und Kern EG-220 3NM wurden erfolgreich getestet.
+Kern 440-21a, Kern PCB 100-3, Kern ABT-120 4NM, Kern ABT 80-4  und Kern EG-220 3NM wurden erfolgreich getestet.
+
+| Befehl | Verhalten                               |
+|---------|-----------------------------------------|
+| D01     | Stream aller Messwerte                  |
+| D05     | Einmal aktuelle Messung senden          |
+| D06     | Nur stabile Wägungen automatisch senden |
+| D08     | Einmal senden, aber erst wenn stabil    |
+| D09     | D01/D06 stoppen                         |
 
 ### RS232 Converter
 
