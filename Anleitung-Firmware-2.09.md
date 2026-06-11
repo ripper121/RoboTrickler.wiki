@@ -700,33 +700,94 @@ Lötpunkte Unterseite PCB (X Geschlossen, Leer Offen):
 ![image](https://github.com/user-attachments/assets/9f027fbe-3737-4327-8e98-811adefcde9d)
 
 
-### Einstellungen
+# A&D FX-i / FZ-i – Werksreset und Konfiguration
 
-https://www.aandd.jp/products/manual/balances/gxa_com_de.pdf
+**Bedienungsanleitung (PDF):**  
+https://weighing.andprecision.com/wp-content/uploads/2017/04/FX-iFZ-i_Bedienungsanleitung_DE.pdf
 
-* Stream-Modus
-* Baudrate 9600
-* Datenbits 8 Bits
-* Parität KEINE (Datenbitlänge 8 Bits)
-* Stoppbits 1 Bit
-* Code ASCII  
+## 1. Werksreset durchführen
 
-https://www.aandd.jp/products/manual/balances/gp_de.PDF
+1. Waage ausschalten.
+2. Taste **SAMPLE** gedrückt halten und die Waage einschalten.
+3. Zum Menü **init** navigieren.
+4. **ALL** auswählen.
+5. Mit **PRINT** bestätigen.
+6. Die Initialisierung abwarten.
+7. Waage neu starten.
 
-Kapitel  9.3
+---
 
-* dougt-> Prt -> 3 (Streamermodus/Intervallspeichermodus)  
-* dougt-> int -> 0 (Jede Messung)  
-* dougt-> PUSE -> 0 (Keine Pause)  
-* 5iF-> bPS ->  4 (9600 bps)
-* 5iF->btPr -> 2  (8 bits, keine)
-* 5iF->t-UP ->  0 (Keine Begrenzung)
+## 2. Gewünschte Einstellungen konfigurieren
 
-Optional:
+### Druckeinstellungen (dout)
 
-* bASFnc -> Cond 0 (FAST )
-* bASFnc -> 5Pd -> 1 (10-mal/Sekunde)    
-* bASFnc -> Pnt -> 0 (Punkt (.))
+| Menü | Parameter | Wert | Bedeutung |
+|--------|--------|--------|--------|
+| dout | Prt | 0 | Ausgabe nur bei PRINT-Taste bzw. Kommunikationsbefehl |
+| dout | int | 0 | Intervallmodus aus / keine automatische Intervallausgabe |
+| dout | PUSE | 0 | Keine Pause zwischen Datenausgaben |
+
+### Schnittstelle (siF)
+
+| Menü | Parameter | Wert | Bedeutung |
+|--------|--------|--------|--------|
+| siF | bPS | 4 | 9600 bps |
+| siF | btPr | 2 | 8 Datenbits, keine Parität, 1 Stoppbit (8N1) |
+| siF | t-UP | 0 | Keine Übertragungsbegrenzung |
+
+### Basisfunktionen (bASFnc)
+
+| Menü | Parameter | Wert | Bedeutung |
+|--------|--------|--------|--------|
+| bASFnc | Cond | 0 | FAST (schnellste Stabilitätserkennung) |
+| bASFnc | 5Pd | 2 | 20 Messungen pro Sekunde |
+| bASFnc | Pnt | 0 | Dezimaltrennzeichen Punkt (.) |
+
+---
+
+## 3. Einstellungen speichern
+
+1. Mit **CAL** das Menü verlassen.
+2. Die Einstellungen werden automatisch gespeichert.
+3. Waage aus- und wieder einschalten.
+4. Funktion prüfen.
+
+---
+
+## Kurzanweisung
+
+### Werksreset
+
+```text
+SAMPLE → init → ALL → PRINT
+```
+
+### Konfiguration
+
+```text
+dout   → Prt  → 0
+dout   → int  → 0
+dout   → PUSE → 0
+
+siF    → bPS  → 4
+siF    → btPr → 2
+siF    → t-UP → 0
+
+bASFnc → Cond → 0
+bASFnc → 5Pd  → 2
+bASFnc → Pnt  → 0
+```
+
+### Zielkonfiguration
+
+- RS-232: 9600 Baud, 8N1
+- FAST-Modus
+- 20 Messungen pro Sekunde
+- Dezimalpunkt (.)
+- Keine automatische Intervallausgabe
+- Keine Pause zwischen Datenausgaben
+- Keine Übertragungsbegrenzung
+
 
 ## Steinberg
 
