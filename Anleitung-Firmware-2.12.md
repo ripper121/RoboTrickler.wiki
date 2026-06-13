@@ -100,6 +100,43 @@ Die automatische Erstellung verwendet die 30 Namen `powder_000.txt` bis `powder_
 
 Der automatisch erzeugte Profilaufbau basiert auf der gemessenen Pulvermenge pro 100 Umdrehungen. `unitsPerThrow` wird aus `Kalibriergewicht / 100` berechnet. Die Firmware legt fünf Feinwurf-Einträge an (`1.929`, `0.965`, `0.482`, `0.241`, `0.000` gn) und verwendet dabei einen Sicherheitsfaktor von 65 % für die berechneten STEP-Pulse.
 
+## Profil-Tuning
+
+Das Profil kann direkt über die Steuerung angepasst werden.
+
+### 1. Profil auswählen
+
+Wechsle in den **Profil-Tab** und wähle das Profil aus, das angepasst werden soll.
+
+![Profil auswählen](https://github.com/user-attachments/assets/b4ba4f5b-84c8-492e-a2bc-4d74446d9ba5)
+
+### 2. Units / Throw anpassen
+
+Klicke auf das **Zahnrad-Symbol**. Nun kannst du den Wert **Units / Throw** anpassen.
+
+![Units / Throw anpassen](https://github.com/user-attachments/assets/208370be-a8fe-4f64-bb73-0af4d2eab1e8)
+
+#### Hinweise
+
+- Je niedriger der Wert, desto mehr Pulver wird pro Wurf dosiert.
+- Übertrickelt der Trickler regelmäßig, erhöhe den Wert.
+- Verringere den Wert schrittweise, bis der Trickler gerade nicht mehr übertrickelt.
+- So erreichst du einen guten Kompromiss zwischen Geschwindigkeit und Genauigkeit.
+- Für eine optimale Feinabstimmung empfiehlt es sich, das Profil anschließend manuell anzupassen.
+
+### 3. Einstellungen speichern
+
+Klicke auf **Speichern**, um die Änderungen zu übernehmen.
+
+![Einstellungen speichern](https://github.com/user-attachments/assets/7a7d0735-f0f2-4740-8e7b-fcf7f4df550e)
+
+### 4. Ergebnis testen
+
+Wechsle zurück in den **Trickle-Tab** und teste die neuen Einstellungen.
+
+![Ergebnis testen](https://github.com/user-attachments/assets/b3d187a3-37ab-4deb-ba9e-6d8f17629922)
+
+
 ## Profilgenerator
 
 Alternativ kann ein Profil mit `profileGenerator.html` erzeugt werden. Die Datei liegt auf der SD-Karte unter:
