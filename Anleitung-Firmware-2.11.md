@@ -1,6 +1,6 @@
 # Robo-Trickler Anleitung
 
-Stand: Firmware 2.11.
+Stand: Firmware 2.12.
 
 ## Erste Schritte
 
@@ -97,7 +97,7 @@ Dieses Profil nutzt `steps: 20000`. Das sind 20000 direkte STEP-Pulse; bei 200 S
 
 Die Firmware erstellt automatisch ein neues Profil in `/profiles` mit dem Namen `powder_000.txt`, `powder_001.txt` usw., wählt dieses Profil aus und speichert es in `config.txt`.
 
-Es sind max. 30 Profile möglich, ist das erreicht müssen von der SD-Karte im Profil Ordner nicht mehr benötigte Profile gelöscht werden.
+Die automatische Erstellung verwendet die 30 Namen `powder_000.txt` bis `powder_029.txt`. Sind alle diese Namen belegt, muss zuerst ein nicht mehr benötigtes Profil gelöscht oder umbenannt werden. Die Profilliste der Firmware kann insgesamt bis zu 32 gültige Profile anzeigen.
 
 Der automatisch erzeugte Profilaufbau basiert auf der gemessenen Pulvermenge pro 100 Umdrehungen. `unitsPerThrow` wird aus `Kalibriergewicht / 100` berechnet. Die Firmware legt fünf Feinwurf-Einträge an (`1.929`, `0.965`, `0.482`, `0.241`, `0.000` gn) und verwendet dabei einen Sicherheitsfaktor von 65 % für die berechneten STEP-Pulse.
 
@@ -131,6 +131,15 @@ Der Generator übernimmt `Allgemeine Messungen` als `general.measurements`. Für
 ## Pulverprofil-Editor
 
 Der Webserver enthält zusätzlich `profileEditor.html` als `Pulverprofil-Editor`. Damit können die im Editor sichtbaren Profilfelder bearbeitet, heruntergeladen und über den Webserver direkt in `/profiles` gespeichert werden. `general.trickleCounter` wird von der Firmware unterstützt, ist im aktuellen Editor aber kein eigenes Eingabefeld.
+
+## Profile am Display anpassen und löschen
+
+Im Tab `Profil` werden bei allen Profilen außer `calibrate` zwei Wartungsfunktionen angezeigt:
+
+* Mit dem orangefarbenen Einstellungs-Button kann `actuator.stepper1.unitsPerThrow` angepasst werden. Die Schrittweite wechselt zwischen `0.001`, `0.010`, `0.100`, `1.000` und `10.000`; zulässig sind Werte von `0.001` bis `99.999`.
+* Beim Speichern berechnet die Firmware die fünf Einträge in `rs232TrickleMap` neu und schreibt das Profil direkt auf die SD-Karte. Der Trickler muss dafür gestoppt sein.
+* Mit dem roten Papierkorb-Button kann das ausgewählte Profil nach einer Bestätigung gelöscht werden. Vor dem Löschen wechselt die Firmware auf `calibrate` und aktualisiert anschließend die Profilliste.
+* Das Profil `calibrate` kann über das Display weder angepasst noch gelöscht werden.
 
 ## Gramm / Grain
 
@@ -313,6 +322,8 @@ Falls die SD-Karte defekt ist oder beim Bearbeiten Fehler aufgetreten sind, kön
 1. SD-Karte mit FAT32 Formatieren
 2. Kopiere alle Dateien aus der SD-Files.zip in das Hauptverzeichnis der SD-Karte und starte den Trickler neu.
 
+Beim Start zeigt die Firmware `/system/logo.bmp` für etwa drei Sekunden an. Unterstützt werden unkomprimierte BMP-Dateien mit 4, 24 oder 32 Bit Farbtiefe, die nicht größer als das Display sind. Fehlt die Datei oder ist das Format ungeeignet, startet die Oberfläche ohne Logo weiter.
+
 SD-Karten mit mehr als 32 GB:
 
 Ist die SD-Karte zu groß, gibt es hier eine Anleitung wie man sie Trotzdem mit FAT32 formatieren kann:
@@ -355,11 +366,11 @@ Die Konfiguration liegt als `/config.txt` im Hauptverzeichnis der SD-Karte.
 * `wifi.IPSubnet`: Subnetzmaske, nötig bei statischer IP.
 * `wifi.IPDNS`: optionaler DNS-Server. Wenn leer, nutzt die Firmware `8.8.8.8`.
 * Falls DHCP verwendet werden soll, lasse `wifi.IPStatic`, `wifi.IPGateway`, `wifi.IPSubnet` und `wifi.IPDNS` leer.
-* `scale.protocol`: unterstützte Werte sind `GG`, `SBI`, `KERN`, `KERN-ABT`, `AD`, `CUSTOM` und leer für kein aktives Anfragekommando.
+* `scale.protocol`: unterstützte Werte sind `GG`, `SBI`, `KERN`, `KERN-ABT`, `KERN-ABS`, `AD`, `CUSTOM` und leer für kein aktives Anfragekommando.
 * `scale.customCode`: nur bei `CUSTOM`; Hex-Bytefolge wie `0x51 0x0D 0x0A`, mit der Messwerte von der Waage angefordert werden.
 * `scale.baud`: Baudrate der Waage, meistens `9600`.
 * `profile`: Profilname ohne `.txt`. Das Zielgewicht kommt aus `general.targetWeight` im gewählten Profil.
-* `language`: Sprache der Oberfläche. Die Firmware normalisiert Werte wie `de-DE` zu `de`. Unterstützt werden JSON-Dateien in `/lang` und `/system/lang`, z. B. `de` oder `en`; falls keine Datei geladen werden kann, nutzt die Firmware eingebaute englische Fallback-Texte.
+* `language`: Sprache der Oberfläche. Die Firmware normalisiert Werte wie `de-DE` zu `de`. Die Display-Texte werden aus `/lang/<sprache>.json` geladen und fallen auf `/lang/en.json` sowie danach auf eingebaute englische Texte zurück. Die Weboberfläche verwendet getrennte Dateien unter `/system/lang`.
 * `beeper`: `done` Beep wenn Trickle fertig, `button` Beep bei Touch betätigung, `both` beides aktiv oder `off` Beeper aus.
 * `trickleCounter`: aktiviert den dauerhaften Gesamtzaehler fuer fertige Trickles.
 * `trickleCount`: gespeicherter Stand des dauerhaften Gesamtzaehlers.
@@ -374,15 +385,15 @@ Auf der SD-Karte befindet sich `system/configGenerator.html`, welcher das Erstel
 
 ## Firmware-Update
 
-1. SD-Karte mit FAT32 Formatieren
-2. Kopiere alle Dateien aus der SD-Files.zip in das Hauptverzeichnis der SD-Karte und starte den Trickler neu.
-
 Die neueste Firmware findest du [hier](https://github.com/ripper121/RoboTrickler/releases).
 
-SD-Karten mit mehr als 32 GB:
+Es gibt drei Update-Möglichkeiten:
 
-Ist die SD-Karte zu groß, gibt es hier eine Anleitung wie man sie Trotzdem mit FAT32 formatieren kann:
-https://www.simon42.com/grosse-sd-karte-formatieren-fat32/
+1. Öffne bei aktivem WLAN in der Weboberfläche `Firmware-Update`, wähle die Firmware-Datei `.bin` und lade sie hoch. Nach erfolgreichem Schreiben startet der Trickler neu.
+2. Kopiere die Firmware-Datei als `/update.bin` in das Hauptverzeichnis der SD-Karte und starte den Trickler. Nach einem erfolgreichen Update löscht die Firmware die Datei und startet neu.
+3. Verwende für eine vollständige Neuinstallation die Anleitung unter [Flash via USB](#flash-via-usb).
+
+`fw_update.check` steuert nur die automatische Versionsprüfung bei bestehender Netzwerkverbindung. Das eigentliche Update wird nicht automatisch heruntergeladen oder installiert.
 
 # WLAN und Webserver
 
@@ -438,7 +449,7 @@ Ausnahmen sind die Web-API-Funktionen `/setTarget` und `/setProfile`: Sie speich
 
 Diese Endpunkte können im Browser oder aus einer eigenen Steuerung aufgerufen werden:
 
-* `GET /getWeight`: aktuelles Gewicht lesen.
+* `GET /getTricklerState`: aktuelles Gewicht und Laufstatus als JSON lesen, z. B. `{"weight":40.000,"running":true}`.
 * `GET /getTarget`: Zielgewicht lesen.
 * `GET /setTarget?targetWeight=WERT`: Zielgewicht setzen und im aktuellen Profil speichern. Erlaubt sind Werte größer `0` und kleiner `999`. Beispiel: `/setTarget?targetWeight=40`.
 * `GET /getProfile`: aktuelles Profil lesen.
@@ -462,9 +473,10 @@ Diese Endpunkte können im Browser oder aus einer eigenen Steuerung aufgerufen w
 Die Firmware fragt die Waage je nach `scale.protocol` so ab:
 
 * `GG`: G&G Kommando `ESC p CR LF`.
-* `AD`: A&D Kommando `Q CR LF`.
+* `AD`: A&D Kommando `SI CR LF`.
 * `KERN`: Kern Kommando `w`.
 * `KERN-ABT`: Kern ABT Kommando `D05 CR LF`.
+* `KERN-ABS`: Kern ABS Kommando `D01 CR LF`.
 * `SBI`: Sartorius Balance Interface Kommando `P CR LF`.
 * `CUSTOM`: sendet `scale.customCode` als Hex-Bytefolge, z. B. `0x51 0x0D 0x0A`.
 * leer oder unbekannt: wartet nur auf eingehende Daten.
@@ -586,13 +598,23 @@ Kern 440-21a, Kern PCB 100-3, Kern ABT-120 4NM, Kern ABS 80-4  und Kern EG-220 3
 | D08     | Einmal senden, aber erst wenn stabil    |
 | D09     | D01/D06 stoppen                         |
 
-Kern ABT-120 4NM -> D05
-`"protocol": "CUSTOM"`
-`"customCode": "0x44 0x30 0x35 0x0D 0x0A"`
+Kern ABT-120 4NM -> D05:
+
+```json
+{
+  "protocol": "KERN-ABT",
+  "baud": 9600
+}
+```
 
 Kern ABS 80-4 -> D01:
-`"protocol": "CUSTOM"`
-`"customCode": "0x44 0x30 0x31 0x0D 0x0A"`
+
+```json
+{
+  "protocol": "KERN-ABS",
+  "baud": 9600
+}
+```
 
 ```text
 intFACE
@@ -807,7 +829,7 @@ SBS-LW-200A
 * 2COM
 * 9600 brt
 
-Da Firmware 2.11 kein eigenes `STE` Protokoll auswertet, nutze für streamende Steinberg-Waagen ein leeres `scale.protocol` oder `CUSTOM`, falls deine Waage ein Anfragekommando benötigt.
+Da Firmware 2.12 kein eigenes `STE` Protokoll auswertet, nutze für streamende Steinberg-Waagen ein leeres `scale.protocol` oder `CUSTOM`, falls deine Waage ein Anfragekommando benötigt.
 
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/ad7d7a08-e925-4a65-bd4b-26a1941fcecf)
 
