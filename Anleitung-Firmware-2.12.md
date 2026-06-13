@@ -136,6 +136,22 @@ Wechsle zurück in den **Trickle-Tab** und teste die neuen Einstellungen.
 
 ![Ergebnis testen](https://github.com/user-attachments/assets/b3d187a3-37ab-4deb-ba9e-6d8f17629922)
 
+## Profil löschen
+
+### 1. Profil auswählen
+
+Wechsle in den **Profil-Tab** und wähle das Profil aus, das gelöscht werden soll.
+
+![Profil auswählen](https://github.com/user-attachments/assets/c185afa4-03b1-41d3-b1b1-f0c7c5ff0df2)
+
+### 2. Profil löschen
+
+Klicke auf das **Löschen-Symbol**, um das ausgewählte Profil zu entfernen.
+
+> **Hinweis:** Das Löschen eines Profils kann nicht rückgängig gemacht werden.
+
+![Profil löschen](https://github.com/user-attachments/assets/305e6653-df4b-47c8-8035-8d8d7b95fbcd)
+
 
 ## Profilgenerator
 
