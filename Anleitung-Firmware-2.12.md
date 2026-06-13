@@ -1,6 +1,6 @@
 # Robo-Trickler Anleitung
 
-Stand: Firmware 2.12.
+Stand: Firmware 2.12
 
 ## Erste Schritte
 
@@ -69,27 +69,27 @@ Dieses Profil nutzt `steps: 20000`. Das sind 20000 direkte STEP-Pulse; bei 200 S
 
 1. Wähle im Tab `Profil` `calibrate`.
 
-<img width="480" height="320" alt="screen0004" src="https://github.com/user-attachments/assets/db308896-3430-4eed-ab49-77892091905f" />
+<img width="480" height="320" alt="Calibrate" src="https://github.com/user-attachments/assets/36eb5c5b-7721-48a3-9a37-762c74fe1e67" />
 
-2. Im Tab `Trickler` drücke `Start`
+2. Im Tab `Trickler` drücke `Start`, achte darauf das die Waage auf 0.00 steht.
 
-<img width="480" height="320" alt="screen0003" src="https://github.com/user-attachments/assets/7e8f285f-1c29-48e5-a9c3-da177f38d81b" />
+<img width="480" height="320" alt="Trickle_Main" src="https://github.com/user-attachments/assets/c445d0f0-6b74-408d-820d-f0e4e8454064" />
 
 3. Lasse den Kalibrierlauf bei frisch gefülltem Trickler am besten 3-mal laufen, damit das Rohr gleichmäßig gefüllt ist. Klicke dabei bei `Profil aus Kalibrierung erstellen?` auf `Nein`, damit noch kein neues Profil erstellt wird.
 
-<img width="480" height="320" alt="screen0006" src="https://github.com/user-attachments/assets/523f93df-8171-45a6-8560-e898ec7e2113" />
+<img width="480" height="320" alt="Calibration_Run" src="https://github.com/user-attachments/assets/a46efe2d-41fb-4140-8a00-f821d6fe14d7" />
 
 4. Nach dem Kalibrierlauf  Bestätige am Display `Profil aus Kalibrierung erstellen?` mit `Ja`.
 
-<img width="480" height="320" alt="screen0006" src="https://github.com/user-attachments/assets/117c15f5-0c80-46e9-9fcc-f55e8c3a297b" />
+<img width="480" height="320" alt="Calibration_Run" src="https://github.com/user-attachments/assets/ce8b4c01-0785-48e5-bdb4-79179fb826fc" />
 
 5. Nach dem Kalibrierlauf liest die Firmware das stabile Gewicht von der Waage und erstellt ein neues Profil
 
-<img width="480" height="320" alt="screen0007" src="https://github.com/user-attachments/assets/6b20ee20-ac44-4f2b-ad1c-cdf644a76e9c" />
+<img width="480" height="320" alt="Calibration_Save" src="https://github.com/user-attachments/assets/80de2c87-3bf6-448a-a28c-2e319a4ac9ed" />
 
 6. Jetzt kann man das neue Profil verwenden, einfach ein Zielgewicht einstellen und auf Start drücken
 
-<img width="480" height="320" alt="screen0003" src="https://github.com/user-attachments/assets/7e8f285f-1c29-48e5-a9c3-da177f38d81b" />
+<img width="480" height="320" alt="Trickle_Main" src="https://github.com/user-attachments/assets/34cb2d95-5e9f-447c-9ac6-939140b4d0b9" />
 
 
 **Infos:**
