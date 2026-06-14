@@ -1,6 +1,6 @@
 # Robo-Trickler Anleitung
 
-Stand: Firmware 2.12
+Stand: Firmware 2.13
 
 ## Erste Schritte
 
