@@ -17,7 +17,6 @@ Stand: Firmware 2.13
   - [Automatisches Profil aus Kalibrierlauf erstellen](#automatisches-profil-aus-kalibrierlauf-erstellen)
   - [Profil-Tuning](#profil-tuning)
   - [Profil löschen](#profil-löschen)
-  - [Profilgenerator](#profilgenerator)
   - [Pulverprofil-Editor](#pulverprofil-editor)
   - [Profile am Display anpassen und löschen](#profile-am-display-anpassen-und-löschen)
   - [Gramm / Grain](#gramm--grain)
@@ -230,9 +229,9 @@ Dieses Profil nutzt `steps: 20000`. Das sind 20000 direkte STEP-Pulse; bei 200 S
 
 Die Firmware erstellt automatisch ein neues Profil in `/profiles` mit dem Namen `powder_000.txt`, `powder_001.txt` usw., wählt dieses Profil aus und speichert es in `config.txt`.
 
-Die automatische Erstellung verwendet die 30 Namen `powder_000.txt` bis `powder_029.txt`. Sind alle diese Namen belegt, muss zuerst ein nicht mehr benötigtes Profil gelöscht werden. Die Profilliste der Firmware kann insgesamt bis zu 32 gültige Profile anzeigen.
+Die automatische Erstellung verwendet die Namen `powder_000.txt` bis `powder_999.txt`. Sind alle diese Namen belegt, muss zuerst ein nicht mehr benötigtes Profil gelöscht werden. Die Profilliste der Firmware kann insgesamt bis zu 32 gültige Profile anzeigen.
 
-Der automatisch erzeugte Profilaufbau basiert auf der gemessenen Pulvermenge pro 100 Umdrehungen. `unitsPerThrow` wird aus `Kalibriergewicht / 100` berechnet. Die Firmware legt fünf Feinwurf-Einträge an (`1.929`, `0.965`, `0.482`, `0.241`, `0.000` gn) und verwendet dabei einen Sicherheitsfaktor von 65 % für die berechneten STEP-Pulse.
+Der automatisch erzeugte Profilaufbau basiert auf der gemessenen Pulvermenge pro 100 Umdrehungen. `unitsPerThrow` wird aus `Kalibriergewicht / 100` berechnet. Die Firmware legt acht Feinwurf-Einträge an (`1.929`, `0.965`, `0.482`, `0.241`, `0.121`, `0.060`, `0.030`, `0.000` gn mit `2`, `2`, `5`, `5`, `10`, `10`, `15`, `20` Messungen) und verwendet dabei einen Sicherheitsfaktor von 65 % für die berechneten STEP-Pulse. Jeder Eintrag erhält mindestens `5` STEP-Pulse.
 
 ## Profil-Tuning
 
@@ -256,7 +255,7 @@ Klicke auf das **Zahnrad-Symbol**. Nun kannst du den Wert **Units / Throw** anpa
 - Übertrickelt der Trickler regelmäßig, erhöhe den Wert.
 - Verringere den Wert schrittweise, bis der Trickler gerade nicht mehr übertrickelt.
 - So erreichst du einen guten Kompromiss zwischen Geschwindigkeit und Genauigkeit.
-- Für eine optimale Feinabstimmung empfiehlt es sich, das Profil anschließend manuell anzupassen.
+- Für eine optimale Feinabstimmung empfiehlt es sich, das Profil anschließend manuell anzupassen (siehe [Aufbau eines Profils](#aufbau-eines-profils); bearbeiten lässt es sich über den [Pulverprofil-Editor](#pulverprofil-editor) oder den [Dateibrowser](#dateibrowser)).
 
 ### 3. Einstellungen speichern
 
@@ -299,45 +298,20 @@ Klicke auf das **Löschen-Symbol**, um das ausgewählte Profil zu entfernen.
 ![Profil löschen](https://github.com/user-attachments/assets/305e6653-df4b-47c8-8035-8d8d7b95fbcd)
 
 
-## Profilgenerator
-
-Alternativ kann ein Profil mit `profileGenerator.html` erzeugt werden. Die Datei liegt auf der SD-Karte unter:
-
-```text
-/system/profileGenerator.html
-```
-
-Wenn WLAN aktiv ist, ist der Generator auch im Webbrowser erreichbar.
-
-Video Anleitung:
-
-[![youtube video](https://img.youtube.com/vi/Y3HOAB9iIfA/0.jpg)](https://www.youtube.com/watch?v=Y3HOAB9iIfA)
-
-1. Öffne den `Pulverprofil-Generator`.
-2. Trage bei `Gewicht des Kalibrierlaufs:` die Pulvermenge des Kalibrierlaufs ein.
-3. Wähle unter `Einheit` `Gramm:` oder `Grain:`.
-4. Stelle bei Bedarf `Gewichtsabstand:`, `Stepper-Drehzahl rpm:`, `Allgemeine Messungen (mit PLC 100-BC 5 nutzen):`, `Bulk actuator:`, `Berechnungstoleranz in %:`, `Alarmgrenze:`, `Toleranz:` und `Nur bei 0.000 starten:` ein.
-5. Trage bei `Profilname:` einen Profilnamen ein, z.B. `n140`.
-6. Klicke auf `Download` oder, wenn du über den Webserver arbeitest, auf `Speichern`.
-7. Speichere das Profil als `.txt` in `/profiles`.
-8. Starte den Trickler neu, damit die neue Profilliste geladen wird.
-
-Der Generator übernimmt `Allgemeine Messungen` als `general.measurements`. Für die fünf Feinwurf-Einträge verwendet er mindestens diesen Wert und sonst die Stufen `2`, `2`, `5`, `10` und `15` Messungen. `general.actuator` bestimmt den Stepper für den automatischen ersten Grobwurf. Die Feinwurf-Einträge in `rs232TrickleMap` nutzen weiterhin `stepper1`.
-
-<img width="447" height="1201" alt="image" src="https://github.com/user-attachments/assets/cd842237-bff4-4a58-b9f4-565258d935ef" />
-
 ## Pulverprofil-Editor
 
-Der Webserver enthält zusätzlich `profileEditor.html` als `Pulverprofil-Editor`. Damit können die im Editor sichtbaren Profilfelder bearbeitet, heruntergeladen und über den Webserver direkt in `/profiles` gespeichert werden. `general.trickleCounter` wird von der Firmware unterstützt, ist im aktuellen Editor aber kein eigenes Eingabefeld.
+Der Webserver enthält `profileEditor.html` als `Pulverprofil-Editor`. Damit können alle von der Firmware unterstützten Profilfelder (`general`, `actuator.stepper1`/`stepper2` und die `rs232TrickleMap`-Schritte sowie die Kalibrier-Profilform) bearbeitet, heruntergeladen und über den Webserver direkt in `/profiles` gespeichert werden. Auch `general.startAtZero` und `general.trickleCounter` sind eigene Eingabefelder.
 
-> 📸 **Screenshot – Webserver:** Der Pulverprofil-Editor (`profileEditor.html`) mit einem geladenen Profil, sichtbaren `general`-Feldern, der `rs232TrickleMap`-Tabelle und den Buttons zum Herunterladen/Speichern.
+Wenn du über den Webserver arbeitest, listet das Auswahlfeld `Profil laden:` alle vorhandenen Profile aus `/profiles` auf. Beim Auswählen wird das Profil vom Gerät geladen und in den Editor übernommen; mit `Speichern` wird es unter dem `Profilname` wieder in `/profiles` zurückgeschrieben. Profile lassen sich weiterhin per Drag&Drop oder Einfügen in das Textfeld laden. Starte den Trickler nach dem Speichern neu, damit die neue Profilliste geladen wird.
+
+> 📸 **Screenshot – Webserver:** Der Pulverprofil-Editor (`profileEditor.html`) mit dem Auswahlfeld `Profil laden:`, einem geladenen Profil, sichtbaren `general`-Feldern, der `rs232TrickleMap`-Tabelle und den Buttons zum Herunterladen/Speichern.
 
 ## Profile am Display anpassen und löschen
 
 Im Tab `Profil` werden bei allen Profilen außer `calibrate` zwei Wartungsfunktionen angezeigt:
 
 * Mit dem orangefarbenen Einstellungs-Button kann `actuator.stepper1.unitsPerThrow` angepasst werden. Die Schrittweite wechselt zwischen `0.001`, `0.010`, `0.100`, `1.000` und `10.000`; zulässig sind Werte von `0.001` bis `99.999`.
-* Beim Speichern berechnet die Firmware die fünf Einträge in `rs232TrickleMap` neu und schreibt das Profil direkt auf die SD-Karte. Der Trickler muss dafür gestoppt sein.
+* Beim Speichern berechnet die Firmware die acht Einträge in `rs232TrickleMap` neu und schreibt das Profil direkt auf die SD-Karte. Der Trickler muss dafür gestoppt sein.
 * Mit dem roten Papierkorb-Button kann das ausgewählte Profil nach einer Bestätigung gelöscht werden. Vor dem Löschen wechselt die Firmware auf `calibrate` und aktualisiert anschließend die Profilliste.
 * Das Profil `calibrate` kann über das Display weder angepasst noch gelöscht werden.
 
@@ -463,7 +437,22 @@ Hinweise:
 
 ## Mehrere Trickler
 
-Für mehrere Trickler wird `actuator` verwendet:
+Die Firmware kann zwei Trickler (Stepper) unabhängig ansteuern. Das ist nützlich, um z.B. einen schnellen Grob-Trickler für die große Menge weit vom Zielgewicht und einen feinen Trickler für die letzten Körner zu kombinieren.
+
+**Hardware:**
+
+* `stepper1` wird über den **X-Motoranschluss** des Treiberboards angesteuert.
+* `stepper2` wird über den **Y-Motoranschluss** des Treiberboards angesteuert.
+
+Beide Treiber teilen sich die gemeinsame Enable-Leitung; es ist immer nur ein Stepper gleichzeitig in Bewegung.
+
+**So werden die beiden Trickler verteilt:**
+
+1. **Beide Stepper aktivieren.** Setze im `actuator`-Block bei beiden, die du nutzen willst, `enabled: true` und trage jeweils `unitsPerThrow` (Pulvermenge pro Umdrehung) und `unitsPerThrowSpeed` (Geschwindigkeit) passend zum jeweiligen Trickler ein.
+2. **Grobwurf-Stepper wählen.** `general.actuator` bestimmt, welcher Stepper den automatischen ersten Grobwurf ausführt (z.B. `stepper2` als großer/schneller Trickler). Dieser Stepper muss `enabled: true` sein und ein gültiges `unitsPerThrow` größer `0` haben, sonst wird der Grobwurf übersprungen.
+3. **Feinwurf pro Tabelleneintrag zuweisen.** Jeder Eintrag in `rs232TrickleMap` hat ein eigenes `actuator`-Feld (`stepper1` oder `stepper2`). So kannst du je nach Abstand zum Zielgewicht (`diffWeight`) einen anderen Trickler verwenden – typischerweise der große Trickler für die größeren `diffWeight`-Bereiche und der feine Trickler für die letzten Einträge nahe `0`.
+
+Damit übernimmt im folgenden Beispiel `stepper2` den Grobwurf und den ersten Feinwurf-Bereich (großer/schneller Trickler), während `stepper1` ab `diffWeight 0.250` die feine Annäherung an das Zielgewicht erledigt:
 
 ```json
 {
@@ -578,7 +567,7 @@ Die Konfiguration liegt als `/config.txt` im Hauptverzeichnis der SD-Karte.
 
 Wenn `config.txt` fehlt oder nicht gelesen werden kann, erzeugt die Firmware eine Standard-Konfiguration, zeigt eine Fehlermeldung an und startet neu.
 
-Auf der SD-Karte befindet sich `system/configGenerator.html`, welcher das Erstellen der wichtigsten Konfigurationsfelder und `fw_update.check` erleichtert. Der Generator wird auch über den Webserver bereitgestellt. `trickleCounter` und `trickleCount` werden von der Firmware unterstützt, werden vom aktuellen Konfigurationsgenerator aber nicht erzeugt.
+Auf der SD-Karte befindet sich `system/settings.html` (Menüpunkt `Einstellungen`), womit sich alle Konfigurationsfelder inklusive `trickleCounter`, `trickleCount` und `fw_update.check` erstellen lassen. Die Seite wird auch über den Webserver bereitgestellt.
 
 <img width="372" height="1220" alt="image" src="https://github.com/user-attachments/assets/bfb98107-4ebd-4d78-a6bd-ee829973a59f" />
 
@@ -592,7 +581,7 @@ Die neueste Firmware findest du [hier](https://github.com/ripper121/RoboTrickler
 Es gibt drei Update-Möglichkeiten:
 
 1. Öffne bei aktivem WLAN in der Weboberfläche `Firmware-Update`, wähle die Firmware-Datei `.bin` und lade sie hoch. Nach erfolgreichem Schreiben startet der Trickler neu. Auf dieser Seite kann zusätzlich ein LittleFS-Image (`littlefs.bin`) hochgeladen werden, um das interne Dateisystem zu aktualisieren.
-2. Kopiere die Firmware-Datei als `/update.bin` in das Hauptverzeichnis der SD-Karte und starte den Trickler. Nach einem erfolgreichen Update löscht die Firmware die Datei und startet neu.
+2. Kopiere die Firmware-Datei als `/firmware.bin` in das Hauptverzeichnis der SD-Karte und starte den Trickler. Zusätzlich kann ein LittleFS-Image als `/littleFS.bin` ins Hauptverzeichnis gelegt werden, um das interne Dateisystem zu aktualisieren. Die Firmware prüft beim Start auf diese Dateien, spielt sie ein, löscht die jeweilige Datei nach einem erfolgreichen Update und startet neu.
 3. Verwende für eine vollständige Neuinstallation die Anleitung unter [Flash via USB](#flash-via-usb).
 
 `fw_update.check` steuert nur die automatische Versionsprüfung bei bestehender Netzwerkverbindung. Wird eine neuere Firmware gefunden, zeigt der Trickler einen Hinweis mit der neuen Versionsnummer und der Download-Adresse an. Das eigentliche Update wird nicht automatisch heruntergeladen oder installiert.
@@ -672,11 +661,13 @@ Die Startseite lädt `/system/index.html` von der SD-Karte. Von dort erreichst d
 
 * Trickler
 * Dateibrowser
-* Pulverprofil-Generator
 * Pulverprofil-Editor
-* Konfigurationsgenerator
+* Einstellungen
+* WLAN verbinden (öffnet die [Access-Point-Einrichtung](#access-point-einrichtung) unter `/system/ap`)
 * Firmware-Update
 * Neustart
+
+Darunter führen zwei Links zu den [Firmware-Versionen](https://github.com/ripper121/RoboTrickler/releases/latest) und zum Handbuch im GitHub-Wiki.
 
 Die Weboberfläche ist mehrsprachig. Die Texte werden aus `/system/lang/<sprache>.json` geladen und folgen der in `config.txt` eingestellten `language` (mit Rückfall auf Englisch).
 
