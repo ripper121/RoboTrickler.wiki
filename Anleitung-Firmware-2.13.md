@@ -1209,6 +1209,15 @@ Kann verschraubt werden, ich verklebe es aber einfach mit Sekundenkleber.
 ![IMG_20260322_120442](https://github.com/user-attachments/assets/e71a2e28-6594-45c5-934f-b6418307989c)
 ![IMG_20260322_120419](https://github.com/user-attachments/assets/0d701aa7-aaa2-47bb-86e0-ff581bd2e924)
 
+## Display Anschluss
+
+Verbinde die EXP Stecker vom Display mit dem Mainboard
+
+![IMG_20260322_130411](https://github.com/user-attachments/assets/5cff6709-fcc6-4846-a4ca-7c0ea31d1a87)
+
+![IMG_20260322_130412](https://github.com/user-attachments/assets/ba0ae71b-f9cd-474f-b466-5414a7b82b65)
+
+
 ## Alurohr Passung
 
 Falls das Alurohr nicht in die Lager passt, musst du es etwas nachbearbeiten.
