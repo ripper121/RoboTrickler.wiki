@@ -73,9 +73,9 @@ Dieser Abschnitt gilt für eine fertig aufgebaute Steuerung mit installierter Fi
 
 Erstelle zuerst ein neues Profil für dein Pulver. Folge dazu der Anleitung unter [Automatisches Profil aus Kalibrierlauf erstellen](#automatisches-profil-aus-kalibrierlauf-erstellen).
 
-[![Video zur Profilerstellung ansehen](https://img.youtube.com/vi/G3YXN6MKb8g/hqdefault.jpg)](https://www.youtube.com/watch?v=G3YXN6MKb8g)
+**Video-Anleitung**
 
-[Video auf YouTube ansehen](https://www.youtube.com/watch?v=G3YXN6MKb8g)
+[![Video zur Profilerstellung ansehen](https://img.youtube.com/vi/G3YXN6MKb8g/hqdefault.jpg)](https://www.youtube.com/watch?v=G3YXN6MKb8g)
 
 Öffne anschließend den Tab `Profil` und wähle mit den Pfeilen dein neu erstelltes Pulverprofil.
 
