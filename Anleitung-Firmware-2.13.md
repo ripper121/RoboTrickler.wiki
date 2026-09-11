@@ -71,6 +71,10 @@ Der Robo-Trickler startet mit dem zuletzt gewählten Profil. Auf der vollständi
 
 Wähle im Tab `Profil` ein passendes Pulver aus. Falls das gewünschte Pulver nicht vorhanden ist, kann zum Testen das `avg` Pulverprofil genommen werden. `avg` ist ein Durchschnittsprofil und funktioniert mit vielen Pulvern, ist aber nicht optimal. Für gutes und schnelles Trickeln sollte jedes Pulver ein eigenes Profil bekommen.
 
+**Video-Anleitung**
+
+[![Video zur Profilerstellung ansehen](https://img.youtube.com/vi/G3YXN6MKb8g/hqdefault.jpg)](https://www.youtube.com/watch?v=G3YXN6MKb8g)
+
 Stelle anschließend im Tab `Trickler` das Zielgewicht ein und drücke `Start`. Starte erst, wenn die Waage mit leerer Pulverpfanne auf `0.000` steht. Nach dem ersten Wurf läuft der Trickler automatisch weiter: Sobald du die gefüllte Pfanne abnimmst und die Waage wieder auf `0.000` zurückgeht, dosiert er die nächste Ladung – ein erneutes Drücken von `Start` ist nicht nötig. Zum Beenden drücke `Stop`. Eine Übersicht aller Bedienelemente findest du unter [Bedienung am Display](#bedienung-am-display).
 
 Optional kannst du den Trickler auch über WLAN und den Webbrowser bedienen. Trage dazu deine WLAN-Daten ein oder nutze die [Access-Point-Einrichtung](#access-point-einrichtung) am Display.
@@ -187,6 +191,10 @@ dazu gehört die Datei:
 Die Profilliste im Display und über die Web-API enthält nur gültige Profile. Es werden bis zu 32 gültige `.txt`-Profile angezeigt; Dateien mit `.cor.txt` im Namen werden ignoriert. Ungültige Profile werden beim Scannen ignoriert und im Display gemeldet. Wenn das aktuell ausgewählte Profil beim Start oder beim Starten des Trickelns nicht geladen werden kann, benennt die Firmware die Datei nach `.cor.txt` um, stellt auf `calibrate` um und startet neu.
 
 ## Automatisches Profil aus Kalibrierlauf erstellen
+
+**Video-Anleitung**
+
+[![Video zur Profilerstellung ansehen](https://img.youtube.com/vi/G3YXN6MKb8g/hqdefault.jpg)](https://www.youtube.com/watch?v=G3YXN6MKb8g)
 
 Das `calibrate` Profil liegt als `/profiles/calibrate.txt` auf der SD-Karte.
 
