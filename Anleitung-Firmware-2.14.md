@@ -719,13 +719,11 @@ Die Zielgewicht-Speicherung gilt für normale Profile; `calibrate` besitzt kein 
 
 ### Bevorzugte Variante: Update über die SD-Karte
 
-1. Drücke `Stop` und sichere deine `config.txt`, den Ordner `/profiles` sowie weitere selbst geänderte Dateien von der SD-Karte.
-2. Öffne den [neuesten RoboTrickler-Release](https://github.com/ripper121/RoboTrickler/releases/latest) und lade `SD-Files.zip` herunter.
-3. Formatiere die SD-Karte mit FAT32. Dabei werden alle vorhandenen Dateien auf der Karte gelöscht.
-4. Entpacke `SD-Files.zip` auf deinem Computer in einen neuen Ordner.
-5. Kopiere den gesamten **Inhalt** des entpackten Archivs in das Hauptverzeichnis der SD-Karte. `firmware.bin`, `littlefs.bin`, `config.txt` und die Ordner `profiles` und `system` müssen direkt im Hauptverzeichnis liegen. Lege keinen zusätzlichen übergeordneten Ordner auf der SD-Karte an.
-6. Übernimm bei Bedarf deine gesicherte Konfiguration und deine eigenen Profile. Prüfe sie vorher auf das aktuelle Format, da alte Dateiformate nicht automatisch migriert werden.
-7. Setze die SD-Karte in den ausgeschalteten Trickler ein und schalte ihn ein. Die Firmware installiert zuerst `firmware.bin` und nach dem Neustart `littlefs.bin`. Lasse die Stromversorgung angeschlossen, bis beide Updates abgeschlossen sind und die normale Oberfläche wieder erscheint.
+1. Öffne den [neuesten RoboTrickler-Release](https://github.com/ripper121/RoboTrickler/releases/latest) und lade `SD-Files.zip` herunter.
+2. Formatiere die SD-Karte mit FAT32. Dabei werden alle vorhandenen Dateien auf der Karte gelöscht.
+3. Entpacke `SD-Files.zip` auf deinem Computer in einen neuen Ordner.
+4. Kopiere den gesamten **Inhalt** des entpackten Archivs in das Hauptverzeichnis der SD-Karte. `firmware.bin`, `littlefs.bin`, `config.txt` und die Ordner `profiles` und `system` müssen direkt im Hauptverzeichnis liegen. Lege keinen zusätzlichen übergeordneten Ordner auf der SD-Karte an.
+5. Setze die SD-Karte in den ausgeschalteten Trickler ein und schalte ihn ein. Die Firmware installiert zuerst `firmware.bin` und nach dem Neustart `littlefs.bin`. Lasse die Stromversorgung angeschlossen, bis beide Updates abgeschlossen sind und die normale Oberfläche wieder erscheint.
 
 Der Fortschritt wird während des frühen Startvorgangs auf Englisch angezeigt, da die Konfiguration zu diesem Zeitpunkt noch nicht geladen ist. Nach jedem erfolgreichen Teil-Update löscht die Firmware die zugehörige Datei und startet neu. Deshalb kann der vollständige Vorgang mehrere Neustarts umfassen.
 
