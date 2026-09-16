@@ -52,7 +52,8 @@ Dieses Handbuch beginnt mit einer kurzen Anleitung für die erste Inbetriebnahme
   - [RS232 Konverter](#rs232-konverter)
   - [Motor Treiber Anschluss](#motor-treiber-anschluss)
   - [Motor Treiber Einstellungen](#motor-treiber-einstellungen)
-  - [Gehäuse Aufbau](#gehäuse-aufbau)
+  - [Trickler-Schrittmotor anschließen](#trickler-schrittmotor-anschließen)
+  - [Gehäuse-Aufbau](#gehäuse-aufbau)
   - [Alurohr Passung](#alurohr-passung)
 
 # Erste Schritte
@@ -76,6 +77,8 @@ Erstelle zuerst ein neues Profil für dein Pulver. Folge dazu der Anleitung unte
 **Video-Anleitung**
 
 [![Video zur Profilerstellung ansehen](https://img.youtube.com/vi/G3YXN6MKb8g/hqdefault.jpg)](https://www.youtube.com/watch?v=G3YXN6MKb8g)
+
+YouTube-Link: https://www.youtube.com/watch?v=G3YXN6MKb8g
 
 Öffne anschließend den Tab `Profil` und wähle mit den Pfeilen dein neu erstelltes Pulverprofil.
 
@@ -216,6 +219,8 @@ Ungültige Profile werden beim Scannen ignoriert und im Display gemeldet. Wenn d
 **Video-Anleitung**
 
 [![Video zur Profilerstellung ansehen](https://img.youtube.com/vi/G3YXN6MKb8g/hqdefault.jpg)](https://www.youtube.com/watch?v=G3YXN6MKb8g)
+
+YouTube-Link: https://www.youtube.com/watch?v=G3YXN6MKb8g
 
 **Vorgehen:**
 
@@ -719,11 +724,13 @@ Die Zielgewicht-Speicherung gilt für normale Profile; `calibrate` besitzt kein 
 
 ### Bevorzugte Variante: Update über die SD-Karte
 
-1. Öffne den [neuesten RoboTrickler-Release](https://github.com/ripper121/RoboTrickler/releases/latest) und lade `SD-Files.zip` herunter.
-2. Formatiere die SD-Karte mit FAT32. Dabei werden alle vorhandenen Dateien auf der Karte gelöscht.
-3. Entpacke `SD-Files.zip` auf deinem Computer in einen neuen Ordner.
-4. Kopiere den gesamten **Inhalt** des entpackten Archivs in das Hauptverzeichnis der SD-Karte. `firmware.bin`, `littlefs.bin`, `config.txt` und die Ordner `profiles` und `system` müssen direkt im Hauptverzeichnis liegen. Lege keinen zusätzlichen übergeordneten Ordner auf der SD-Karte an.
-5. Setze die SD-Karte in den ausgeschalteten Trickler ein und schalte ihn ein. Die Firmware installiert zuerst `firmware.bin` und nach dem Neustart `littlefs.bin`. Lasse die Stromversorgung angeschlossen, bis beide Updates abgeschlossen sind und die normale Oberfläche wieder erscheint.
+1. Drücke `Stop` und sichere deine `config.txt`, den Ordner `/profiles` sowie weitere selbst geänderte Dateien von der SD-Karte.
+2. Öffne den [neuesten RoboTrickler-Release](https://github.com/ripper121/RoboTrickler/releases/latest) und lade `SD-Files.zip` herunter.
+3. Formatiere die SD-Karte mit FAT32. Dabei werden alle vorhandenen Dateien auf der Karte gelöscht.
+4. Entpacke `SD-Files.zip` auf deinem Computer in einen neuen Ordner.
+5. Kopiere den gesamten **Inhalt** des entpackten Archivs in das Hauptverzeichnis der SD-Karte. `firmware.bin`, `littlefs.bin`, `config.txt` und die Ordner `profiles` und `system` müssen direkt im Hauptverzeichnis liegen. Lege keinen zusätzlichen übergeordneten Ordner auf der SD-Karte an.
+6. Übernimm bei Bedarf deine gesicherte Konfiguration und deine eigenen Profile. Prüfe sie vorher auf das aktuelle Format, da alte Dateiformate nicht automatisch migriert werden.
+7. Setze die SD-Karte in den ausgeschalteten Trickler ein und schalte ihn ein. Die Firmware installiert zuerst `firmware.bin` und nach dem Neustart `littlefs.bin`. Lasse die Stromversorgung angeschlossen, bis beide Updates abgeschlossen sind und die normale Oberfläche wieder erscheint.
 
 Der Fortschritt wird während des frühen Startvorgangs auf Englisch angezeigt, da die Konfiguration zu diesem Zeitpunkt noch nicht geladen ist. Nach jedem erfolgreichen Teil-Update löscht die Firmware die zugehörige Datei und startet neu. Deshalb kann der vollständige Vorgang mehrere Neustarts umfassen.
 
@@ -907,7 +914,7 @@ Falls nach einer Änderung weiterhin die alte Weboberfläche erscheint, prüfe, 
 
 Diese Endpunkte können im Browser oder aus einer eigenen Steuerung aufgerufen werden:
 
-* `GET /getTricklerState`: aktuelles Gewicht und Laufstatus als JSON lesen, z. B. `{"weight":40.000,"running":true}`. Ohne gültigen Messwert ist `weight` gleich `null`. `running` beschreibt den aktiven Betrieb einschließlich Wartephasen, nicht die momentane Motorbewegung.
+* `GET /getTricklerState`: aktuelles Gewicht und Laufstatus als JSON lesen, z. B. `{"weight":40.000,"running":true,"trickle":1}`. Ohne gültigen Messwert ist `weight` gleich `null`. `running` beschreibt den aktiven Betrieb einschließlich Wartephasen, nicht die momentane Motorbewegung. `trickle` ist `0` im Stillstand, `1` beim Dosieren oder Warten und `2`, wenn das Ziel erreicht ist und auf das Entfernen der Ladung gewartet wird.
 * `GET /getTarget`: Zielgewicht lesen.
 * `GET /setTarget?targetWeight=WERT`: Zielgewicht setzen und im aktuellen Profil speichern. Erlaubt sind Werte größer `0` bis maximal `500.000`. Während eines laufenden Trickelvorgangs antwortet die Firmware mit `409`. Beispiel: `/setTarget?targetWeight=40`.
 * `GET /getProfile`: aktuelles Profil lesen.
@@ -998,6 +1005,8 @@ C7 - 0 Hinteres Display abschalten
 Video Anleitung:
 
 [![youtube video](https://img.youtube.com/vi/GhTdLqd6Yn4/0.jpg)](https://www.youtube.com/watch?v=GhTdLqd6Yn4)
+
+YouTube-Link: https://www.youtube.com/watch?v=GhTdLqd6Yn4
 
 ### RS232 Converter
 
@@ -1421,9 +1430,19 @@ Einstellung für andere Treiber:
 
 ![image](https://github.com/ripper121/RoboTrickler/assets/11836272/1617481f-c859-44ee-93a6-0f5c7c211055)
 
+## Trickler-Schrittmotor anschließen
+
+1. Schalte die Steuerung aus und trenne sie von der Stromversorgung.
+2. Stecke das 4-polige Kabel des Trickler-Schrittmotors in den mit `X-MOTOR` beschrifteten Motorausgang der MKS-DLC32-Steuerung.
+3. Prüfe, ob der Stecker vollständig sitzt und das Kabel beim Zusammenbau nicht eingeklemmt oder auf Zug belastet wird.
+
+**Wichtig:** Schließe den Schrittmotor niemals bei eingeschalteter Steuerung an und ziehe den Stecker im Betrieb nicht ab. Dadurch kann der Motortreiber beschädigt werden.
+
+<img width="1000" height="1000" alt="X-MOTOR-Anschluss für den Trickler-Schrittmotor an der MKS-DLC32-Steuerung" src="https://github.com/user-attachments/assets/88b08f1f-74b2-4587-a600-72a13c42735c" />
+
 <a id="gehäuse-aufbau"></a>
 
-## Gehäuse Aufbau
+## Gehäuse-Aufbau
 
 Du kannst das Gehäuse verschrauben oder mit Sekundenkleber verkleben.
 
