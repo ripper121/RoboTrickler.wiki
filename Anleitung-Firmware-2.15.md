@@ -1,8 +1,6 @@
 # Robo-Trickler Anleitung
 
-Stand: Firmware 2.15 (Vorabversion), Änderungen seit Release-Commit `645a78a67d75b8f2af6d5e8414a474fec889adfe`.
-
-Die Bildschirmaufnahmen zeigen die aktuelle Oberfläche mit beispielhaften Profil-, Gewichts- und Netzwerkdaten. Die Touchscreen-Bilder wurden aus dem LVGL-Code gerendert, die Webbilder aus den mitgelieferten HTML-Seiten mit simulierten Geräteantworten aufgenommen. Sie dokumentieren die Bedienoberfläche, keine Messung am Gerät.
+Stand: Firmware 2.15
 
 Dieses Handbuch beginnt mit einer kurzen Anleitung für die erste Inbetriebnahme. Die weiteren Abschnitte beschreiben die Bedienung und Einstellungen im Detail und dienen zum Nachschlagen.
 
