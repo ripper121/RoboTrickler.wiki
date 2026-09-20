@@ -749,7 +749,21 @@ Die Zielgewicht-Speicherung gilt für normale Profile; `calibrate` besitzt kein 
 
 ## Firmware-Update
 
-### Bevorzugte Variante: Update über die SD-Karte
+### Bevorzugte Variante: Web-Update
+
+Öffne den [Web-Updater](https://ripper121.github.io/RoboTrickler/) in Chrome oder Edge, verbinde die Steuerung über USB mit dem Computer, wähle eine Firmware-Version aus und folge den Anweisungen auf dem Bildschirm. Die vollständige Installation benötigt 8 MB Flash und installiert Firmware und LittleFS neu.
+
+Sichere vorher deine Konfiguration und Profile: Der Web-Updater löscht den internen Flash einschließlich LittleFS. Die ausführliche Anleitung findest du unter [Installation im Webbrowser](#installation-im-webbrowser).
+
+Für den SD-Betrieb: Sichere die Karte vor dem Formatieren, formatiere sie als FAT32 und kopiere den entpackten Inhalt der zur Firmware passenden `SD-Files.zip` direkt ins Hauptverzeichnis.
+
+### Alternative Update-Varianten
+
+1. **USB-Paket:** Lade `USB-Flash.zip` von der [Release-Seite](https://github.com/ripper121/RoboTrickler/releases/latest) herunter und entpacke es. Starte unter Windows `flash.bat`; für macOS/Linux folge der [Anleitung zum USB-Paket](#installation-aus-dem-usb-paket). Auch diese vollständige Installation ersetzt den internen Flash einschließlich LittleFS.
+2. **SD-Karte:** Kopiere die Update-Dateien aus der passenden `SD-Files.zip` auf eine FAT32-SD-Karte. Beim Start installiert die Steuerung `firmware.bin` und `littlefs.bin`; das LittleFS-Image ersetzt dabei die internen Dateien. Das genaue Vorgehen steht unten.
+3. **Geräte-Weboberfläche über WLAN:** Öffne auf der Webseite des Tricklers `Firmware-Update`, wähle `firmware.bin` und lade die Datei hoch. Nach erfolgreichem Schreiben startet der Trickler neu. Auf derselben Seite kannst du zusätzlich `littlefs.bin` hochladen. Ein reines Firmware-Update aktualisiert weder LittleFS noch die Webdateien auf SD; aktualisiere diese bei Bedarf separat aus dem passenden Release.
+
+#### SD-Karte: Vorgehen
 
 1. Drücke `Stop` und sichere deine `config.txt`, den Ordner `/profiles` sowie weitere selbst geänderte Dateien von der SD-Karte.
 2. Öffne den [neuesten RoboTrickler-Release](https://github.com/ripper121/RoboTrickler/releases/latest) und lade `SD-Files.zip` herunter.
@@ -761,11 +775,6 @@ Die Zielgewicht-Speicherung gilt für normale Profile; `calibrate` besitzt kein 
 
 Der Fortschritt wird während des frühen Startvorgangs auf Englisch angezeigt, da die Konfiguration zu diesem Zeitpunkt noch nicht geladen ist. Nach jedem erfolgreichen Teil-Update löscht die Firmware die zugehörige Datei. Nachdem beide Dateien geprüft wurden, startet sie neu, wenn mindestens ein Update erfolgreich war. Scheitert das Firmware-Update, wird LittleFS in diesem Startvorgang nicht aktualisiert.
 
-### Alternative Update-Varianten
-
-* **Über die Weboberfläche:** Öffne bei aktivem WLAN `Firmware-Update`, wähle `firmware.bin` und lade die Datei hoch. Nach erfolgreichem Schreiben startet der Trickler neu. Auf derselben Seite kannst du zusätzlich `littlefs.bin` hochladen, um das interne Dateisystem zu aktualisieren.
-* **Vollständige Neuinstallation über USB:** Folge der Anleitung unter [Flash via USB](#flash-via-usb).
-
 `firmwareUpdate.check` steuert nur die automatische Versionsprüfung bei bestehender Netzwerkverbindung. Wird eine neuere Firmware gefunden, zeigt der Trickler einen Hinweis mit der neuen Versionsnummer und der Download-Adresse an. Das eigentliche Update wird nicht automatisch heruntergeladen oder installiert.
 
 Die Versionsprüfung wird beim Starten der Webserver-Dienste in einem verbundenen WLAN ausgeführt. Dabei werden die MAC-Adresse des Geräts und seine Firmware-Version an den Update-Dienst übertragen. Mit `firmwareUpdate.check: false` lässt sich diese Abfrage abschalten; manuelle Updates bleiben möglich.
@@ -774,9 +783,9 @@ Die Versionsprüfung wird beim Starten der Webserver-Dienste in einem verbundene
 
 | Update | Auswirkung auf gespeicherte Dateien |
 | --- | --- |
-| Firmware über Browser oder `/firmware.bin` auf SD | Aktualisiert die Anwendung. SD-Dateien und das interne LittleFS werden dadurch nicht aktualisiert. |
+| Firmware-Upload über die Geräte-Weboberfläche oder `/firmware.bin` auf SD | Aktualisiert die Anwendung. SD-Dateien und das interne LittleFS werden dadurch nicht aktualisiert. |
 | `littlefs.bin` über Browser oder SD | Ersetzt das gesamte interne Dateisystem, einschließlich dort gespeicherter Konfiguration, Profile, Sprachen und Weboberfläche. Dateien auf SD bleiben erhalten. |
-| Vollständige USB-Installation | Löscht den internen Flash und installiert Firmware, Partitionierung und LittleFS neu; siehe USB-Anleitung. |
+| Vollständige USB-Installation über Web-Updater oder USB-Paket | Löscht den internen Flash und installiert Firmware, Partitionierung und LittleFS neu; siehe USB-Anleitung. |
 
 Sichere vor einem LittleFS-Update die internen Dateien per Dateibrowser oder **Flash → SD**. Das gilt auch dann, wenn gerade von SD gestartet wurde: Das LittleFS-Update überschreibt trotzdem den internen Speicher. Die Synchronisation sichert nur Konfiguration und Profile; selbst bearbeitete Sprach- oder Webdateien separat herunterladen.
 
