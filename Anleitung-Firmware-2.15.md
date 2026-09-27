@@ -683,6 +683,9 @@ Die Datei enthält JSON, obwohl sie auf `.txt` endet. Verwende doppelte Anführu
   "activeProfile": "avg",
   "language": "de",
   "beeper": "both",
+  "display": {
+    "rotate180": false
+  },
   "totalCounter": {
     "enable": true,
     "count": 128
@@ -693,7 +696,7 @@ Die Datei enthält JSON, obwohl sie auf `.txt` endet. Verwende doppelte Anführu
 }
 ```
 
-Die Werte im Beispiel oben dienen nur zur Veranschaulichung. Alle gezeigten Objekte und Felder sind erforderlich; fehlende oder zusätzliche Felder führen dazu, dass die Firmware `config.txt` verwirft und vollständig durch ihre Standardkonfiguration ersetzt. Die Angaben in Klammern sind die Werte dieser neu erzeugten Standardkonfiguration.
+Die Werte im Beispiel oben dienen nur zur Veranschaulichung. Bestehende Konfigurationen ohne das neuere Objekt `display` bleiben gültig und verwenden dafür den Standardwert. Andere fehlende Pflichtfelder oder zusätzliche unbekannte Felder führen dazu, dass die Firmware `config.txt` verwirft und vollständig durch ihre Standardkonfiguration ersetzt. Die Angaben in Klammern sind die Werte dieser neu erzeugten Standardkonfiguration.
 
 * Mit `wifi.enabled` aktivierst du WLAN, Webserver und alle Netzwerkdienste. Bei `false` startet der Trickler ohne WLAN. Du kannst die Einstellung auch direkt am Display im Tab `Info` ändern. (Standard: `true`)
 * `wifi.ssid`: WLAN-Name. Nur 2.4 GHz WLAN wird unterstützt. (Standard: leer)
@@ -710,13 +713,14 @@ Die Werte im Beispiel oben dienen nur zur Veranschaulichung. Alle gezeigten Obje
 * `activeProfile`: Profilname ohne `.txt`. Das Zielgewicht kommt aus `general.targetWeight` im gewählten Profil. (Standard: `calibrate`)
 * `language`: Sprache der Oberfläche. Die Firmware normalisiert Werte wie `de-DE` zu `de`. Die Display-Texte werden aus `/lang/<sprache>.json` geladen und fallen auf `/lang/en.json` sowie danach auf eingebaute englische Texte zurück. Die Weboberfläche verwendet getrennte Dateien unter `/system/lang`. (Firmware-Standard: `en`; die mitgelieferte SD-/LittleFS-Konfiguration ist auf `de` gesetzt.)
 * `beeper`: `done` Beep wenn Trickle fertig, `button` Beep bei Touch betätigung, `both` beides aktiv oder `off` Beeper aus. (Standard: `done`)
+* Mit `display.rotate180` drehst du Anzeige und Touch-Bedienung beim nächsten Start um 180°. (Standard: `false`)
 * Mit `totalCounter.enable` aktivierst du den dauerhaften Gesamtzähler für fertige Trickles. (Standard: `false`)
 * `totalCounter.count`: gespeicherter Stand des dauerhaften Gesamtzählers. (Standard: `0`)
 * Mit `firmwareUpdate.check` aktivierst du die automatische Prüfung auf neue Firmware. (Standard: `true`)
 
 Wenn `config.txt` fehlt oder nicht gelesen werden kann, verwendet die Firmware eine Standard-Konfiguration. Falls nötig, wird außerdem das Profil `calibrate` aus der eingebauten Vorlage neu angelegt.
 
-Auf der SD-Karte und im LittleFS-Image befindet sich `system/settings.html` (Menüpunkt `Einstellungen`). Damit kannst du die üblichen Einstellungen inklusive WLAN, Waage, `stepper.stepsPerRev`, Sprache, `totalCounter.enable`, `totalCounter.count` und `firmwareUpdate.check` erstellen. Du kannst die Seite über den Webserver oder offline direkt von der SD-Karte öffnen (siehe [Weboberfläche offline nutzen](#weboberfläche-offline-nutzen)).
+Auf der SD-Karte und im LittleFS-Image befindet sich `system/settings.html` (Menüpunkt `Einstellungen`). Damit kannst du die üblichen Einstellungen inklusive WLAN, Waage, `stepper.stepsPerRev`, Sprache, Display-Drehung, `totalCounter.enable`, `totalCounter.count` und `firmwareUpdate.check` erstellen. Du kannst die Seite über den Webserver oder offline direkt von der SD-Karte öffnen (siehe [Weboberfläche offline nutzen](#weboberfläche-offline-nutzen)).
 
 Der STREAM-Modus entspricht einem leeren `scale.protocol` und kann in `settings.html` über die Protokoll-Auswahl **None** gesetzt werden.
 
@@ -903,7 +907,7 @@ Die Weboberfläche ist mehrsprachig. Die Texte werden aus `/system/lang/<sprache
 
 ![Startseite der Geräte-Weboberfläche](images/firmware-2.15/web_home.png)
 
-Die Versionsangabe im Fußbereich der mitgelieferten Startseite ist ein fester Webseitentext und zeigt derzeit noch `2.14`. Die tatsächlich installierte Firmware-Version liest du am Touchscreen ab.
+Die Versionsangabe im Fußbereich der mitgelieferten Startseite ist ein fester Webseitentext und zeigt `2.15`. Die tatsächlich installierte Firmware-Version liest du am Touchscreen ab.
 
 
 <a id="weboberfläche-offline-nutzen"></a>
